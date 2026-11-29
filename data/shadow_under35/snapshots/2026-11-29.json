@@ -1,0 +1,93 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Liverpool",
+      "date": "2026-11-29",
+      "division": "E0",
+      "fixtureId": "2026-11-29|E0|everton|liverpool",
+      "home": "Everton",
+      "kickoffLocal": "2026-11-29T12:00:00+00:00",
+      "originalUnder35": 0.68768,
+      "shadowUnder35": 0.6587539
+    },
+    {
+      "away": "Newcastle",
+      "date": "2026-11-29",
+      "division": "E0",
+      "fixtureId": "2026-11-29|E0|brighton and hove albion|newcastle",
+      "home": "Brighton",
+      "kickoffLocal": "2026-11-29T14:05:00+00:00",
+      "originalUnder35": 0.686,
+      "shadowUnder35": 0.65728921
+    },
+    {
+      "away": "Hull",
+      "date": "2026-11-29",
+      "division": "E0",
+      "fixtureId": "2026-11-29|E0|crystal palace|hull",
+      "home": "Crystal Palace",
+      "kickoffLocal": "2026-11-29T14:05:00+00:00",
+      "originalUnder35": 0.71289,
+      "shadowUnder35": 0.68089432
+    },
+    {
+      "away": "Bournemouth",
+      "date": "2026-11-29",
+      "division": "E0",
+      "fixtureId": "2026-11-29|E0|fulham|bournemouth",
+      "home": "Fulham",
+      "kickoffLocal": "2026-11-29T14:05:00+00:00",
+      "originalUnder35": 0.66942,
+      "shadowUnder35": 0.64289904
+    },
+    {
+      "away": "Tottenham",
+      "date": "2026-11-29",
+      "division": "E0",
+      "fixtureId": "2026-11-29|E0|sunderland|tottenham",
+      "home": "Sunderland",
+      "kickoffLocal": "2026-11-29T14:05:00+00:00",
+      "originalUnder35": 0.82647,
+      "shadowUnder35": 0.785949
+    },
+    {
+      "away": "Man City",
+      "date": "2026-11-29",
+      "division": "E0",
+      "fixtureId": "2026-11-29|E0|arsenal|manchester city",
+      "home": "Arsenal",
+      "kickoffLocal": "2026-11-29T16:30:00+00:00",
+      "originalUnder35": 0.7198,
+      "shadowUnder35": 0.68702015
+    },
+    {
+      "away": "Cardiff",
+      "date": "2026-11-29",
+      "division": "E1",
+      "fixtureId": "2026-11-29|E1|swansea|cardiff",
+      "home": "Swansea",
+      "kickoffLocal": "2026-11-29T12:00:00+00:00",
+      "originalUnder35": 0.68711,
+      "shadowUnder35": 0.65825681
+    }
+  ],
+  "originalCapturedAt": "2026-11-29T02:39:03.653419+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-11-29T02:39:21.318251+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-11-29",
+  "sourceSnapshotSha256": "3c3635ef3de6ff5344c2314d2d64c10b74279863cd4c30aa9e72ca644c857522",
+  "status": "frozen-prekickoff"
+}

@@ -205,6 +205,13 @@
   {
     "date": "2026-11-28",
     "games": 47,
+    "markets": 405,
+    "settled": 45,
+    "wins": 180
+  },
+  {
+    "date": "2026-11-29",
+    "games": 7,
     "markets": 0,
     "settled": 0,
     "wins": 0
