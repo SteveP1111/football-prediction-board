@@ -3,7 +3,7 @@
     "2026-11-26",
     "2026-11-29"
   ],
-  "refreshed": "2026-11-29T02:39:03.653419+00:00",
+  "refreshed": "2026-11-29T15:37:39.868062+00:00",
   "resultsByLeague": {
     "E0": 110,
     "E1": 204,
@@ -17,13 +17,9 @@
       "2026-11-28"
     ],
     "conflicts": [],
-    "fullyConfirmed": 45,
+    "fullyConfirmed": 0,
     "sourceErrors": [],
     "sourceUrls": [
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261128&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261128&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261128&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261128&limit=100",
       "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261128&limit=100",
       "https://www.footballwebpages.co.uk/20261128"
     ],
@@ -48,10 +44,9 @@
     "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
     "https://www.football-data.co.uk/fixtures.csv"
   ],
-  "verifiedFallbackSettlements": 45,
+  "verifiedFallbackSettlements": 0,
   "warnings": [
     "RESULTS COVERAGE BEHIND: latest verified result 2026-11-25",
-    "RESULTS FALLBACK UNCONFIRMED: 2 frozen fixtures remain pending",
-    "VERIFIED FALLBACK RESULTS: 45 final scores corroborated by two sources"
+    "RESULTS FALLBACK UNCONFIRMED: 2 frozen fixtures remain pending"
   ]
 }
