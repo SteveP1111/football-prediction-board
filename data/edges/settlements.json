@@ -1,8 +1,8 @@
 {
   "disclaimer": "Hypothetical £10 flat stakes; not actual bets. Exchange commission, limits and unavailable quoted prices are not deducted. Only settled records count.",
   "gradedSelections": 1397,
-  "pendingSelections": 7,
-  "recordedSelections": 1404,
+  "pendingSelections": 56,
+  "recordedSelections": 1453,
   "rows": [
     {
       "away": "Everton",
@@ -25175,7 +25175,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "summary": {
     "allQuotedMarkets": {
@@ -25547,5 +25548,5 @@
     "primaryDefinition": "Recorded positive theoretical-edge selections only; £10 flat hypothetical stakes.",
     "stakePerPickGbp": 10.0
   },
-  "updatedAtUtc": "2026-11-29T02:39:21.455540+00:00"
+  "updatedAtUtc": "2026-11-29T02:39:36.289080+00:00"
 }
