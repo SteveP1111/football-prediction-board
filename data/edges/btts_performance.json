@@ -211,27 +211,27 @@
       "pending": 2
     },
     "2026-11-29": {
-      "accuracyPct": null,
-      "correct": 0,
+      "accuracyPct": 83.33,
+      "correct": 5,
       "forecasts": 7,
-      "graded": 0,
-      "pending": 7
+      "graded": 6,
+      "pending": 1
     }
   },
   "byLeague": {
     "E0": {
-      "accuracyPct": 50.98,
-      "correct": 26,
+      "accuracyPct": 55.36,
+      "correct": 31,
       "forecasts": 60,
-      "graded": 51,
-      "pending": 9
+      "graded": 56,
+      "pending": 4
     },
     "E1": {
-      "accuracyPct": 52.87,
+      "accuracyPct": 52.27,
       "correct": 46,
       "forecasts": 96,
-      "graded": 87,
-      "pending": 9
+      "graded": 88,
+      "pending": 8
     },
     "E2": {
       "accuracyPct": 59.21,
@@ -257,27 +257,27 @@
   },
   "byOutcome": {
     "No": {
-      "accuracyPct": 52.38,
-      "correct": 22,
+      "accuracyPct": 53.49,
+      "correct": 23,
       "forecasts": 47,
-      "graded": 42,
-      "pending": 5
+      "graded": 43,
+      "pending": 4
     },
     "Yes": {
-      "accuracyPct": 56.77,
-      "correct": 176,
+      "accuracyPct": 57.14,
+      "correct": 180,
       "forecasts": 344,
-      "graded": 310,
-      "pending": 34
+      "graded": 315,
+      "pending": 29
     }
   },
   "byProbabilityBand": {
     "50–59.9%": {
-      "accuracyPct": 58.48,
-      "correct": 162,
+      "accuracyPct": 59.01,
+      "correct": 167,
       "forecasts": 306,
-      "graded": 277,
-      "pending": 29
+      "graded": 283,
+      "pending": 23
     },
     "60–69.9%": {
       "accuracyPct": 48.0,
@@ -687,12 +687,12 @@
   "mostRecentDay": "2026-11-29",
   "note": "Forecast accuracy uses verified final scores even without bookmaker prices. No odds, stakes, ROI or profitable-edge conclusions are inferred.",
   "schemaVersion": 1,
-  "settledForecasts": 352,
+  "settledForecasts": 358,
   "summary": {
-    "accuracyPct": 56.25,
-    "correct": 198,
+    "accuracyPct": 56.7,
+    "correct": 203,
     "forecasts": 391,
-    "graded": 352,
-    "pending": 39
+    "graded": 358,
+    "pending": 33
   }
 }
