@@ -11687,6 +11687,37 @@
     "resultVerifiedAtUtc": "2026-11-29T02:39:21.237298+00:00",
     "score": "3-1"
   },
+  "2026-11-28|EC|fylde|aldershot": {
+    "away": "Aldershot",
+    "b31Outcomes": [],
+    "date": "2026-11-28",
+    "division": "EC",
+    "home": "Fylde",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.26802,
+      "btts": 0.59259,
+      "draw": 0.23259,
+      "home_win": 0.49939,
+      "no_btts": 0.40741,
+      "over25": 0.58308,
+      "over35": 0.35907,
+      "under25": 0.41692,
+      "under35": 0.64093
+    },
+    "score": "0-1"
+  },
   "2026-11-28|EC|hartlepool united|southend united": {
     "away": "Southend",
     "b31Outcomes": [],
@@ -11834,6 +11865,37 @@
     "resultVerification": "Two independent full-time sources agreed",
     "resultVerifiedAtUtc": "2026-11-30T02:58:17.561635+00:00",
     "score": "2-2"
+  },
+  "2026-11-29|E0|brighton and hove albion|newcastle": {
+    "away": "Newcastle",
+    "b31Outcomes": [],
+    "date": "2026-11-29",
+    "division": "E0",
+    "home": "Brighton",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.19389,
+      "btts": 0.52406,
+      "draw": 0.22469,
+      "home_win": 0.58141,
+      "no_btts": 0.47594,
+      "over25": 0.53688,
+      "over35": 0.314,
+      "under25": 0.46312,
+      "under35": 0.686
+    },
+    "score": "0-1"
   },
   "2026-11-29|E0|crystal palace|hull": {
     "away": "Hull",

@@ -4,38 +4,16 @@
     "2026-11-29"
   ],
   "fixtureFallback": "Guardian confirmed no covered league fixtures",
-  "refreshed": "2026-11-30T02:58:03.359860+00:00",
+  "refreshed": "2026-11-30T19:20:36.933138+00:00",
   "resultsByLeague": {
-    "E0": 110,
-    "E1": 204,
-    "E2": 179,
-    "E3": 188,
-    "EC": 224
+    "E0": 120,
+    "E1": 216,
+    "E2": 191,
+    "E3": 200,
+    "EC": 235
   },
-  "resultsCount": 905,
-  "resultsFallback": {
-    "attemptedDates": [
-      "2026-11-28",
-      "2026-11-29"
-    ],
-    "conflicts": [],
-    "fullyConfirmed": 6,
-    "sourceErrors": [],
-    "sourceUrls": [
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261129&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261128&limit=100",
-      "https://www.footballwebpages.co.uk/20261128",
-      "https://www.footballwebpages.co.uk/20261129"
-    ],
-    "sources": [
-      "ESPN full-time scoreboard",
-      "Football Web Pages full-time results"
-    ],
-    "unconfirmed": 3
-  },
-  "resultsLatestDate": "2026-11-25",
-  "resultsSettlementLatestDate": "2026-11-29",
+  "resultsCount": 962,
+  "resultsLatestDate": "2026-11-29",
   "sources": [
     "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
     "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
@@ -50,11 +28,7 @@
     "https://www.football-data.co.uk/fixtures.csv",
     "https://www.theguardian.com/football/fixtures/2026/Nov/30"
   ],
-  "verifiedFallbackSettlements": 6,
   "warnings": [
-    "NO COVERED LEAGUE FIXTURES on this date (verified Guardian listing)",
-    "RESULTS COVERAGE BEHIND: latest verified result 2026-11-25",
-    "RESULTS FALLBACK UNCONFIRMED: 3 frozen fixtures remain pending",
-    "VERIFIED FALLBACK RESULTS: 6 final scores corroborated by two sources"
+    "NO COVERED LEAGUE FIXTURES on this date (verified Guardian listing)"
   ]
 }

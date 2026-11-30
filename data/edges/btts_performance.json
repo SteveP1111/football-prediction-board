@@ -204,27 +204,27 @@
       "pending": 0
     },
     "2026-11-28": {
-      "accuracyPct": 57.78,
+      "accuracyPct": 56.52,
       "correct": 26,
       "forecasts": 47,
-      "graded": 45,
-      "pending": 2
+      "graded": 46,
+      "pending": 1
     },
     "2026-11-29": {
-      "accuracyPct": 83.33,
+      "accuracyPct": 71.43,
       "correct": 5,
       "forecasts": 7,
-      "graded": 6,
-      "pending": 1
+      "graded": 7,
+      "pending": 0
     }
   },
   "byLeague": {
     "E0": {
-      "accuracyPct": 55.36,
+      "accuracyPct": 54.39,
       "correct": 31,
       "forecasts": 60,
-      "graded": 56,
-      "pending": 4
+      "graded": 57,
+      "pending": 3
     },
     "E1": {
       "accuracyPct": 52.27,
@@ -248,11 +248,11 @@
       "pending": 6
     },
     "EC": {
-      "accuracyPct": 62.07,
+      "accuracyPct": 61.02,
       "correct": 36,
       "forecasts": 61,
-      "graded": 58,
-      "pending": 3
+      "graded": 59,
+      "pending": 2
     }
   },
   "byOutcome": {
@@ -264,20 +264,20 @@
       "pending": 4
     },
     "Yes": {
-      "accuracyPct": 57.14,
+      "accuracyPct": 56.78,
       "correct": 180,
       "forecasts": 344,
-      "graded": 315,
-      "pending": 29
+      "graded": 317,
+      "pending": 27
     }
   },
   "byProbabilityBand": {
     "50–59.9%": {
-      "accuracyPct": 59.01,
+      "accuracyPct": 58.6,
       "correct": 167,
       "forecasts": 306,
-      "graded": 283,
-      "pending": 23
+      "graded": 285,
+      "pending": 21
     },
     "60–69.9%": {
       "accuracyPct": 48.0,
@@ -687,12 +687,12 @@
   "mostRecentDay": "2026-11-29",
   "note": "Forecast accuracy uses verified final scores even without bookmaker prices. No odds, stakes, ROI or profitable-edge conclusions are inferred.",
   "schemaVersion": 1,
-  "settledForecasts": 358,
+  "settledForecasts": 360,
   "summary": {
-    "accuracyPct": 56.7,
+    "accuracyPct": 56.39,
     "correct": 203,
     "forecasts": 391,
-    "graded": 358,
-    "pending": 33
+    "graded": 360,
+    "pending": 31
   }
 }
