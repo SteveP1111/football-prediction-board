@@ -1,11 +1,9 @@
 {
   "fixtureDateRange": [
-    "2026-11-26",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-03"
   ],
-  "fixtureFallback": "Guardian dated fixture page",
-  "fixtureFallbackGames": 24,
-  "refreshed": "2026-12-01T10:13:08.417299+00:00",
+  "refreshed": "2026-12-02T02:43:10.487572+00:00",
   "resultsByLeague": {
     "E0": 120,
     "E1": 216,
@@ -14,7 +12,30 @@
     "EC": 235
   },
   "resultsCount": 962,
+  "resultsFallback": {
+    "attemptedDates": [
+      "2026-11-28",
+      "2026-12-01"
+    ],
+    "conflicts": [],
+    "fullyConfirmed": 0,
+    "sourceErrors": [],
+    "sourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201&limit=100",
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201&limit=100",
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261201&limit=100",
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261128&limit=100",
+      "https://www.footballwebpages.co.uk/20261128",
+      "https://www.footballwebpages.co.uk/20261201"
+    ],
+    "sources": [
+      "ESPN full-time scoreboard",
+      "Football Web Pages full-time results"
+    ],
+    "unconfirmed": 25
+  },
   "resultsLatestDate": "2026-11-29",
+  "resultsSettlementLatestDate": "2026-11-29",
   "sources": [
     "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
     "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
@@ -26,8 +47,11 @@
     "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
     "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
     "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
-    "https://www.football-data.co.uk/fixtures.csv",
-    "https://www.theguardian.com/football/fixtures/2026/Dec/01"
+    "https://www.football-data.co.uk/fixtures.csv"
   ],
-  "warnings": []
+  "verifiedFallbackSettlements": 0,
+  "warnings": [
+    "RESULTS COVERAGE BEHIND: latest verified result 2026-11-29",
+    "RESULTS FALLBACK UNCONFIRMED: 25 frozen fixtures remain pending"
+  ]
 }

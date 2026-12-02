@@ -223,15 +223,22 @@
       "forecasts": 24,
       "graded": 0,
       "pending": 24
+    },
+    "2026-12-02": {
+      "accuracyPct": null,
+      "correct": 0,
+      "forecasts": 8,
+      "graded": 0,
+      "pending": 8
     }
   },
   "byLeague": {
     "E0": {
       "accuracyPct": 54.39,
       "correct": 31,
-      "forecasts": 61,
+      "forecasts": 69,
       "graded": 57,
-      "pending": 4
+      "pending": 12
     },
     "E1": {
       "accuracyPct": 52.27,
@@ -273,25 +280,25 @@
     "Yes": {
       "accuracyPct": 56.78,
       "correct": 180,
-      "forecasts": 367,
+      "forecasts": 375,
       "graded": 317,
-      "pending": 50
+      "pending": 58
     }
   },
   "byProbabilityBand": {
     "50–59.9%": {
       "accuracyPct": 58.6,
       "correct": 167,
-      "forecasts": 326,
+      "forecasts": 333,
       "graded": 285,
-      "pending": 41
+      "pending": 48
     },
     "60–69.9%": {
       "accuracyPct": 48.0,
       "correct": 36,
-      "forecasts": 89,
+      "forecasts": 90,
       "graded": 75,
-      "pending": 14
+      "pending": 15
     },
     "70–79.9%": {
       "accuracyPct": null,
@@ -699,19 +706,31 @@
       "qualified55MatchedFixtures": 8,
       "supportedLeagueForecasts": 24,
       "warning": "BTTS quotes cover fewer than 25% of bookmaker-matched fixtures."
+    },
+    "2026-12-02": {
+      "allLeagueForecasts": 8,
+      "bookmakerMatchedFixtures": null,
+      "bttsQuotedFixtures": null,
+      "bttsQuotedOutcomes": null,
+      "captureAvailable": false,
+      "lowCoverageWarning": false,
+      "matchedCoveragePct": null,
+      "qualified55MatchedFixtures": null,
+      "supportedLeagueForecasts": 8,
+      "warning": null
     }
   },
   "definition": "Highest original BTTS Yes/No probability per fixture; ties favour Yes.",
   "model": "original frozen experimental Scoreline Model",
-  "mostRecentDay": "2026-12-01",
+  "mostRecentDay": "2026-12-02",
   "note": "Forecast accuracy uses verified final scores even without bookmaker prices. No odds, stakes, ROI or profitable-edge conclusions are inferred.",
   "schemaVersion": 1,
   "settledForecasts": 360,
   "summary": {
     "accuracyPct": 56.39,
     "correct": 203,
-    "forecasts": 415,
+    "forecasts": 423,
     "graded": 360,
-    "pending": 55
+    "pending": 63
   }
 }
