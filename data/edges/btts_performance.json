@@ -218,18 +218,18 @@
       "pending": 0
     },
     "2026-12-01": {
-      "accuracyPct": null,
-      "correct": 0,
+      "accuracyPct": 50.0,
+      "correct": 11,
       "forecasts": 24,
-      "graded": 0,
-      "pending": 24
+      "graded": 22,
+      "pending": 2
     },
     "2026-12-02": {
-      "accuracyPct": null,
-      "correct": 0,
+      "accuracyPct": 75.0,
+      "correct": 6,
       "forecasts": 8,
-      "graded": 0,
-      "pending": 8
+      "graded": 8,
+      "pending": 0
     },
     "2026-12-03": {
       "accuracyPct": null,
@@ -241,11 +241,11 @@
   },
   "byLeague": {
     "E0": {
-      "accuracyPct": 54.39,
-      "correct": 31,
+      "accuracyPct": 56.06,
+      "correct": 37,
       "forecasts": 70,
-      "graded": 57,
-      "pending": 13
+      "graded": 66,
+      "pending": 4
     },
     "E1": {
       "accuracyPct": 52.27,
@@ -255,18 +255,18 @@
       "pending": 8
     },
     "E2": {
-      "accuracyPct": 59.21,
-      "correct": 45,
+      "accuracyPct": 59.3,
+      "correct": 51,
       "forecasts": 100,
-      "graded": 76,
-      "pending": 24
+      "graded": 86,
+      "pending": 14
     },
     "E3": {
-      "accuracyPct": 56.25,
-      "correct": 45,
+      "accuracyPct": 54.95,
+      "correct": 50,
       "forecasts": 97,
-      "graded": 80,
-      "pending": 17
+      "graded": 91,
+      "pending": 6
     },
     "EC": {
       "accuracyPct": 61.02,
@@ -278,34 +278,34 @@
   },
   "byOutcome": {
     "No": {
-      "accuracyPct": 53.49,
-      "correct": 23,
+      "accuracyPct": 54.55,
+      "correct": 24,
       "forecasts": 49,
-      "graded": 43,
-      "pending": 6
+      "graded": 44,
+      "pending": 5
     },
     "Yes": {
-      "accuracyPct": 56.78,
-      "correct": 180,
+      "accuracyPct": 56.65,
+      "correct": 196,
       "forecasts": 375,
-      "graded": 317,
-      "pending": 58
+      "graded": 346,
+      "pending": 29
     }
   },
   "byProbabilityBand": {
     "50–59.9%": {
-      "accuracyPct": 58.6,
-      "correct": 167,
+      "accuracyPct": 58.39,
+      "correct": 181,
       "forecasts": 334,
-      "graded": 285,
-      "pending": 49
+      "graded": 310,
+      "pending": 24
     },
     "60–69.9%": {
-      "accuracyPct": 48.0,
-      "correct": 36,
+      "accuracyPct": 48.75,
+      "correct": 39,
       "forecasts": 90,
-      "graded": 75,
-      "pending": 15
+      "graded": 80,
+      "pending": 10
     },
     "70–79.9%": {
       "accuracyPct": null,
@@ -744,12 +744,12 @@
   "mostRecentDay": "2026-12-03",
   "note": "Forecast accuracy uses verified final scores even without bookmaker prices. No odds, stakes, ROI or profitable-edge conclusions are inferred.",
   "schemaVersion": 1,
-  "settledForecasts": 360,
+  "settledForecasts": 390,
   "summary": {
-    "accuracyPct": 56.39,
-    "correct": 203,
+    "accuracyPct": 56.41,
+    "correct": 220,
     "forecasts": 424,
-    "graded": 360,
-    "pending": 64
+    "graded": 390,
+    "pending": 34
   }
 }
