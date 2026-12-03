@@ -1,0 +1,77 @@
+{
+  "b31Available": false,
+  "capturedAt": "2026-12-03T07:31:59.767758+00:00",
+  "date": "2026-12-03",
+  "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
+  "games": [
+    {
+      "away": "Fulham",
+      "awayKey": "fulham",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-03",
+      "division": "E0",
+      "home": "Tottenham",
+      "homeKey": "tottenham",
+      "id": "2026-12-03|E0|tottenham|fulham",
+      "kickoff": "20:00",
+      "league": "Premier League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.3479,
+        "expectedAway": 1.056,
+        "expectedHome": 1.398,
+        "expectedTotal": 2.453,
+        "goalBands": {
+          "0-1": 0.297,
+          "2": 0.25883,
+          "3": 0.21167,
+          "4+": 0.23251
+        },
+        "markets": {
+          "away_win": 0.28424,
+          "btts": 0.4909,
+          "draw": 0.26815,
+          "home_win": 0.44761,
+          "no_btts": 0.5091,
+          "over25": 0.44417,
+          "over35": 0.23251,
+          "under25": 0.55583,
+          "under35": 0.76749
+        },
+        "modalProbability": 0.1269,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 6,
+        "sampleHome": 6,
+        "topScores": [
+          {
+            "p": 0.1269,
+            "score": "1-1"
+          },
+          {
+            "p": 0.12019,
+            "score": "1-0"
+          },
+          {
+            "p": 0.0908,
+            "score": "0-1"
+          },
+          {
+            "p": 0.08868,
+            "score": "2-1"
+          },
+          {
+            "p": 0.086,
+            "score": "0-0"
+          }
+        ]
+      }
+    }
+  ],
+  "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+  "status": "frozen-prekickoff",
+  "trainingCurrentCount": 962
+}

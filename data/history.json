@@ -229,5 +229,12 @@
     "markets": 0,
     "settled": 0,
     "wins": 0
+  },
+  {
+    "date": "2026-12-03",
+    "games": 1,
+    "markets": 0,
+    "settled": 0,
+    "wins": 0
   }
 ]
