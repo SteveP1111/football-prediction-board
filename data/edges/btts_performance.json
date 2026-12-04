@@ -232,11 +232,11 @@
       "pending": 0
     },
     "2026-12-03": {
-      "accuracyPct": null,
+      "accuracyPct": 0.0,
       "correct": 0,
       "forecasts": 1,
-      "graded": 0,
-      "pending": 1
+      "graded": 1,
+      "pending": 0
     },
     "2026-12-04": {
       "accuracyPct": null,
@@ -248,11 +248,11 @@
   },
   "byLeague": {
     "E0": {
-      "accuracyPct": 56.06,
+      "accuracyPct": 55.22,
       "correct": 37,
       "forecasts": 70,
-      "graded": 66,
-      "pending": 4
+      "graded": 67,
+      "pending": 3
     },
     "E1": {
       "accuracyPct": 52.27,
@@ -285,11 +285,11 @@
   },
   "byOutcome": {
     "No": {
-      "accuracyPct": 54.55,
+      "accuracyPct": 53.33,
       "correct": 24,
       "forecasts": 49,
-      "graded": 44,
-      "pending": 5
+      "graded": 45,
+      "pending": 4
     },
     "Yes": {
       "accuracyPct": 56.65,
@@ -301,11 +301,11 @@
   },
   "byProbabilityBand": {
     "50–59.9%": {
-      "accuracyPct": 58.39,
+      "accuracyPct": 58.2,
       "correct": 181,
       "forecasts": 335,
-      "graded": 310,
-      "pending": 25
+      "graded": 311,
+      "pending": 24
     },
     "60–69.9%": {
       "accuracyPct": 48.75,
@@ -763,12 +763,12 @@
   "mostRecentDay": "2026-12-04",
   "note": "Forecast accuracy uses verified final scores even without bookmaker prices. No odds, stakes, ROI or profitable-edge conclusions are inferred.",
   "schemaVersion": 1,
-  "settledForecasts": 390,
+  "settledForecasts": 391,
   "summary": {
-    "accuracyPct": 56.41,
+    "accuracyPct": 56.27,
     "correct": 220,
     "forecasts": 425,
-    "graded": 390,
-    "pending": 35
+    "graded": 391,
+    "pending": 34
   }
 }

@@ -1,7 +1,7 @@
 {
   "disclaimer": "Hypothetical £10 flat stakes; not actual bets. Exchange commission, limits and unavailable quoted prices are not deducted. Only settled records count.",
-  "gradedSelections": 1618,
-  "pendingSelections": 33,
+  "gradedSelections": 1625,
+  "pendingSelections": 26,
   "recordedSelections": 1651,
   "rows": [
     {
@@ -29127,6 +29127,132 @@
       "probabilityBand": "60–69.9%",
       "profitGbp": 6.8,
       "stakeGbp": 10.0
+    },
+    {
+      "away": "Fulham",
+      "bookmaker": "Betfair",
+      "date": "2026-12-03",
+      "edgePp": 8.42,
+      "finalScore": "1-1",
+      "fixtureId": "2026-12-03|E0|tottenham|fulham",
+      "home": "Tottenham",
+      "market": "away_win",
+      "marketLabel": "Away win",
+      "modelProbability": 0.28424,
+      "odds": 5.0,
+      "outcome": "Loss",
+      "positiveEdge": true,
+      "probabilityBand": "Under 50%",
+      "profitGbp": -10.0,
+      "stakeGbp": 10.0
+    },
+    {
+      "away": "Fulham",
+      "bookmaker": "Betfair",
+      "date": "2026-12-03",
+      "edgePp": 1.17,
+      "finalScore": "1-1",
+      "fixtureId": "2026-12-03|E0|tottenham|fulham",
+      "home": "Tottenham",
+      "market": "draw",
+      "marketLabel": "Draw",
+      "modelProbability": 0.26815,
+      "odds": 3.9,
+      "outcome": "Win",
+      "positiveEdge": true,
+      "probabilityBand": "Under 50%",
+      "profitGbp": 29.0,
+      "stakeGbp": 10.0
+    },
+    {
+      "away": "Fulham",
+      "bookmaker": "Betfair",
+      "date": "2026-12-03",
+      "edgePp": -9.88,
+      "finalScore": "1-1",
+      "fixtureId": "2026-12-03|E0|tottenham|fulham",
+      "home": "Tottenham",
+      "market": "home_win",
+      "marketLabel": "Home win",
+      "modelProbability": 0.44761,
+      "odds": 1.83,
+      "outcome": "Loss",
+      "positiveEdge": false,
+      "probabilityBand": "Under 50%",
+      "profitGbp": -10.0,
+      "stakeGbp": 10.0
+    },
+    {
+      "away": "Fulham",
+      "bookmaker": "Betfair",
+      "date": "2026-12-03",
+      "edgePp": -5.83,
+      "finalScore": "1-1",
+      "fixtureId": "2026-12-03|E0|tottenham|fulham",
+      "home": "Tottenham",
+      "market": "over25",
+      "marketLabel": "Over 2.5",
+      "modelProbability": 0.44417,
+      "odds": 1.99,
+      "outcome": "Loss",
+      "positiveEdge": false,
+      "probabilityBand": "Under 50%",
+      "profitGbp": -10.0,
+      "stakeGbp": 10.0
+    },
+    {
+      "away": "Fulham",
+      "bookmaker": "Betfair",
+      "date": "2026-12-03",
+      "edgePp": -5.73,
+      "finalScore": "1-1",
+      "fixtureId": "2026-12-03|E0|tottenham|fulham",
+      "home": "Tottenham",
+      "market": "over35",
+      "marketLabel": "Over 3.5",
+      "modelProbability": 0.23251,
+      "odds": 3.45,
+      "outcome": "Loss",
+      "positiveEdge": false,
+      "probabilityBand": "Under 50%",
+      "profitGbp": -10.0,
+      "stakeGbp": 10.0
+    },
+    {
+      "away": "Fulham",
+      "bookmaker": "William Hill",
+      "date": "2026-12-03",
+      "edgePp": 5.58,
+      "finalScore": "1-1",
+      "fixtureId": "2026-12-03|E0|tottenham|fulham",
+      "home": "Tottenham",
+      "market": "under25",
+      "marketLabel": "Under 2.5",
+      "modelProbability": 0.55583,
+      "odds": 2.0,
+      "outcome": "Win",
+      "positiveEdge": true,
+      "probabilityBand": "50–59.9%",
+      "profitGbp": 10.0,
+      "stakeGbp": 10.0
+    },
+    {
+      "away": "Fulham",
+      "bookmaker": "Betfair",
+      "date": "2026-12-03",
+      "edgePp": 4.29,
+      "finalScore": "1-1",
+      "fixtureId": "2026-12-03|E0|tottenham|fulham",
+      "home": "Tottenham",
+      "market": "under35",
+      "marketLabel": "Under 3.5",
+      "modelProbability": 0.76749,
+      "odds": 1.38,
+      "outcome": "Win",
+      "positiveEdge": true,
+      "probabilityBand": "70–79.9%",
+      "profitGbp": 3.8,
+      "stakeGbp": 10.0
     }
   ],
   "schemaVersion": 1,
@@ -29162,13 +29288,13 @@
   ],
   "summary": {
     "allQuotedMarkets": {
-      "hitRatePct": 41.84,
-      "losses": 941,
-      "profitGbp": -180.0,
-      "roiPct": -1.11,
-      "selections": 1618,
-      "stakeGbp": 16180.0,
-      "wins": 677
+      "hitRatePct": 41.85,
+      "losses": 945,
+      "profitGbp": -177.2,
+      "roiPct": -1.09,
+      "selections": 1625,
+      "stakeGbp": 16250.0,
+      "wins": 680
     },
     "byDay": {
       "2026-10-24": {
@@ -29404,16 +29530,25 @@
         "selections": 21,
         "stakeGbp": 210.0,
         "wins": 8
+      },
+      "2026-12-03": {
+        "hitRatePct": 75.0,
+        "losses": 1,
+        "profitGbp": 32.8,
+        "roiPct": 82.0,
+        "selections": 4,
+        "stakeGbp": 40.0,
+        "wins": 3
       }
     },
     "byMarket": {
       "away_win": {
-        "hitRatePct": 23.58,
-        "losses": 94,
-        "profitGbp": 118.2,
-        "roiPct": 9.61,
-        "selections": 123,
-        "stakeGbp": 1230.0,
+        "hitRatePct": 23.39,
+        "losses": 95,
+        "profitGbp": 108.2,
+        "roiPct": 8.73,
+        "selections": 124,
+        "stakeGbp": 1240.0,
         "wins": 29
       },
       "btts": {
@@ -29426,13 +29561,13 @@
         "wins": 10
       },
       "draw": {
-        "hitRatePct": 21.65,
+        "hitRatePct": 22.45,
         "losses": 76,
-        "profitGbp": -25.2,
-        "roiPct": -2.6,
-        "selections": 97,
-        "stakeGbp": 970.0,
-        "wins": 21
+        "profitGbp": 3.8,
+        "roiPct": 0.39,
+        "selections": 98,
+        "stakeGbp": 980.0,
+        "wins": 22
       },
       "home_win": {
         "hitRatePct": 39.61,
@@ -29471,33 +29606,33 @@
         "wins": 0
       },
       "under25": {
-        "hitRatePct": 43.4,
+        "hitRatePct": 43.75,
         "losses": 90,
-        "profitGbp": -13.2,
-        "roiPct": -0.83,
-        "selections": 159,
-        "stakeGbp": 1590.0,
-        "wins": 69
+        "profitGbp": -3.2,
+        "roiPct": -0.2,
+        "selections": 160,
+        "stakeGbp": 1600.0,
+        "wins": 70
       },
       "under35": {
-        "hitRatePct": 75.31,
+        "hitRatePct": 75.61,
         "losses": 20,
-        "profitGbp": 184.4,
-        "roiPct": 22.77,
-        "selections": 81,
-        "stakeGbp": 810.0,
-        "wins": 61
+        "profitGbp": 188.2,
+        "roiPct": 22.95,
+        "selections": 82,
+        "stakeGbp": 820.0,
+        "wins": 62
       }
     },
     "byProbabilityBand": {
       "50–59.9%": {
-        "hitRatePct": 54.96,
+        "hitRatePct": 55.3,
         "losses": 59,
-        "profitGbp": 188.0,
-        "roiPct": 14.35,
-        "selections": 131,
-        "stakeGbp": 1310.0,
-        "wins": 72
+        "profitGbp": 198.0,
+        "roiPct": 15.0,
+        "selections": 132,
+        "stakeGbp": 1320.0,
+        "wins": 73
       },
       "60–69.9%": {
         "hitRatePct": 62.34,
@@ -29509,13 +29644,13 @@
         "wins": 48
       },
       "70–79.9%": {
-        "hitRatePct": 68.97,
+        "hitRatePct": 70.0,
         "losses": 9,
-        "profitGbp": 25.1,
-        "roiPct": 8.66,
-        "selections": 29,
-        "stakeGbp": 290.0,
-        "wins": 20
+        "profitGbp": 28.9,
+        "roiPct": 9.63,
+        "selections": 30,
+        "stakeGbp": 300.0,
+        "wins": 21
       },
       "80%+": {
         "hitRatePct": 66.67,
@@ -29527,35 +29662,35 @@
         "wins": 2
       },
       "Under 50%": {
-        "hitRatePct": 30.35,
-        "losses": 335,
-        "profitGbp": 134.0,
-        "roiPct": 2.79,
-        "selections": 481,
-        "stakeGbp": 4810.0,
-        "wins": 146
+        "hitRatePct": 30.43,
+        "losses": 336,
+        "profitGbp": 153.0,
+        "roiPct": 3.17,
+        "selections": 483,
+        "stakeGbp": 4830.0,
+        "wins": 147
       }
     },
     "positiveEdges": {
-      "hitRatePct": 39.94,
-      "losses": 433,
-      "profitGbp": 382.6,
-      "roiPct": 5.31,
-      "selections": 721,
-      "stakeGbp": 7210.0,
-      "wins": 288
+      "hitRatePct": 40.14,
+      "losses": 434,
+      "profitGbp": 415.4,
+      "roiPct": 5.73,
+      "selections": 725,
+      "stakeGbp": 7250.0,
+      "wins": 291
     },
     "positiveEdges60Plus": {
-      "hitRatePct": 64.22,
+      "hitRatePct": 64.55,
       "losses": 39,
-      "profitGbp": 60.6,
-      "roiPct": 5.56,
-      "selections": 109,
-      "stakeGbp": 1090.0,
-      "wins": 70
+      "profitGbp": 64.4,
+      "roiPct": 5.85,
+      "selections": 110,
+      "stakeGbp": 1100.0,
+      "wins": 71
     },
     "primaryDefinition": "Recorded positive theoretical-edge selections only; £10 flat hypothetical stakes.",
     "stakePerPickGbp": 10.0
   },
-  "updatedAtUtc": "2026-12-04T10:50:16.877160+00:00"
+  "updatedAtUtc": "2026-12-04T14:55:47.023764+00:00"
 }

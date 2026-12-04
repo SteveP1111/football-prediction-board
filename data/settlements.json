@@ -13011,5 +13011,36 @@
       "under35": 0.69544
     },
     "score": "2-1"
+  },
+  "2026-12-03|E0|tottenham|fulham": {
+    "away": "Fulham",
+    "b31Outcomes": [],
+    "date": "2026-12-03",
+    "division": "E0",
+    "home": "Tottenham",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.28424,
+      "btts": 0.4909,
+      "draw": 0.26815,
+      "home_win": 0.44761,
+      "no_btts": 0.5091,
+      "over25": 0.44417,
+      "over35": 0.23251,
+      "under25": 0.55583,
+      "under35": 0.76749
+    },
+    "score": "1-1"
   }
 }
