@@ -1,71 +1,71 @@
 {
   "b31Available": false,
-  "capturedAt": "2026-12-03T07:31:59.767758+00:00",
-  "date": "2026-12-03",
+  "capturedAt": "2026-12-04T10:49:51.765063+00:00",
+  "date": "2026-12-04",
   "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
   "games": [
     {
-      "away": "Fulham",
-      "awayKey": "fulham",
+      "away": "West Ham",
+      "awayKey": "west ham",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2026-12-03",
-      "division": "E0",
-      "home": "Tottenham",
-      "homeKey": "tottenham",
-      "id": "2026-12-03|E0|tottenham|fulham",
+      "date": "2026-12-04",
+      "division": "E1",
+      "home": "Sheff Utd",
+      "homeKey": "sheffield united",
+      "id": "2026-12-04|E1|sheffield united|west ham",
       "kickoff": "20:00",
-      "league": "Premier League",
+      "league": "Championship",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.3479,
-        "expectedAway": 1.056,
-        "expectedHome": 1.398,
-        "expectedTotal": 2.453,
+        "cleanSheetRisk": 0.27131,
+        "expectedAway": 1.304,
+        "expectedHome": 1.577,
+        "expectedTotal": 2.881,
         "goalBands": {
-          "0-1": 0.297,
-          "2": 0.25883,
-          "3": 0.21167,
-          "4+": 0.23251
+          "0-1": 0.21759,
+          "2": 0.23271,
+          "3": 0.2235,
+          "4+": 0.3262
         },
         "markets": {
-          "away_win": 0.28424,
-          "btts": 0.4909,
-          "draw": 0.26815,
-          "home_win": 0.44761,
-          "no_btts": 0.5091,
-          "over25": 0.44417,
-          "over35": 0.23251,
-          "under25": 0.55583,
-          "under35": 0.76749
+          "away_win": 0.31614,
+          "btts": 0.57812,
+          "draw": 0.24612,
+          "home_win": 0.43774,
+          "no_btts": 0.42188,
+          "over25": 0.5497,
+          "over35": 0.3262,
+          "under25": 0.4503,
+          "under35": 0.6738
         },
-        "modalProbability": 0.1269,
+        "modalProbability": 0.11531,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 6,
-        "sampleHome": 6,
+        "sampleAway": 9,
+        "sampleHome": 9,
         "topScores": [
           {
-            "p": 0.1269,
+            "p": 0.11531,
             "score": "1-1"
           },
           {
-            "p": 0.12019,
-            "score": "1-0"
-          },
-          {
-            "p": 0.0908,
-            "score": "0-1"
-          },
-          {
-            "p": 0.08868,
+            "p": 0.09092,
             "score": "2-1"
           },
           {
-            "p": 0.086,
-            "score": "0-0"
+            "p": 0.0884,
+            "score": "1-0"
+          },
+          {
+            "p": 0.07521,
+            "score": "1-2"
+          },
+          {
+            "p": 0.07313,
+            "score": "0-1"
           }
         ]
       }
@@ -73,5 +73,5 @@
   ],
   "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
   "status": "frozen-prekickoff",
-  "trainingCurrentCount": 962
+  "trainingCurrentCount": 994
 }
