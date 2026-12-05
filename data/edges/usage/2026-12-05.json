@@ -1,0 +1,51 @@
+{
+  "completedAtUtc": "2026-12-05T03:07:47.802594+00:00",
+  "confidenceQualifyingRequests": 4,
+  "confidenceRequestsByMarket": {
+    "alternate_totals": 0,
+    "btts": 4
+  },
+  "confidenceRequestsExecuted": 4,
+  "confidenceSelectionPolicy": "Prioritise BTTS 55%+, use unused slots for Over/Under 3.5 55%+; standard 2.5 totals remain batch-priced; skip already-priced outcomes",
+  "date": "2026-12-05",
+  "endRemaining": 465,
+  "extraMarketRequestsCap": 4,
+  "forecastCapturedAt": "2026-12-05T03:07:14.097475+00:00",
+  "plannedMaxCredits": 12,
+  "requestedSports": [
+    "soccer_epl",
+    "soccer_efl_champ",
+    "soccer_england_league1",
+    "soccer_england_league2"
+  ],
+  "reserveCredits": 100,
+  "selectionPolicy": "BTTS Yes/No 55%+, Over/Under 3.5 55%+; standard Over/Under 2.5 already fetched by league, skip already-priced outcomes",
+  "spentCredits": 12,
+  "startRemaining": 477,
+  "startedAtUtc": "2026-12-05T03:07:46.101696+00:00",
+  "status": "complete",
+  "summary": {
+    "bttsCoverage": {
+      "lowCoverageWarning": false,
+      "matchedCoveragePct": 22.22,
+      "matchedForecastFixtures": 18,
+      "qualified55MatchedFixtures": 10,
+      "qualifiedCoveragePct": 40.0,
+      "quotedFixtures": 4,
+      "quotedOutcomes": 8,
+      "quotedQualifiedFixtures": 4,
+      "supportedForecastFixtures": 20,
+      "warning": null
+    },
+    "coverageWarnings": [],
+    "forecastFixtures": 27,
+    "marketsPriced": 104,
+    "matchedFixtures": 18,
+    "oddsEvents": 69,
+    "positiveEdges": 50,
+    "unmatchedForecasts": 9,
+    "unmatchedReasons": {
+      "unmatched_or_ambiguous_name": 51
+    }
+  }
+}
