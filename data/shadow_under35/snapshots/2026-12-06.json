@@ -1,0 +1,63 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Fulham",
+      "date": "2026-12-06",
+      "division": "E0",
+      "fixtureId": "2026-12-06|E0|everton|fulham",
+      "home": "Everton",
+      "kickoffLocal": "2026-12-06T14:00:00+00:00",
+      "originalUnder35": 0.76853,
+      "shadowUnder35": 0.73106338
+    },
+    {
+      "away": "Sunderland",
+      "date": "2026-12-06",
+      "division": "E0",
+      "fixtureId": "2026-12-06|E0|newcastle|sunderland",
+      "home": "Newcastle",
+      "kickoffLocal": "2026-12-06T14:00:00+00:00",
+      "originalUnder35": 0.67766,
+      "shadowUnder35": 0.65003635
+    },
+    {
+      "away": "Arsenal",
+      "date": "2026-12-06",
+      "division": "E0",
+      "fixtureId": "2026-12-06|E0|tottenham|arsenal",
+      "home": "Tottenham",
+      "kickoffLocal": "2026-12-06T16:30:00+00:00",
+      "originalUnder35": 0.75305,
+      "shadowUnder35": 0.71689701
+    },
+    {
+      "away": "Preston",
+      "date": "2026-12-06",
+      "division": "E1",
+      "fixtureId": "2026-12-06|E1|burnley|preston",
+      "home": "Burnley",
+      "kickoffLocal": "2026-12-06T12:00:00+00:00",
+      "originalUnder35": 0.68257,
+      "shadowUnder35": 0.65430268
+    }
+  ],
+  "originalCapturedAt": "2026-12-06T02:47:03.308939+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-12-06T02:47:14.953443+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-12-06",
+  "sourceSnapshotSha256": "791d75410d63e3c64b06b9900b1b23d9aeb0d32e56a292b13e2554a98d67c8d8",
+  "status": "frozen-prekickoff"
+}

@@ -251,22 +251,29 @@
       "forecasts": 27,
       "graded": 0,
       "pending": 27
+    },
+    "2026-12-06": {
+      "accuracyPct": null,
+      "correct": 0,
+      "forecasts": 4,
+      "graded": 0,
+      "pending": 4
     }
   },
   "byLeague": {
     "E0": {
       "accuracyPct": 55.22,
       "correct": 37,
-      "forecasts": 77,
+      "forecasts": 80,
       "graded": 67,
-      "pending": 10
+      "pending": 13
     },
     "E1": {
       "accuracyPct": 52.27,
       "correct": 46,
-      "forecasts": 107,
+      "forecasts": 108,
       "graded": 88,
-      "pending": 19
+      "pending": 20
     },
     "E2": {
       "accuracyPct": 59.3,
@@ -294,25 +301,25 @@
     "No": {
       "accuracyPct": 53.33,
       "correct": 24,
-      "forecasts": 51,
+      "forecasts": 52,
       "graded": 45,
-      "pending": 6
+      "pending": 7
     },
     "Yes": {
       "accuracyPct": 56.65,
       "correct": 196,
-      "forecasts": 401,
+      "forecasts": 404,
       "graded": 346,
-      "pending": 55
+      "pending": 58
     }
   },
   "byProbabilityBand": {
     "50–59.9%": {
       "accuracyPct": 58.2,
       "correct": 181,
-      "forecasts": 355,
+      "forecasts": 359,
       "graded": 311,
-      "pending": 44
+      "pending": 48
     },
     "60–69.9%": {
       "accuracyPct": 48.75,
@@ -775,19 +782,31 @@
       "qualified55MatchedFixtures": 10,
       "supportedLeagueForecasts": 20,
       "warning": "BTTS quotes cover fewer than 25% of bookmaker-matched fixtures."
+    },
+    "2026-12-06": {
+      "allLeagueForecasts": 4,
+      "bookmakerMatchedFixtures": null,
+      "bttsQuotedFixtures": null,
+      "bttsQuotedOutcomes": null,
+      "captureAvailable": false,
+      "lowCoverageWarning": false,
+      "matchedCoveragePct": null,
+      "qualified55MatchedFixtures": null,
+      "supportedLeagueForecasts": 4,
+      "warning": null
     }
   },
   "definition": "Highest original BTTS Yes/No probability per fixture; ties favour Yes.",
   "model": "original frozen experimental Scoreline Model",
-  "mostRecentDay": "2026-12-05",
+  "mostRecentDay": "2026-12-06",
   "note": "Forecast accuracy uses verified final scores even without bookmaker prices. No odds, stakes, ROI or profitable-edge conclusions are inferred.",
   "schemaVersion": 1,
   "settledForecasts": 391,
   "summary": {
     "accuracyPct": 56.27,
     "correct": 220,
-    "forecasts": 452,
+    "forecasts": 456,
     "graded": 391,
-    "pending": 61
+    "pending": 65
   }
 }
