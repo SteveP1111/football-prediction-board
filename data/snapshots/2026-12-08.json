@@ -1,0 +1,539 @@
+{
+  "b31Available": false,
+  "capturedAt": "2026-12-08T07:17:57.603882+00:00",
+  "date": "2026-12-08",
+  "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
+  "games": [
+    {
+      "away": "Norwich",
+      "awayKey": "norwich",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-08",
+      "division": "E1",
+      "home": "Blackburn",
+      "homeKey": "blackburn rovers",
+      "id": "2026-12-08|E1|blackburn rovers|norwich",
+      "kickoff": "19:45",
+      "league": "Championship",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.23541,
+        "expectedAway": 1.446,
+        "expectedHome": 1.461,
+        "expectedTotal": 2.907,
+        "goalBands": {
+          "0-1": 0.21345,
+          "2": 0.23086,
+          "3": 0.22371,
+          "4+": 0.33198
+        },
+        "markets": {
+          "away_win": 0.37312,
+          "btts": 0.58715,
+          "draw": 0.2474,
+          "home_win": 0.37948,
+          "no_btts": 0.41285,
+          "over25": 0.55569,
+          "over35": 0.33198,
+          "under25": 0.44431,
+          "under35": 0.66802
+        },
+        "modalProbability": 0.11543,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.11543,
+            "score": "1-1"
+          },
+          {
+            "p": 0.0843,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08348,
+            "score": "1-2"
+          },
+          {
+            "p": 0.0798,
+            "score": "1-0"
+          },
+          {
+            "p": 0.07902,
+            "score": "0-1"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Sheff Utd",
+      "awayKey": "sheffield united",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-08",
+      "division": "E1",
+      "home": "Millwall",
+      "homeKey": "millwall",
+      "id": "2026-12-08|E1|millwall|sheffield united",
+      "kickoff": "19:45",
+      "league": "Championship",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.2794,
+        "expectedAway": 1.275,
+        "expectedHome": 1.523,
+        "expectedTotal": 2.798,
+        "goalBands": {
+          "0-1": 0.23149,
+          "2": 0.23854,
+          "3": 0.22245,
+          "4+": 0.30753
+        },
+        "markets": {
+          "away_win": 0.31864,
+          "btts": 0.56339,
+          "draw": 0.25074,
+          "home_win": 0.43062,
+          "no_btts": 0.43661,
+          "over25": 0.52997,
+          "over35": 0.30753,
+          "under25": 0.47003,
+          "under35": 0.69247
+        },
+        "modalProbability": 0.11834,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.11834,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09281,
+            "score": "1-0"
+          },
+          {
+            "p": 0.09008,
+            "score": "2-1"
+          },
+          {
+            "p": 0.07772,
+            "score": "0-1"
+          },
+          {
+            "p": 0.07545,
+            "score": "1-2"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Wolves",
+      "awayKey": "wolverhampton wanderers",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-08",
+      "division": "E1",
+      "home": "QPR",
+      "homeKey": "queens park rangers",
+      "id": "2026-12-08|E1|queens park rangers|wolverhampton wanderers",
+      "kickoff": "19:45",
+      "league": "Championship",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.30788,
+        "expectedAway": 1.178,
+        "expectedHome": 1.526,
+        "expectedTotal": 2.704,
+        "goalBands": {
+          "0-1": 0.24786,
+          "2": 0.24468,
+          "3": 0.22057,
+          "4+": 0.28688
+        },
+        "markets": {
+          "away_win": 0.29348,
+          "btts": 0.5417,
+          "draw": 0.25342,
+          "home_win": 0.4531,
+          "no_btts": 0.4583,
+          "over25": 0.50745,
+          "over35": 0.28688,
+          "under25": 0.49255,
+          "under35": 0.71312
+        },
+        "modalProbability": 0.12031,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.12031,
+            "score": "1-1"
+          },
+          {
+            "p": 0.10213,
+            "score": "1-0"
+          },
+          {
+            "p": 0.09182,
+            "score": "2-1"
+          },
+          {
+            "p": 0.07882,
+            "score": "0-1"
+          },
+          {
+            "p": 0.07794,
+            "score": "2-0"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Bolton",
+      "awayKey": "bolton",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-08",
+      "division": "E1",
+      "home": "Swansea",
+      "homeKey": "swansea",
+      "id": "2026-12-08|E1|swansea|bolton",
+      "kickoff": "19:45",
+      "league": "Championship",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.29994,
+        "expectedAway": 1.204,
+        "expectedHome": 1.747,
+        "expectedTotal": 2.951,
+        "goalBands": {
+          "0-1": 0.20654,
+          "2": 0.22765,
+          "3": 0.22395,
+          "4+": 0.34186
+        },
+        "markets": {
+          "away_win": 0.26333,
+          "btts": 0.57806,
+          "draw": 0.23554,
+          "home_win": 0.50113,
+          "no_btts": 0.42194,
+          "over25": 0.56581,
+          "over35": 0.34186,
+          "under25": 0.43419,
+          "under35": 0.65814
+        },
+        "modalProbability": 0.10997,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.10997,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09607,
+            "score": "2-1"
+          },
+          {
+            "p": 0.09133,
+            "score": "1-0"
+          },
+          {
+            "p": 0.07978,
+            "score": "2-0"
+          },
+          {
+            "p": 0.06621,
+            "score": "1-2"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Cardiff",
+      "awayKey": "cardiff",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-08",
+      "division": "E1",
+      "home": "West Brom",
+      "homeKey": "west bromwich albion",
+      "id": "2026-12-08|E1|west bromwich albion|cardiff",
+      "kickoff": "19:45",
+      "league": "Championship",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.38554,
+        "expectedAway": 0.953,
+        "expectedHome": 1.738,
+        "expectedTotal": 2.691,
+        "goalBands": {
+          "0-1": 0.25022,
+          "2": 0.24551,
+          "3": 0.22025,
+          "4+": 0.28402
+        },
+        "markets": {
+          "away_win": 0.20533,
+          "btts": 0.50643,
+          "draw": 0.23612,
+          "home_win": 0.55855,
+          "no_btts": 0.49357,
+          "over25": 0.50428,
+          "over35": 0.28402,
+          "under25": 0.49572,
+          "under35": 0.71598
+        },
+        "modalProbability": 0.11783,
+        "modalScore": "1-0",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.11783,
+            "score": "1-0"
+          },
+          {
+            "p": 0.11231,
+            "score": "1-1"
+          },
+          {
+            "p": 0.10241,
+            "score": "2-0"
+          },
+          {
+            "p": 0.09761,
+            "score": "2-1"
+          },
+          {
+            "p": 0.06778,
+            "score": "0-0"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Charlton",
+      "awayKey": "charlton",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-08",
+      "division": "E1",
+      "home": "Wrexham",
+      "homeKey": "wrexham",
+      "id": "2026-12-08|E1|wrexham|charlton",
+      "kickoff": "19:45",
+      "league": "Championship",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.36483,
+        "expectedAway": 1.008,
+        "expectedHome": 1.717,
+        "expectedTotal": 2.726,
+        "goalBands": {
+          "0-1": 0.24404,
+          "2": 0.24332,
+          "3": 0.22107,
+          "4+": 0.29157
+        },
+        "markets": {
+          "away_win": 0.22135,
+          "btts": 0.52113,
+          "draw": 0.23858,
+          "home_win": 0.54007,
+          "no_btts": 0.47887,
+          "over25": 0.51264,
+          "over35": 0.29157,
+          "under25": 0.48736,
+          "under35": 0.70843
+        },
+        "modalProbability": 0.11343,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.11343,
+            "score": "1-1"
+          },
+          {
+            "p": 0.11249,
+            "score": "1-0"
+          },
+          {
+            "p": 0.0974,
+            "score": "2-1"
+          },
+          {
+            "p": 0.09659,
+            "score": "2-0"
+          },
+          {
+            "p": 0.06605,
+            "score": "0-1"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Watford",
+      "awayKey": "watford",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-08",
+      "division": "E1",
+      "home": "Birmingham",
+      "homeKey": "birmingham",
+      "id": "2026-12-08|E1|birmingham|watford",
+      "kickoff": "20:00",
+      "league": "Championship",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.35683,
+        "expectedAway": 1.03,
+        "expectedHome": 1.937,
+        "expectedTotal": 2.967,
+        "goalBands": {
+          "0-1": 0.20412,
+          "2": 0.22649,
+          "3": 0.224,
+          "4+": 0.34539
+        },
+        "markets": {
+          "away_win": 0.19694,
+          "btts": 0.55042,
+          "draw": 0.21826,
+          "home_win": 0.5848,
+          "no_btts": 0.44958,
+          "over25": 0.56939,
+          "over35": 0.34539,
+          "under25": 0.43061,
+          "under35": 0.65461
+        },
+        "modalProbability": 0.10268,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.10268,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09965,
+            "score": "1-0"
+          },
+          {
+            "p": 0.09943,
+            "score": "2-1"
+          },
+          {
+            "p": 0.09649,
+            "score": "2-0"
+          },
+          {
+            "p": 0.06418,
+            "score": "3-1"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Middlesbrough",
+      "awayKey": "middlesbrough",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-08",
+      "division": "E1",
+      "home": "West Ham",
+      "homeKey": "west ham",
+      "id": "2026-12-08|E1|west ham|middlesbrough",
+      "kickoff": "20:00",
+      "league": "Championship",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.27349,
+        "expectedAway": 1.296,
+        "expectedHome": 1.619,
+        "expectedTotal": 2.915,
+        "goalBands": {
+          "0-1": 0.21216,
+          "2": 0.23027,
+          "3": 0.22377,
+          "4+": 0.3338
+        },
+        "markets": {
+          "away_win": 0.30676,
+          "btts": 0.58257,
+          "draw": 0.24349,
+          "home_win": 0.44975,
+          "no_btts": 0.41743,
+          "over25": 0.55757,
+          "over35": 0.3338,
+          "under25": 0.44243,
+          "under35": 0.6662
+        },
+        "modalProbability": 0.11373,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.11373,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09205,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08772,
+            "score": "1-0"
+          },
+          {
+            "p": 0.07372,
+            "score": "1-2"
+          },
+          {
+            "p": 0.071,
+            "score": "2-0"
+          }
+        ]
+      }
+    }
+  ],
+  "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+  "status": "frozen-prekickoff",
+  "trainingCurrentCount": 1028
+}

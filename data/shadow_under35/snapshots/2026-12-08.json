@@ -1,0 +1,103 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Norwich",
+      "date": "2026-12-08",
+      "division": "E1",
+      "fixtureId": "2026-12-08|E1|blackburn rovers|norwich",
+      "home": "Blackburn",
+      "kickoffLocal": "2026-12-08T19:45:00+00:00",
+      "originalUnder35": 0.66802,
+      "shadowUnder35": 0.64168909
+    },
+    {
+      "away": "Sheff Utd",
+      "date": "2026-12-08",
+      "division": "E1",
+      "fixtureId": "2026-12-08|E1|millwall|sheffield united",
+      "home": "Millwall",
+      "kickoffLocal": "2026-12-08T19:45:00+00:00",
+      "originalUnder35": 0.69247,
+      "shadowUnder35": 0.66293703
+    },
+    {
+      "away": "Wolves",
+      "date": "2026-12-08",
+      "division": "E1",
+      "fixtureId": "2026-12-08|E1|queens park rangers|wolverhampton wanderers",
+      "home": "QPR",
+      "kickoffLocal": "2026-12-08T19:45:00+00:00",
+      "originalUnder35": 0.71312,
+      "shadowUnder35": 0.6810978
+    },
+    {
+      "away": "Bolton",
+      "date": "2026-12-08",
+      "division": "E1",
+      "fixtureId": "2026-12-08|E1|swansea|bolton",
+      "home": "Swansea",
+      "kickoffLocal": "2026-12-08T19:45:00+00:00",
+      "originalUnder35": 0.65814,
+      "shadowUnder35": 0.63317152
+    },
+    {
+      "away": "Cardiff",
+      "date": "2026-12-08",
+      "division": "E1",
+      "fixtureId": "2026-12-08|E1|west bromwich albion|cardiff",
+      "home": "West Brom",
+      "kickoffLocal": "2026-12-08T19:45:00+00:00",
+      "originalUnder35": 0.71598,
+      "shadowUnder35": 0.68363041
+    },
+    {
+      "away": "Charlton",
+      "date": "2026-12-08",
+      "division": "E1",
+      "fixtureId": "2026-12-08|E1|wrexham|charlton",
+      "home": "Wrexham",
+      "kickoffLocal": "2026-12-08T19:45:00+00:00",
+      "originalUnder35": 0.70843,
+      "shadowUnder35": 0.67695415
+    },
+    {
+      "away": "Watford",
+      "date": "2026-12-08",
+      "division": "E1",
+      "fixtureId": "2026-12-08|E1|birmingham|watford",
+      "home": "Birmingham",
+      "kickoffLocal": "2026-12-08T20:00:00+00:00",
+      "originalUnder35": 0.65461,
+      "shadowUnder35": 0.63013698
+    },
+    {
+      "away": "Middlesbrough",
+      "date": "2026-12-08",
+      "division": "E1",
+      "fixtureId": "2026-12-08|E1|west ham|middlesbrough",
+      "home": "West Ham",
+      "kickoffLocal": "2026-12-08T20:00:00+00:00",
+      "originalUnder35": 0.6662,
+      "shadowUnder35": 0.64011729
+    }
+  ],
+  "originalCapturedAt": "2026-12-08T07:17:57.603882+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-12-08T07:18:11.044973+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-12-08",
+  "sourceSnapshotSha256": "4468219a5c9302e19b49688e0eb3eb30d56a3ecf8b210f151f77ec7d3acba1ac",
+  "status": "frozen-prekickoff"
+}

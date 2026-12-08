@@ -1,51 +1,20 @@
 {
   "fixtureDateRange": [
     "2026-12-04",
-    "2026-12-06"
+    "2026-12-08"
   ],
-  "fixtureFallback": "Guardian confirmed no covered league fixtures",
-  "refreshed": "2026-12-07T19:43:05.174839+00:00",
+  "fixtureFallback": "Guardian dated fixture page",
+  "fixtureFallbackGames": 8,
+  "refreshed": "2026-12-08T07:17:57.603882+00:00",
   "resultsByLeague": {
-    "E0": 130,
-    "E1": 216,
-    "E2": 203,
-    "E3": 211,
-    "EC": 235
+    "E0": 140,
+    "E1": 228,
+    "E2": 204,
+    "E3": 213,
+    "EC": 243
   },
-  "resultsCount": 995,
-  "resultsFallback": {
-    "attemptedDates": [
-      "2026-12-01",
-      "2026-12-04",
-      "2026-12-05",
-      "2026-12-06"
-    ],
-    "conflicts": [],
-    "fullyConfirmed": 0,
-    "sourceErrors": [],
-    "sourceUrls": [
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261204&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261205&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261206&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261201&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261205&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261205&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261205&limit=100",
-      "https://www.footballwebpages.co.uk/20261201",
-      "https://www.footballwebpages.co.uk/20261204",
-      "https://www.footballwebpages.co.uk/20261205",
-      "https://www.footballwebpages.co.uk/20261206"
-    ],
-    "sources": [
-      "ESPN full-time scoreboard",
-      "Football Web Pages full-time results"
-    ],
-    "unconfirmed": 34
-  },
-  "resultsLatestDate": "2026-12-03",
-  "resultsSettlementLatestDate": "2026-12-03",
+  "resultsCount": 1028,
+  "resultsLatestDate": "2026-12-06",
   "sources": [
     "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
     "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
@@ -58,12 +27,7 @@
     "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
     "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
     "https://www.football-data.co.uk/fixtures.csv",
-    "https://www.theguardian.com/football/fixtures/2026/Dec/07"
+    "https://www.theguardian.com/football/fixtures/2026/Dec/08"
   ],
-  "verifiedFallbackSettlements": 0,
-  "warnings": [
-    "NO COVERED LEAGUE FIXTURES on this date (verified Guardian listing)",
-    "RESULTS COVERAGE BEHIND: latest verified result 2026-12-03",
-    "RESULTS FALLBACK UNCONFIRMED: 34 frozen fixtures remain pending"
-  ]
+  "warnings": []
 }
