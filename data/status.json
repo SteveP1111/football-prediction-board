@@ -3,7 +3,7 @@
     "2026-12-08",
     "2026-12-10"
   ],
-  "refreshed": "2026-12-08T18:35:45.369294+00:00",
+  "refreshed": "2026-12-09T06:11:06.247300+00:00",
   "resultsByLeague": {
     "E0": 140,
     "E1": 228,
@@ -12,7 +12,25 @@
     "EC": 243
   },
   "resultsCount": 1028,
+  "resultsFallback": {
+    "attemptedDates": [
+      "2026-12-08"
+    ],
+    "conflicts": [],
+    "fullyConfirmed": 0,
+    "sourceErrors": [],
+    "sourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261208&limit=100",
+      "https://www.footballwebpages.co.uk/20261208"
+    ],
+    "sources": [
+      "ESPN full-time scoreboard",
+      "Football Web Pages full-time results"
+    ],
+    "unconfirmed": 8
+  },
   "resultsLatestDate": "2026-12-06",
+  "resultsSettlementLatestDate": "2026-12-06",
   "sources": [
     "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
     "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
@@ -26,5 +44,9 @@
     "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
     "https://www.football-data.co.uk/fixtures.csv"
   ],
-  "warnings": []
+  "verifiedFallbackSettlements": 0,
+  "warnings": [
+    "RESULTS COVERAGE BEHIND: latest verified result 2026-12-06",
+    "RESULTS FALLBACK UNCONFIRMED: 8 frozen fixtures remain pending"
+  ]
 }

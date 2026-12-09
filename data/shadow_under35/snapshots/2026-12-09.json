@@ -1,0 +1,103 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Bristol City",
+      "date": "2026-12-09",
+      "division": "E1",
+      "fixtureId": "2026-12-09|E1|derby|bristol city",
+      "home": "Derby",
+      "kickoffLocal": "2026-12-09T19:45:00+00:00",
+      "originalUnder35": 0.73342,
+      "shadowUnder35": 0.69917453
+    },
+    {
+      "away": "Stoke",
+      "date": "2026-12-09",
+      "division": "E1",
+      "fixtureId": "2026-12-09|E1|lincoln|stoke",
+      "home": "Lincoln",
+      "kickoffLocal": "2026-12-09T19:45:00+00:00",
+      "originalUnder35": 0.71963,
+      "shadowUnder35": 0.68686912
+    },
+    {
+      "away": "Portsmouth",
+      "date": "2026-12-09",
+      "division": "E1",
+      "fixtureId": "2026-12-09|E1|preston|portsmouth",
+      "home": "Preston",
+      "kickoffLocal": "2026-12-09T19:45:00+00:00",
+      "originalUnder35": 0.78369,
+      "shadowUnder35": 0.74511969
+    },
+    {
+      "away": "Burnley",
+      "date": "2026-12-09",
+      "division": "E1",
+      "fixtureId": "2026-12-09|E1|southampton|burnley",
+      "home": "Southampton",
+      "kickoffLocal": "2026-12-09T20:00:00+00:00",
+      "originalUnder35": 0.6183,
+      "shadowUnder35": 0.59915584
+    },
+    {
+      "away": "Tamworth",
+      "date": "2026-12-09",
+      "division": "EC",
+      "fixtureId": "2026-12-09|EC|barrow|tamworth",
+      "home": "Barrow",
+      "kickoffLocal": "2026-12-09T19:45:00+00:00",
+      "originalUnder35": 0.62268,
+      "shadowUnder35": 0.60287272
+    },
+    {
+      "away": "Halifax",
+      "date": "2026-12-09",
+      "division": "EC",
+      "fixtureId": "2026-12-09|EC|gateshead|fc halifax town",
+      "home": "Gateshead",
+      "kickoffLocal": "2026-12-09T19:45:00+00:00",
+      "originalUnder35": 0.64557,
+      "shadowUnder35": 0.62238546
+    },
+    {
+      "away": "Fylde",
+      "date": "2026-12-09",
+      "division": "EC",
+      "fixtureId": "2026-12-09|EC|scunthorpe|fylde",
+      "home": "Scunthorpe",
+      "kickoffLocal": "2026-12-09T19:45:00+00:00",
+      "originalUnder35": 0.56744,
+      "shadowUnder35": 0.55630475
+    },
+    {
+      "away": "Wealdstone",
+      "date": "2026-12-09",
+      "division": "EC",
+      "fixtureId": "2026-12-09|EC|yeovil|wealdstone",
+      "home": "Yeovil",
+      "kickoffLocal": "2026-12-09T19:45:00+00:00",
+      "originalUnder35": 0.58826,
+      "shadowUnder35": 0.5737858
+    }
+  ],
+  "originalCapturedAt": "2026-12-09T06:11:06.247300+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-12-09T06:11:18.100059+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-12-09",
+  "sourceSnapshotSha256": "a9c6a8b7cb55144a9bd9bdb6016f6cde8db595d09f9af46934403cdc7a3622c0",
+  "status": "frozen-prekickoff"
+}
