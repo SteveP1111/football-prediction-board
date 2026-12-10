@@ -1,0 +1,77 @@
+{
+  "b31Available": false,
+  "capturedAt": "2026-12-10T09:58:14.255241+00:00",
+  "date": "2026-12-10",
+  "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
+  "games": [
+    {
+      "away": "Sheffield Weds",
+      "awayKey": "sheffield wednesday",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-10",
+      "division": "E2",
+      "home": "Leicester",
+      "homeKey": "leicester city",
+      "id": "2026-12-10|E2|leicester city|sheffield wednesday",
+      "kickoff": "20:00",
+      "league": "League One",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.28964,
+        "expectedAway": 1.239,
+        "expectedHome": 1.472,
+        "expectedTotal": 2.711,
+        "goalBands": {
+          "0-1": 0.24671,
+          "2": 0.24428,
+          "3": 0.22073,
+          "4+": 0.28829
+        },
+        "markets": {
+          "away_win": 0.31883,
+          "btts": 0.5473,
+          "draw": 0.25557,
+          "home_win": 0.4256,
+          "no_btts": 0.4527,
+          "over25": 0.50901,
+          "over35": 0.28829,
+          "under25": 0.49099,
+          "under35": 0.71171
+        },
+        "modalProbability": 0.12124,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 8,
+        "topScores": [
+          {
+            "p": 0.12124,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09784,
+            "score": "1-0"
+          },
+          {
+            "p": 0.08921,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08238,
+            "score": "0-1"
+          },
+          {
+            "p": 0.07511,
+            "score": "1-2"
+          }
+        ]
+      }
+    }
+  ],
+  "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+  "status": "frozen-prekickoff",
+  "trainingCurrentCount": 1052
+}

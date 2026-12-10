@@ -1,533 +1,71 @@
 {
   "b31Available": false,
-  "capturedAt": "2026-12-09T06:11:06.247300+00:00",
-  "date": "2026-12-09",
+  "capturedAt": "2026-12-10T09:58:14.255241+00:00",
+  "date": "2026-12-10",
   "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
   "games": [
     {
-      "away": "Bristol City",
-      "awayKey": "bristol city",
+      "away": "Sheffield Weds",
+      "awayKey": "sheffield wednesday",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2026-12-09",
-      "division": "E1",
-      "home": "Derby",
-      "homeKey": "derby",
-      "id": "2026-12-09|E1|derby|bristol city",
-      "kickoff": "19:45",
-      "league": "Championship",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.28402,
-        "expectedAway": 1.259,
-        "expectedHome": 1.353,
-        "expectedTotal": 2.612,
-        "goalBands": {
-          "0-1": 0.26511,
-          "2": 0.25035,
-          "3": 0.21796,
-          "4+": 0.26658
-        },
-        "markets": {
-          "away_win": 0.3465,
-          "btts": 0.53095,
-          "draw": 0.26287,
-          "home_win": 0.39064,
-          "no_btts": 0.46905,
-          "over25": 0.48454,
-          "over35": 0.26658,
-          "under25": 0.51546,
-          "under35": 0.73342
-        },
-        "modalProbability": 0.12501,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 9,
-        "sampleHome": 9,
-        "topScores": [
-          {
-            "p": 0.12501,
-            "score": "1-1"
-          },
-          {
-            "p": 0.09932,
-            "score": "1-0"
-          },
-          {
-            "p": 0.09239,
-            "score": "0-1"
-          },
-          {
-            "p": 0.08458,
-            "score": "2-1"
-          },
-          {
-            "p": 0.07868,
-            "score": "1-2"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Stoke",
-      "awayKey": "stoke",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2026-12-09",
-      "division": "E1",
-      "home": "Lincoln",
-      "homeKey": "lincoln",
-      "id": "2026-12-09|E1|lincoln|stoke",
-      "kickoff": "19:45",
-      "league": "Championship",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.27063,
-        "expectedAway": 1.368,
-        "expectedHome": 1.307,
-        "expectedTotal": 2.675,
-        "goalBands": {
-          "0-1": 0.25326,
-          "2": 0.24655,
-          "3": 0.21982,
-          "4+": 0.28037
-        },
-        "markets": {
-          "away_win": 0.38434,
-          "btts": 0.54363,
-          "draw": 0.25945,
-          "home_win": 0.35621,
-          "no_btts": 0.45637,
-          "over25": 0.50019,
-          "over35": 0.28037,
-          "under25": 0.49981,
-          "under35": 0.71963
-        },
-        "modalProbability": 0.12321,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 9,
-        "sampleHome": 9,
-        "topScores": [
-          {
-            "p": 0.12321,
-            "score": "1-1"
-          },
-          {
-            "p": 0.09427,
-            "score": "0-1"
-          },
-          {
-            "p": 0.09008,
-            "score": "1-0"
-          },
-          {
-            "p": 0.08426,
-            "score": "1-2"
-          },
-          {
-            "p": 0.08052,
-            "score": "2-1"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Portsmouth",
-      "awayKey": "portsmouth",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2026-12-09",
-      "division": "E1",
-      "home": "Preston",
-      "homeKey": "preston",
-      "id": "2026-12-09|E1|preston|portsmouth",
-      "kickoff": "19:45",
-      "league": "Championship",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.3207,
-        "expectedAway": 1.137,
-        "expectedHome": 1.239,
-        "expectedTotal": 2.376,
-        "goalBands": {
-          "0-1": 0.31367,
-          "2": 0.26228,
-          "3": 0.20774,
-          "4+": 0.21631
-        },
-        "markets": {
-          "away_win": 0.33634,
-          "btts": 0.4825,
-          "draw": 0.27781,
-          "home_win": 0.38585,
-          "no_btts": 0.5175,
-          "over25": 0.42405,
-          "over35": 0.21631,
-          "under25": 0.57595,
-          "under35": 0.78369
-        },
-        "modalProbability": 0.1309,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 9,
-        "sampleHome": 9,
-        "topScores": [
-          {
-            "p": 0.1309,
-            "score": "1-1"
-          },
-          {
-            "p": 0.1151,
-            "score": "1-0"
-          },
-          {
-            "p": 0.10566,
-            "score": "0-1"
-          },
-          {
-            "p": 0.09291,
-            "score": "0-0"
-          },
-          {
-            "p": 0.08109,
-            "score": "2-1"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Burnley",
-      "awayKey": "burnley",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2026-12-09",
-      "division": "E1",
-      "home": "Southampton",
-      "homeKey": "southampton",
-      "id": "2026-12-09|E1|southampton|burnley",
+      "date": "2026-12-10",
+      "division": "E2",
+      "home": "Leicester",
+      "homeKey": "leicester city",
+      "id": "2026-12-10|E2|leicester city|sheffield wednesday",
       "kickoff": "20:00",
-      "league": "Championship",
+      "league": "League One",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.32542,
-        "expectedAway": 1.123,
-        "expectedHome": 2.007,
-        "expectedTotal": 3.129,
+        "cleanSheetRisk": 0.28964,
+        "expectedAway": 1.239,
+        "expectedHome": 1.472,
+        "expectedTotal": 2.711,
         "goalBands": {
-          "0-1": 0.18065,
-          "2": 0.21421,
-          "3": 0.22344,
-          "4+": 0.3817
+          "0-1": 0.24671,
+          "2": 0.24428,
+          "3": 0.22073,
+          "4+": 0.28829
         },
         "markets": {
-          "away_win": 0.20786,
-          "btts": 0.58389,
-          "draw": 0.21385,
-          "home_win": 0.57829,
-          "no_btts": 0.41611,
-          "over25": 0.60514,
-          "over35": 0.3817,
-          "under25": 0.39486,
-          "under35": 0.6183
+          "away_win": 0.31883,
+          "btts": 0.5473,
+          "draw": 0.25557,
+          "home_win": 0.4256,
+          "no_btts": 0.4527,
+          "over25": 0.50901,
+          "over35": 0.28829,
+          "under25": 0.49099,
+          "under35": 0.71171
         },
-        "modalProbability": 0.09888,
-        "modalScore": "2-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 9,
-        "sampleHome": 9,
-        "topScores": [
-          {
-            "p": 0.09888,
-            "score": "2-1"
-          },
-          {
-            "p": 0.09856,
-            "score": "1-1"
-          },
-          {
-            "p": 0.08808,
-            "score": "2-0"
-          },
-          {
-            "p": 0.08779,
-            "score": "1-0"
-          },
-          {
-            "p": 0.06614,
-            "score": "3-1"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Tamworth",
-      "awayKey": "tamworth",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2026-12-09",
-      "division": "EC",
-      "home": "Barrow",
-      "homeKey": "barrow",
-      "id": "2026-12-09|EC|barrow|tamworth",
-      "kickoff": "19:45",
-      "league": "National League",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.27761,
-        "expectedAway": 1.282,
-        "expectedHome": 1.828,
-        "expectedTotal": 3.11,
-        "goalBands": {
-          "0-1": 0.18335,
-          "2": 0.21572,
-          "3": 0.2236,
-          "4+": 0.37732
-        },
-        "markets": {
-          "away_win": 0.26862,
-          "btts": 0.60629,
-          "draw": 0.22887,
-          "home_win": 0.50252,
-          "no_btts": 0.39371,
-          "over25": 0.60093,
-          "over35": 0.37732,
-          "under25": 0.39907,
-          "under35": 0.62268
-        },
-        "modalProbability": 0.10453,
+        "modalProbability": 0.12124,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 10,
+        "sampleAway": 9,
         "sampleHome": 8,
         "topScores": [
           {
-            "p": 0.10453,
+            "p": 0.12124,
             "score": "1-1"
           },
           {
-            "p": 0.09554,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08156,
+            "p": 0.09784,
             "score": "1-0"
           },
           {
-            "p": 0.07455,
-            "score": "2-0"
-          },
-          {
-            "p": 0.06698,
-            "score": "1-2"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Halifax",
-      "awayKey": "fc halifax town",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2026-12-09",
-      "division": "EC",
-      "home": "Gateshead",
-      "homeKey": "gateshead",
-      "id": "2026-12-09|EC|gateshead|fc halifax town",
-      "kickoff": "19:45",
-      "league": "National League",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.23518,
-        "expectedAway": 1.56,
-        "expectedHome": 1.447,
-        "expectedTotal": 3.007,
-        "goalBands": {
-          "0-1": 0.19804,
-          "2": 0.22349,
-          "3": 0.22404,
-          "4+": 0.35443
-        },
-        "markets": {
-          "away_win": 0.40361,
-          "btts": 0.60411,
-          "draw": 0.24224,
-          "home_win": 0.35414,
-          "no_btts": 0.39589,
-          "over25": 0.57847,
-          "over35": 0.35443,
-          "under25": 0.42153,
-          "under35": 0.64557
-        },
-        "modalProbability": 0.11159,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 10,
-        "sampleHome": 9,
-        "topScores": [
-          {
-            "p": 0.11159,
-            "score": "1-1"
-          },
-          {
-            "p": 0.08704,
-            "score": "1-2"
-          },
-          {
-            "p": 0.08075,
+            "p": 0.08921,
             "score": "2-1"
           },
           {
-            "p": 0.0771,
+            "p": 0.08238,
             "score": "0-1"
           },
           {
-            "p": 0.07153,
-            "score": "1-0"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Fylde",
-      "awayKey": "fylde",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2026-12-09",
-      "division": "EC",
-      "home": "Scunthorpe",
-      "homeKey": "scunthorpe",
-      "id": "2026-12-09|EC|scunthorpe|fylde",
-      "kickoff": "19:45",
-      "league": "National League",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.21216,
-        "expectedAway": 1.55,
-        "expectedHome": 1.808,
-        "expectedTotal": 3.359,
-        "goalBands": {
-          "0-1": 0.15162,
-          "2": 0.19619,
-          "3": 0.21964,
-          "4+": 0.43256
-        },
-        "markets": {
-          "away_win": 0.33321,
-          "btts": 0.65867,
-          "draw": 0.22612,
-          "home_win": 0.44067,
-          "no_btts": 0.34133,
-          "over25": 0.6522,
-          "over35": 0.43256,
-          "under25": 0.3478,
-          "under35": 0.56744
-        },
-        "modalProbability": 0.09752,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 10,
-        "sampleHome": 9,
-        "topScores": [
-          {
-            "p": 0.09752,
-            "score": "1-1"
-          },
-          {
-            "p": 0.08816,
-            "score": "2-1"
-          },
-          {
-            "p": 0.0756,
+            "p": 0.07511,
             "score": "1-2"
-          },
-          {
-            "p": 0.06834,
-            "score": "2-2"
-          },
-          {
-            "p": 0.0629,
-            "score": "1-0"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Wealdstone",
-      "awayKey": "wealdstone",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2026-12-09",
-      "division": "EC",
-      "home": "Yeovil",
-      "homeKey": "yeovil",
-      "id": "2026-12-09|EC|yeovil|wealdstone",
-      "kickoff": "19:45",
-      "league": "National League",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.24699,
-        "expectedAway": 1.398,
-        "expectedHome": 1.866,
-        "expectedTotal": 3.264,
-        "goalBands": {
-          "0-1": 0.16301,
-          "2": 0.20366,
-          "3": 0.22159,
-          "4+": 0.41174
-        },
-        "markets": {
-          "away_win": 0.28918,
-          "btts": 0.63647,
-          "draw": 0.22531,
-          "home_win": 0.48551,
-          "no_btts": 0.36353,
-          "over25": 0.63334,
-          "over35": 0.41174,
-          "under25": 0.36666,
-          "under35": 0.58826
-        },
-        "modalProbability": 0.09974,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.09974,
-            "score": "1-1"
-          },
-          {
-            "p": 0.09305,
-            "score": "2-1"
-          },
-          {
-            "p": 0.07132,
-            "score": "1-0"
-          },
-          {
-            "p": 0.06974,
-            "score": "1-2"
-          },
-          {
-            "p": 0.06654,
-            "score": "2-0"
           }
         ]
       }
@@ -535,5 +73,5 @@
   ],
   "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
   "status": "frozen-prekickoff",
-  "trainingCurrentCount": 1028
+  "trainingCurrentCount": 1052
 }
