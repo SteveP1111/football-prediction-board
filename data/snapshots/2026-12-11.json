@@ -1,0 +1,77 @@
+{
+  "b31Available": false,
+  "capturedAt": "2026-12-11T11:10:44.236212+00:00",
+  "date": "2026-12-11",
+  "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
+  "games": [
+    {
+      "away": "Wrexham",
+      "awayKey": "wrexham",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-11",
+      "division": "E1",
+      "home": "Bolton",
+      "homeKey": "bolton",
+      "id": "2026-12-11|E1|bolton|wrexham",
+      "kickoff": "20:00",
+      "league": "Championship",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.27259,
+        "expectedAway": 1.3,
+        "expectedHome": 1.474,
+        "expectedTotal": 2.774,
+        "goalBands": {
+          "0-1": 0.23562,
+          "2": 0.24016,
+          "3": 0.22203,
+          "4+": 0.30219
+        },
+        "markets": {
+          "away_win": 0.33388,
+          "btts": 0.56079,
+          "draw": 0.2531,
+          "home_win": 0.41302,
+          "no_btts": 0.43921,
+          "over25": 0.52422,
+          "over35": 0.30219,
+          "under25": 0.47578,
+          "under35": 0.69781
+        },
+        "modalProbability": 0.11961,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 10,
+        "sampleHome": 10,
+        "topScores": [
+          {
+            "p": 0.11961,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09202,
+            "score": "1-0"
+          },
+          {
+            "p": 0.08814,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08116,
+            "score": "0-1"
+          },
+          {
+            "p": 0.07773,
+            "score": "1-2"
+          }
+        ]
+      }
+    }
+  ],
+  "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+  "status": "frozen-prekickoff",
+  "trainingCurrentCount": 1052
+}

@@ -1,0 +1,33 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Wrexham",
+      "date": "2026-12-11",
+      "division": "E1",
+      "fixtureId": "2026-12-11|E1|bolton|wrexham",
+      "home": "Bolton",
+      "kickoffLocal": "2026-12-11T20:00:00+00:00",
+      "originalUnder35": 0.69781,
+      "shadowUnder35": 0.66761308
+    }
+  ],
+  "originalCapturedAt": "2026-12-11T11:10:44.236212+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-12-11T11:11:01.513616+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-12-11",
+  "sourceSnapshotSha256": "c4801724615c196be62b287dc7a50c1495dee9778776136cd7077e0ea434081b",
+  "status": "frozen-prekickoff"
+}

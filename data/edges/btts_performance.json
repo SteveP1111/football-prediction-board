@@ -279,6 +279,13 @@
       "forecasts": 1,
       "graded": 0,
       "pending": 1
+    },
+    "2026-12-11": {
+      "accuracyPct": null,
+      "correct": 0,
+      "forecasts": 1,
+      "graded": 0,
+      "pending": 1
     }
   },
   "byLeague": {
@@ -292,9 +299,9 @@
     "E1": {
       "accuracyPct": 55.36,
       "correct": 62,
-      "forecasts": 120,
+      "forecasts": 121,
       "graded": 112,
-      "pending": 8
+      "pending": 9
     },
     "E2": {
       "accuracyPct": 59.77,
@@ -329,18 +336,18 @@
     "Yes": {
       "accuracyPct": 57.95,
       "correct": 226,
-      "forecasts": 420,
+      "forecasts": 421,
       "graded": 390,
-      "pending": 30
+      "pending": 31
     }
   },
   "byProbabilityBand": {
     "50–59.9%": {
       "accuracyPct": 59.2,
       "correct": 206,
-      "forecasts": 372,
+      "forecasts": 373,
       "graded": 348,
-      "pending": 24
+      "pending": 25
     },
     "60–69.9%": {
       "accuracyPct": 50.55,
@@ -851,19 +858,31 @@
       "qualified55MatchedFixtures": 0,
       "supportedLeagueForecasts": 1,
       "warning": null
+    },
+    "2026-12-11": {
+      "allLeagueForecasts": 1,
+      "bookmakerMatchedFixtures": null,
+      "bttsQuotedFixtures": null,
+      "bttsQuotedOutcomes": null,
+      "captureAvailable": false,
+      "lowCoverageWarning": false,
+      "matchedCoveragePct": null,
+      "qualified55MatchedFixtures": null,
+      "supportedLeagueForecasts": 1,
+      "warning": null
     }
   },
   "definition": "Highest original BTTS Yes/No probability per fixture; ties favour Yes.",
   "model": "original frozen experimental Scoreline Model",
-  "mostRecentDay": "2026-12-10",
+  "mostRecentDay": "2026-12-11",
   "note": "Forecast accuracy uses verified final scores even without bookmaker prices. No odds, stakes, ROI or profitable-edge conclusions are inferred.",
   "schemaVersion": 1,
   "settledForecasts": 439,
   "summary": {
     "accuracyPct": 57.4,
     "correct": 252,
-    "forecasts": 473,
+    "forecasts": 474,
     "graded": 439,
-    "pending": 34
+    "pending": 35
   }
 }

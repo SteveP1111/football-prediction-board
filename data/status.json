@@ -1,9 +1,11 @@
 {
   "fixtureDateRange": [
     "2026-12-08",
-    "2026-12-10"
+    "2026-12-11"
   ],
-  "refreshed": "2026-12-10T22:53:47.297819+00:00",
+  "fixtureFallback": "Guardian dated fixture page",
+  "fixtureFallbackGames": 1,
+  "refreshed": "2026-12-11T11:10:44.236212+00:00",
   "resultsByLeague": {
     "E0": 140,
     "E1": 240,
@@ -24,7 +26,8 @@
     "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
     "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
     "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
-    "https://www.football-data.co.uk/fixtures.csv"
+    "https://www.football-data.co.uk/fixtures.csv",
+    "https://www.theguardian.com/football/fixtures/2026/Dec/11"
   ],
   "warnings": []
 }
