@@ -1,0 +1,393 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Brentford",
+      "date": "2026-12-12",
+      "division": "E0",
+      "fixtureId": "2026-12-12|E0|fulham|brentford",
+      "home": "Fulham",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.69323,
+      "shadowUnder35": 0.66360171
+    },
+    {
+      "away": "Newcastle",
+      "date": "2026-12-12",
+      "division": "E0",
+      "fixtureId": "2026-12-12|E0|ipswich town|newcastle",
+      "home": "Ipswich",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.70568,
+      "shadowUnder35": 0.67452986
+    },
+    {
+      "away": "Leeds",
+      "date": "2026-12-12",
+      "division": "E0",
+      "fixtureId": "2026-12-12|E0|liverpool|leeds",
+      "home": "Liverpool",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.73906,
+      "shadowUnder35": 0.70424061
+    },
+    {
+      "away": "Chelsea",
+      "date": "2026-12-12",
+      "division": "E0",
+      "fixtureId": "2026-12-12|E0|manchester city|chelsea",
+      "home": "Man City",
+      "kickoffLocal": "2026-12-12T17:30:00+00:00",
+      "originalUnder35": 0.66849,
+      "shadowUnder35": 0.6420952
+    },
+    {
+      "away": "Middlesbrough",
+      "date": "2026-12-12",
+      "division": "E1",
+      "fixtureId": "2026-12-12|E1|preston|middlesbrough",
+      "home": "Preston",
+      "kickoffLocal": "2026-12-12T12:30:00+00:00",
+      "originalUnder35": 0.73516,
+      "shadowUnder35": 0.70073533
+    },
+    {
+      "away": "Watford",
+      "date": "2026-12-12",
+      "division": "E1",
+      "fixtureId": "2026-12-12|E1|queens park rangers|watford",
+      "home": "QPR",
+      "kickoffLocal": "2026-12-12T12:30:00+00:00",
+      "originalUnder35": 0.68101,
+      "shadowUnder35": 0.65294607
+    },
+    {
+      "away": "West Brom",
+      "date": "2026-12-12",
+      "division": "E1",
+      "fixtureId": "2026-12-12|E1|stoke|west bromwich albion",
+      "home": "Stoke",
+      "kickoffLocal": "2026-12-12T12:30:00+00:00",
+      "originalUnder35": 0.73343,
+      "shadowUnder35": 0.69918349
+    },
+    {
+      "away": "Derby",
+      "date": "2026-12-12",
+      "division": "E1",
+      "fixtureId": "2026-12-12|E1|blackburn rovers|derby",
+      "home": "Blackburn",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.68826,
+      "shadowUnder35": 0.65925986
+    },
+    {
+      "away": "Southampton",
+      "date": "2026-12-12",
+      "division": "E1",
+      "fixtureId": "2026-12-12|E1|cardiff|southampton",
+      "home": "Cardiff",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.58056,
+      "shadowUnder35": 0.56731234
+    },
+    {
+      "away": "Swansea",
+      "date": "2026-12-12",
+      "division": "E1",
+      "fixtureId": "2026-12-12|E1|charlton|swansea",
+      "home": "Charlton",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.66887,
+      "shadowUnder35": 0.64242361
+    },
+    {
+      "away": "Birmingham",
+      "date": "2026-12-12",
+      "division": "E1",
+      "fixtureId": "2026-12-12|E1|portsmouth|birmingham",
+      "home": "Portsmouth",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.73223,
+      "shadowUnder35": 0.69810816
+    },
+    {
+      "away": "Burnley",
+      "date": "2026-12-12",
+      "division": "E1",
+      "fixtureId": "2026-12-12|E1|sheffield united|burnley",
+      "home": "Sheffield United",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.65894,
+      "shadowUnder35": 0.63385986
+    },
+    {
+      "away": "Bristol City",
+      "date": "2026-12-12",
+      "division": "E1",
+      "fixtureId": "2026-12-12|E1|west ham|bristol city",
+      "home": "West Ham",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.68297,
+      "shadowUnder35": 0.6546507
+    },
+    {
+      "away": "Millwall",
+      "date": "2026-12-12",
+      "division": "E1",
+      "fixtureId": "2026-12-12|E1|wolverhampton wanderers|millwall",
+      "home": "Wolves",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.65152,
+      "shadowUnder35": 0.62748428
+    },
+    {
+      "away": "Reading",
+      "date": "2026-12-12",
+      "division": "E2",
+      "fixtureId": "2026-12-12|E2|burton|reading",
+      "home": "Burton",
+      "kickoffLocal": "2026-12-12T12:30:00+00:00",
+      "originalUnder35": 0.69102,
+      "shadowUnder35": 0.66166962
+    },
+    {
+      "away": "Stockport",
+      "date": "2026-12-12",
+      "division": "E2",
+      "fixtureId": "2026-12-12|E2|stevenage|stockport county",
+      "home": "Stevenage",
+      "kickoffLocal": "2026-12-12T12:30:00+00:00",
+      "originalUnder35": 0.80871,
+      "shadowUnder35": 0.76876927
+    },
+    {
+      "away": "AFC Wimbledon",
+      "date": "2026-12-12",
+      "division": "E2",
+      "fixtureId": "2026-12-12|E2|bradford|afc wimbledon",
+      "home": "Bradford",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.70451,
+      "shadowUnder35": 0.67349961
+    },
+    {
+      "away": "Bromley",
+      "date": "2026-12-12",
+      "division": "E2",
+      "fixtureId": "2026-12-12|E2|doncaster|bromley",
+      "home": "Doncaster",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.66645,
+      "shadowUnder35": 0.64033312
+    },
+    {
+      "away": "Leyton Orient",
+      "date": "2026-12-12",
+      "division": "E2",
+      "fixtureId": "2026-12-12|E2|huddersfield town|leyton orient",
+      "home": "Huddersfield",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.74479,
+      "shadowUnder35": 0.70940849
+    },
+    {
+      "away": "Wigan",
+      "date": "2026-12-12",
+      "division": "E2",
+      "fixtureId": "2026-12-12|E2|luton town|wigan",
+      "home": "Luton",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.70506,
+      "shadowUnder35": 0.67398383
+    },
+    {
+      "away": "Wycombe",
+      "date": "2026-12-12",
+      "division": "E2",
+      "fixtureId": "2026-12-12|E2|mansfield|wycombe",
+      "home": "Mansfield",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.65483,
+      "shadowUnder35": 0.63032598
+    },
+    {
+      "away": "Cambridge",
+      "date": "2026-12-12",
+      "division": "E2",
+      "fixtureId": "2026-12-12|E2|milton keynes dons|cambridge united",
+      "home": "Milton Keynes Dons",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.63338,
+      "shadowUnder35": 0.61197474
+    },
+    {
+      "away": "Plymouth",
+      "date": "2026-12-12",
+      "division": "E2",
+      "fixtureId": "2026-12-12|E2|notts county|plymouth argyle",
+      "home": "Notts County",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.71739,
+      "shadowUnder35": 0.68488065
+    },
+    {
+      "away": "Blackpool",
+      "date": "2026-12-12",
+      "division": "E2",
+      "fixtureId": "2026-12-12|E2|oxford|blackpool",
+      "home": "Oxford",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.75288,
+      "shadowUnder35": 0.71674241
+    },
+    {
+      "away": "Barnsley",
+      "date": "2026-12-12",
+      "division": "E2",
+      "fixtureId": "2026-12-12|E2|peterborough|barnsley",
+      "home": "Peterboro",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.72337,
+      "shadowUnder35": 0.69019547
+    },
+    {
+      "away": "Grimsby",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|chesterfield|grimsby town",
+      "home": "Chesterfield",
+      "kickoffLocal": "2026-12-12T12:30:00+00:00",
+      "originalUnder35": 0.62379,
+      "shadowUnder35": 0.60381547
+    },
+    {
+      "away": "York",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|tranmere rovers|york",
+      "home": "Tranmere",
+      "kickoffLocal": "2026-12-12T12:30:00+00:00",
+      "originalUnder35": 0.68254,
+      "shadowUnder35": 0.65427658
+    },
+    {
+      "away": "Northampton",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|barnet|northampton town",
+      "home": "Barnet",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.71236,
+      "shadowUnder35": 0.68042554
+    },
+    {
+      "away": "Accrington",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|bristol rovers|accrington stanley",
+      "home": "Bristol Rvs",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.69833,
+      "shadowUnder35": 0.66806916
+    },
+    {
+      "away": "Crewe",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|cheltenham town|crewe",
+      "home": "Cheltenham",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.67437,
+      "shadowUnder35": 0.64718331
+    },
+    {
+      "away": "Newport County",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|crawley town|newport county",
+      "home": "Crawley Town",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.72242,
+      "shadowUnder35": 0.68934979
+    },
+    {
+      "away": "Rochdale",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|exeter|rochdale",
+      "home": "Exeter",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.77503,
+      "shadowUnder35": 0.73706687
+    },
+    {
+      "away": "Swindon",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|fleetwood town|swindon",
+      "home": "Fleetwood Town",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.80167,
+      "shadowUnder35": 0.76205345
+    },
+    {
+      "away": "Gillingham",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|oldham|gillingham",
+      "home": "Oldham",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.73058,
+      "shadowUnder35": 0.69663101
+    },
+    {
+      "away": "Walsall",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|rotherham united|walsall",
+      "home": "Rotherham",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.64493,
+      "shadowUnder35": 0.62183771
+    },
+    {
+      "away": "Colchester",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|salford city|colchester united",
+      "home": "Salford",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.75555,
+      "shadowUnder35": 0.7191729
+    },
+    {
+      "away": "Port Vale",
+      "date": "2026-12-12",
+      "division": "E3",
+      "fixtureId": "2026-12-12|E3|shrewsbury town|port vale",
+      "home": "Shrewsbury",
+      "kickoffLocal": "2026-12-12T15:00:00+00:00",
+      "originalUnder35": 0.73725,
+      "shadowUnder35": 0.70261261
+    }
+  ],
+  "originalCapturedAt": "2026-12-12T11:30:46.150864+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-12-12T11:31:02.854514+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-12-12",
+  "sourceSnapshotSha256": "b0d722fa2d1bc1057b01b29592cbe55aa77fe52d004cfb335d25bce4a885e78f",
+  "status": "frozen-prekickoff"
+}

@@ -14530,5 +14530,79 @@
       "under35": 0.58826
     },
     "score": "1-1"
+  },
+  "2026-12-10|E2|leicester city|sheffield wednesday": {
+    "away": "Sheffield Weds",
+    "b31Outcomes": [],
+    "date": "2026-12-10",
+    "division": "E2",
+    "home": "Leicester",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.31883,
+      "btts": 0.5473,
+      "draw": 0.25557,
+      "home_win": 0.4256,
+      "no_btts": 0.4527,
+      "over25": 0.50901,
+      "over35": 0.28829,
+      "under25": 0.49099,
+      "under35": 0.71171
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261210&limit=100",
+      "https://www.footballwebpages.co.uk/20261210"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-12T11:31:02.761034+00:00",
+    "score": "2-0"
+  },
+  "2026-12-11|E1|bolton|wrexham": {
+    "away": "Wrexham",
+    "b31Outcomes": [],
+    "date": "2026-12-11",
+    "division": "E1",
+    "home": "Bolton",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.33388,
+      "btts": 0.56079,
+      "draw": 0.2531,
+      "home_win": 0.41302,
+      "no_btts": 0.43921,
+      "over25": 0.52422,
+      "over35": 0.30219,
+      "under25": 0.47578,
+      "under35": 0.69781
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261211&limit=100",
+      "https://www.footballwebpages.co.uk/20261211"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-12T11:31:02.767188+00:00",
+    "score": "1-0"
   }
 }
