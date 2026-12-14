@@ -1,0 +1,77 @@
+{
+  "b31Available": false,
+  "capturedAt": "2026-12-14T09:42:23.555428+00:00",
+  "date": "2026-12-14",
+  "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
+  "games": [
+    {
+      "away": "Tottenham",
+      "awayKey": "tottenham",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-14",
+      "division": "E0",
+      "home": "Hull",
+      "homeKey": "hull",
+      "id": "2026-12-14|E0|hull|tottenham",
+      "kickoff": "20:00",
+      "league": "Premier League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.3466,
+        "expectedAway": 1.06,
+        "expectedHome": 1.335,
+        "expectedTotal": 2.395,
+        "goalBands": {
+          "0-1": 0.30957,
+          "2": 0.26149,
+          "3": 0.20874,
+          "4+": 0.22019
+        },
+        "markets": {
+          "away_win": 0.29647,
+          "btts": 0.48149,
+          "draw": 0.27368,
+          "home_win": 0.42985,
+          "no_btts": 0.51851,
+          "over25": 0.42893,
+          "over35": 0.22019,
+          "under25": 0.57107,
+          "under35": 0.77981
+        },
+        "modalProbability": 0.12901,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 6,
+        "sampleHome": 7,
+        "topScores": [
+          {
+            "p": 0.12901,
+            "score": "1-1"
+          },
+          {
+            "p": 0.12176,
+            "score": "1-0"
+          },
+          {
+            "p": 0.09662,
+            "score": "0-1"
+          },
+          {
+            "p": 0.09119,
+            "score": "0-0"
+          },
+          {
+            "p": 0.08613,
+            "score": "2-1"
+          }
+        ]
+      }
+    }
+  ],
+  "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+  "status": "frozen-prekickoff",
+  "trainingCurrentCount": 1052
+}

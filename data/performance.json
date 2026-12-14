@@ -19,11 +19,11 @@
   "b31Note": "B3.1 records include only dated imported/frozen qualifiers; do not mix with independent model totals.",
   "byDivision": {
     "E0": {
-      "total": 80,
+      "total": 85,
       "wins": 0
     },
     "E1": {
-      "total": 123,
+      "total": 124,
       "wins": 0
     },
     "E2": {
@@ -41,62 +41,62 @@
   },
   "markets": {
     "away_win": {
-      "brier": 0.1953,
-      "hitRate": 0.2746,
-      "hits": 131,
-      "predictions": 477
+      "brier": 0.195,
+      "hitRate": 0.2733,
+      "hits": 132,
+      "predictions": 483
     },
     "btts": {
-      "brier": 0.248,
-      "hitRate": 0.5618,
-      "hits": 268,
-      "predictions": 477
+      "brier": 0.2479,
+      "hitRate": 0.5652,
+      "hits": 273,
+      "predictions": 483
     },
     "draw": {
-      "brier": 0.1908,
-      "hitRate": 0.2579,
-      "hits": 123,
-      "predictions": 477
+      "brier": 0.1912,
+      "hitRate": 0.2588,
+      "hits": 125,
+      "predictions": 483
     },
     "home_win": {
-      "brier": 0.2415,
-      "hitRate": 0.4675,
-      "hits": 223,
-      "predictions": 477
+      "brier": 0.241,
+      "hitRate": 0.4679,
+      "hits": 226,
+      "predictions": 483
     },
     "no_btts": {
-      "brier": 0.248,
-      "hitRate": 0.4382,
-      "hits": 209,
-      "predictions": 477
+      "brier": 0.2479,
+      "hitRate": 0.4348,
+      "hits": 210,
+      "predictions": 483
     },
     "over25": {
-      "brier": 0.249,
-      "hitRate": 0.5262,
-      "hits": 251,
-      "predictions": 477
+      "brier": 0.2486,
+      "hitRate": 0.5321,
+      "hits": 257,
+      "predictions": 483
     },
     "over35": {
-      "brier": 0.2153,
-      "hitRate": 0.3082,
-      "hits": 147,
-      "predictions": 477
+      "brier": 0.2169,
+      "hitRate": 0.3126,
+      "hits": 151,
+      "predictions": 483
     },
     "under25": {
-      "brier": 0.249,
-      "hitRate": 0.4738,
+      "brier": 0.2486,
+      "hitRate": 0.4679,
       "hits": 226,
-      "predictions": 477
+      "predictions": 483
     },
     "under35": {
-      "brier": 0.2141,
-      "hitRate": 0.6943,
-      "hits": 268,
-      "predictions": 386
+      "brier": 0.2162,
+      "hitRate": 0.6888,
+      "hits": 270,
+      "predictions": 392
     }
   },
   "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-  "totalSettledGames": 477,
-  "totalSnapshots": 43,
-  "updated": "2026-12-13T21:44:06.995498+00:00"
+  "totalSettledGames": 483,
+  "totalSnapshots": 44,
+  "updated": "2026-12-14T09:42:23.555428+00:00"
 }

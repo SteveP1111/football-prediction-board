@@ -1,0 +1,33 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Tottenham",
+      "date": "2026-12-14",
+      "division": "E0",
+      "fixtureId": "2026-12-14|E0|hull|tottenham",
+      "home": "Hull",
+      "kickoffLocal": "2026-12-14T20:00:00+00:00",
+      "originalUnder35": 0.77981,
+      "shadowUnder35": 0.74150385
+    }
+  ],
+  "originalCapturedAt": "2026-12-14T09:42:23.555428+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-12-14T09:42:38.089152+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-12-14",
+  "sourceSnapshotSha256": "a1532bafaa870609cb40b0bf9fdfbb3d2aa0ef9b58607a6cc09e1977c8e30b53",
+  "status": "frozen-prekickoff"
+}
