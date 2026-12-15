@@ -14642,6 +14642,37 @@
     "resultVerifiedAtUtc": "2026-12-13T09:18:07.196218+00:00",
     "score": "0-2"
   },
+  "2026-12-12|E0|ipswich town|newcastle": {
+    "away": "Newcastle",
+    "b31Outcomes": [],
+    "date": "2026-12-12",
+    "division": "E0",
+    "home": "Ipswich",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.33155,
+      "btts": 0.55395,
+      "draw": 0.25491,
+      "home_win": 0.41354,
+      "no_btts": 0.44605,
+      "over25": 0.51566,
+      "over35": 0.29432,
+      "under25": 0.48434,
+      "under35": 0.70568
+    },
+    "score": "0-3"
+  },
   "2026-12-12|E0|liverpool|leeds": {
     "away": "Leeds",
     "b31Outcomes": [],
@@ -16158,5 +16189,36 @@
     "resultVerification": "Two independent full-time sources agreed",
     "resultVerifiedAtUtc": "2026-12-14T09:42:38.036146+00:00",
     "score": "2-2"
+  },
+  "2026-12-14|E0|hull|tottenham": {
+    "away": "Tottenham",
+    "b31Outcomes": [],
+    "date": "2026-12-14",
+    "division": "E0",
+    "home": "Hull",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.29647,
+      "btts": 0.48149,
+      "draw": 0.27368,
+      "home_win": 0.42985,
+      "no_btts": 0.51851,
+      "over25": 0.42893,
+      "over35": 0.22019,
+      "under25": 0.57107,
+      "under35": 0.77981
+    },
+    "score": "2-0"
   }
 }

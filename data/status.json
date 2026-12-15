@@ -1,40 +1,20 @@
 {
   "fixtureDateRange": [
     "2026-12-10",
-    "2026-12-14"
+    "2026-12-15"
   ],
-  "refreshed": "2026-12-14T09:42:23.555428+00:00",
+  "fixtureFallback": "Guardian dated fixture page",
+  "fixtureFallbackGames": 4,
+  "refreshed": "2026-12-15T01:54:51.889731+00:00",
   "resultsByLeague": {
-    "E0": 140,
-    "E1": 240,
-    "E2": 204,
-    "E3": 213,
+    "E0": 150,
+    "E1": 252,
+    "E2": 216,
+    "E3": 225,
     "EC": 255
   },
-  "resultsCount": 1052,
-  "resultsFallback": {
-    "attemptedDates": [
-      "2026-12-12",
-      "2026-12-13"
-    ],
-    "conflicts": [],
-    "fullyConfirmed": 6,
-    "sourceErrors": [],
-    "sourceUrls": [
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261212&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261213&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261213&limit=100",
-      "https://www.footballwebpages.co.uk/20261212",
-      "https://www.footballwebpages.co.uk/20261213"
-    ],
-    "sources": [
-      "ESPN full-time scoreboard",
-      "Football Web Pages full-time results"
-    ],
-    "unconfirmed": 1
-  },
-  "resultsLatestDate": "2026-12-09",
-  "resultsSettlementLatestDate": "2026-12-13",
+  "resultsCount": 1098,
+  "resultsLatestDate": "2026-12-14",
   "sources": [
     "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
     "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
@@ -46,12 +26,8 @@
     "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
     "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
     "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
-    "https://www.football-data.co.uk/fixtures.csv"
+    "https://www.football-data.co.uk/fixtures.csv",
+    "https://www.theguardian.com/football/fixtures/2026/Dec/15"
   ],
-  "verifiedFallbackSettlements": 6,
-  "warnings": [
-    "RESULTS COVERAGE BEHIND: latest verified result 2026-12-09",
-    "RESULTS FALLBACK UNCONFIRMED: 1 frozen fixtures remain pending",
-    "VERIFIED FALLBACK RESULTS: 6 final scores corroborated by two sources"
-  ]
+  "warnings": []
 }
