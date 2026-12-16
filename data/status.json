@@ -3,7 +3,8 @@
     "2026-12-15",
     "2026-12-17"
   ],
-  "refreshed": "2026-12-15T15:45:40.439296+00:00",
+  "fixtureFallback": "Guardian confirmed no covered league fixtures",
+  "refreshed": "2026-12-16T02:23:23.877655+00:00",
   "resultsByLeague": {
     "E0": 150,
     "E1": 252,
@@ -24,7 +25,10 @@
     "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
     "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
     "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
-    "https://www.football-data.co.uk/fixtures.csv"
+    "https://www.football-data.co.uk/fixtures.csv",
+    "https://www.theguardian.com/football/fixtures/2026/Dec/16"
   ],
-  "warnings": []
+  "warnings": [
+    "NO COVERED LEAGUE FIXTURES on this date (verified Guardian listing)"
+  ]
 }
