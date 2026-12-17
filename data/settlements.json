@@ -16220,5 +16220,98 @@
       "under35": 0.77981
     },
     "score": "2-0"
+  },
+  "2026-12-15|E2|barnsley|milton keynes dons": {
+    "away": "MK Dons",
+    "b31Outcomes": [],
+    "date": "2026-12-15",
+    "division": "E2",
+    "home": "Barnsley",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.37069,
+      "btts": 0.55419,
+      "draw": 0.25661,
+      "home_win": 0.3727,
+      "no_btts": 0.44581,
+      "over25": 0.51335,
+      "over35": 0.29222,
+      "under25": 0.48665,
+      "under35": 0.70778
+    },
+    "score": "1-1"
+  },
+  "2026-12-15|E2|peterborough|notts county": {
+    "away": "Notts County",
+    "b31Outcomes": [],
+    "date": "2026-12-15",
+    "division": "E2",
+    "home": "Peterborough",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.353,
+      "btts": 0.47623,
+      "draw": 0.28054,
+      "home_win": 0.36646,
+      "no_btts": 0.52377,
+      "over25": 0.41539,
+      "over35": 0.2095,
+      "under25": 0.58461,
+      "under35": 0.7905
+    },
+    "score": "1-4"
+  },
+  "2026-12-15|E3|colchester united|port vale": {
+    "away": "Port Vale",
+    "b31Outcomes": [],
+    "date": "2026-12-15",
+    "division": "E3",
+    "home": "Colchester",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.28322,
+      "btts": 0.52167,
+      "draw": 0.2577,
+      "home_win": 0.45908,
+      "no_btts": 0.47833,
+      "over25": 0.48434,
+      "over35": 0.26641,
+      "under25": 0.51566,
+      "under35": 0.73359
+    },
+    "score": "2-1"
   }
 }

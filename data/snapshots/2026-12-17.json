@@ -1,0 +1,77 @@
+{
+  "b31Available": false,
+  "capturedAt": "2026-12-17T01:55:54.109043+00:00",
+  "date": "2026-12-17",
+  "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
+  "games": [
+    {
+      "away": "Salford",
+      "awayKey": "salford city",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-17",
+      "division": "E3",
+      "home": "Crewe",
+      "homeKey": "crewe",
+      "id": "2026-12-17|E3|crewe|salford city",
+      "kickoff": "20:00",
+      "league": "League Two",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.22873,
+        "expectedAway": 1.475,
+        "expectedHome": 1.583,
+        "expectedTotal": 3.058,
+        "goalBands": {
+          "0-1": 0.19063,
+          "2": 0.21966,
+          "3": 0.22392,
+          "4+": 0.36579
+        },
+        "markets": {
+          "away_win": 0.35653,
+          "btts": 0.61287,
+          "draw": 0.23999,
+          "home_win": 0.40348,
+          "no_btts": 0.38713,
+          "over25": 0.58971,
+          "over35": 0.36579,
+          "under25": 0.41029,
+          "under35": 0.63421
+        },
+        "modalProbability": 0.10969,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.10969,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08682,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08091,
+            "score": "1-2"
+          },
+          {
+            "p": 0.07436,
+            "score": "1-0"
+          },
+          {
+            "p": 0.0693,
+            "score": "0-1"
+          }
+        ]
+      }
+    }
+  ],
+  "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+  "status": "frozen-prekickoff",
+  "trainingCurrentCount": 1102
+}

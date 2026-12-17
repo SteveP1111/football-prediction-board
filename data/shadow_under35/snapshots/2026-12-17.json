@@ -1,0 +1,33 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Salford",
+      "date": "2026-12-17",
+      "division": "E3",
+      "fixtureId": "2026-12-17|E3|crewe|salford city",
+      "home": "Crewe",
+      "kickoffLocal": "2026-12-17T20:00:00+00:00",
+      "originalUnder35": 0.63421,
+      "shadowUnder35": 0.61268215
+    }
+  ],
+  "originalCapturedAt": "2026-12-17T01:55:54.109043+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-12-17T01:56:07.103903+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-12-17",
+  "sourceSnapshotSha256": "aa45559d87e852cc9c736630c626c2302c541c5ce28a931fe57f3e603473f2f1",
+  "status": "frozen-prekickoff"
+}
