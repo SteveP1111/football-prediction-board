@@ -16252,6 +16252,43 @@
     },
     "score": "1-1"
   },
+  "2026-12-15|E2|doncaster|oxford united": {
+    "away": "Oxford Utd",
+    "b31Outcomes": [],
+    "date": "2026-12-15",
+    "division": "E2",
+    "home": "Doncaster",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.34369,
+      "btts": 0.54556,
+      "draw": 0.25831,
+      "home_win": 0.398,
+      "no_btts": 0.45444,
+      "over25": 0.50349,
+      "over35": 0.28332,
+      "under25": 0.49651,
+      "under35": 0.71668
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261215&limit=100",
+      "https://www.footballwebpages.co.uk/20261215"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-18T01:01:28.445849+00:00",
+    "score": "1-0"
+  },
   "2026-12-15|E2|peterborough|notts county": {
     "away": "Notts County",
     "b31Outcomes": [],
@@ -16313,5 +16350,42 @@
       "under35": 0.73359
     },
     "score": "2-1"
+  },
+  "2026-12-17|E3|crewe|salford city": {
+    "away": "Salford",
+    "b31Outcomes": [],
+    "date": "2026-12-17",
+    "division": "E3",
+    "home": "Crewe",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.35653,
+      "btts": 0.61287,
+      "draw": 0.23999,
+      "home_win": 0.40348,
+      "no_btts": 0.38713,
+      "over25": 0.58971,
+      "over35": 0.36579,
+      "under25": 0.41029,
+      "under35": 0.63421
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261217&limit=100",
+      "https://www.footballwebpages.co.uk/20261217"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-18T01:01:28.449719+00:00",
+    "score": "1-1"
   }
 }

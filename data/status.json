@@ -1,9 +1,11 @@
 {
   "fixtureDateRange": [
     "2026-12-15",
-    "2026-12-17"
+    "2026-12-18"
   ],
-  "refreshed": "2026-12-17T13:13:28.027245+00:00",
+  "fixtureFallback": "Guardian dated fixture page",
+  "fixtureFallbackGames": 2,
+  "refreshed": "2026-12-18T01:01:11.439097+00:00",
   "resultsByLeague": {
     "E0": 150,
     "E1": 252,
@@ -12,7 +14,28 @@
     "EC": 255
   },
   "resultsCount": 1102,
+  "resultsFallback": {
+    "attemptedDates": [
+      "2026-12-15",
+      "2026-12-17"
+    ],
+    "conflicts": [],
+    "fullyConfirmed": 2,
+    "sourceErrors": [],
+    "sourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261215&limit=100",
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261217&limit=100",
+      "https://www.footballwebpages.co.uk/20261215",
+      "https://www.footballwebpages.co.uk/20261217"
+    ],
+    "sources": [
+      "ESPN full-time scoreboard",
+      "Football Web Pages full-time results"
+    ],
+    "unconfirmed": 0
+  },
   "resultsLatestDate": "2026-12-15",
+  "resultsSettlementLatestDate": "2026-12-17",
   "sources": [
     "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
     "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
@@ -24,7 +47,12 @@
     "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
     "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
     "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
-    "https://www.football-data.co.uk/fixtures.csv"
+    "https://www.football-data.co.uk/fixtures.csv",
+    "https://www.theguardian.com/football/fixtures/2026/Dec/18"
   ],
-  "warnings": []
+  "verifiedFallbackSettlements": 2,
+  "warnings": [
+    "RESULTS COVERAGE BEHIND: latest verified result 2026-12-15",
+    "VERIFIED FALLBACK RESULTS: 2 final scores corroborated by two sources"
+  ]
 }

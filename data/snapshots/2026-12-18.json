@@ -1,0 +1,143 @@
+{
+  "b31Available": false,
+  "capturedAt": "2026-12-18T01:01:11.439097+00:00",
+  "date": "2026-12-18",
+  "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
+  "games": [
+    {
+      "away": "Sheff Utd",
+      "awayKey": "sheffield united",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-18",
+      "division": "E1",
+      "home": "West Brom",
+      "homeKey": "west bromwich albion",
+      "id": "2026-12-18|E1|west bromwich albion|sheffield united",
+      "kickoff": "20:00",
+      "league": "Championship",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.31352,
+        "expectedAway": 1.16,
+        "expectedHome": 1.524,
+        "expectedTotal": 2.684,
+        "goalBands": {
+          "0-1": 0.25157,
+          "2": 0.24597,
+          "3": 0.22007,
+          "4+": 0.28239
+        },
+        "markets": {
+          "away_win": 0.28927,
+          "btts": 0.53696,
+          "draw": 0.25409,
+          "home_win": 0.45664,
+          "no_btts": 0.46304,
+          "over25": 0.50245,
+          "over35": 0.28239,
+          "under25": 0.49755,
+          "under35": 0.71761
+        },
+        "modalProbability": 0.12072,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 10,
+        "sampleHome": 10,
+        "topScores": [
+          {
+            "p": 0.12072,
+            "score": "1-1"
+          },
+          {
+            "p": 0.10408,
+            "score": "1-0"
+          },
+          {
+            "p": 0.092,
+            "score": "2-1"
+          },
+          {
+            "p": 0.07931,
+            "score": "2-0"
+          },
+          {
+            "p": 0.07921,
+            "score": "0-1"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Stevenage",
+      "awayKey": "stevenage",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-18",
+      "division": "E2",
+      "home": "Cambridge",
+      "homeKey": "cambridge united",
+      "id": "2026-12-18|E2|cambridge united|stevenage",
+      "kickoff": "19:45",
+      "league": "League One",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.28205,
+        "expectedAway": 1.266,
+        "expectedHome": 1.426,
+        "expectedTotal": 2.692,
+        "goalBands": {
+          "0-1": 0.25017,
+          "2": 0.24549,
+          "3": 0.22026,
+          "4+": 0.28407
+        },
+        "markets": {
+          "away_win": 0.3342,
+          "btts": 0.54545,
+          "draw": 0.25768,
+          "home_win": 0.40812,
+          "no_btts": 0.45455,
+          "over25": 0.50434,
+          "over35": 0.28407,
+          "under25": 0.49566,
+          "under35": 0.71593
+        },
+        "modalProbability": 0.12231,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 8,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.12231,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09664,
+            "score": "1-0"
+          },
+          {
+            "p": 0.08721,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08577,
+            "score": "0-1"
+          },
+          {
+            "p": 0.0774,
+            "score": "1-2"
+          }
+        ]
+      }
+    }
+  ],
+  "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+  "status": "frozen-prekickoff",
+  "trainingCurrentCount": 1102
+}
