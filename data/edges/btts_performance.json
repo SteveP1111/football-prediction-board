@@ -975,13 +975,13 @@
     },
     "2026-12-18": {
       "allLeagueForecasts": 2,
-      "bookmakerMatchedFixtures": null,
-      "bttsQuotedFixtures": null,
-      "bttsQuotedOutcomes": null,
-      "captureAvailable": false,
+      "bookmakerMatchedFixtures": 2,
+      "bttsQuotedFixtures": 0,
+      "bttsQuotedOutcomes": 0,
+      "captureAvailable": true,
       "lowCoverageWarning": false,
-      "matchedCoveragePct": null,
-      "qualified55MatchedFixtures": null,
+      "matchedCoveragePct": 0.0,
+      "qualified55MatchedFixtures": 0,
       "supportedLeagueForecasts": 2,
       "warning": null
     }
