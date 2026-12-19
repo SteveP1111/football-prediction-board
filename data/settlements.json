@@ -16387,5 +16387,79 @@
     "resultVerification": "Two independent full-time sources agreed",
     "resultVerifiedAtUtc": "2026-12-18T01:01:28.449719+00:00",
     "score": "1-1"
+  },
+  "2026-12-18|E1|west bromwich albion|sheffield united": {
+    "away": "Sheff Utd",
+    "b31Outcomes": [],
+    "date": "2026-12-18",
+    "division": "E1",
+    "home": "West Brom",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.28927,
+      "btts": 0.53696,
+      "draw": 0.25409,
+      "home_win": 0.45664,
+      "no_btts": 0.46304,
+      "over25": 0.50245,
+      "over35": 0.28239,
+      "under25": 0.49755,
+      "under35": 0.71761
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261218&limit=100",
+      "https://www.footballwebpages.co.uk/20261218"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-19T00:54:25.847827+00:00",
+    "score": "2-0"
+  },
+  "2026-12-18|E2|cambridge united|stevenage": {
+    "away": "Stevenage",
+    "b31Outcomes": [],
+    "date": "2026-12-18",
+    "division": "E2",
+    "home": "Cambridge",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.3342,
+      "btts": 0.54545,
+      "draw": 0.25768,
+      "home_win": 0.40812,
+      "no_btts": 0.45455,
+      "over25": 0.50434,
+      "over35": 0.28407,
+      "under25": 0.49566,
+      "under35": 0.71593
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261218&limit=100",
+      "https://www.footballwebpages.co.uk/20261218"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-19T00:54:25.847947+00:00",
+    "score": "1-0"
   }
 }
