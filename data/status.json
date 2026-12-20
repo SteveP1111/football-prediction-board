@@ -3,7 +3,7 @@
     "2026-12-17",
     "2026-12-21"
   ],
-  "refreshed": "2026-12-19T12:17:58.486353+00:00",
+  "refreshed": "2026-12-20T00:03:14.662500+00:00",
   "resultsByLeague": {
     "E0": 150,
     "E1": 252,
@@ -13,19 +13,28 @@
   },
   "resultsCount": 1102,
   "resultsFallback": {
-    "attemptedDates": [],
+    "attemptedDates": [
+      "2026-12-19"
+    ],
     "conflicts": [],
-    "fullyConfirmed": 0,
+    "fullyConfirmed": 44,
     "sourceErrors": [],
-    "sourceUrls": [],
+    "sourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219&limit=100",
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261219&limit=100",
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261219&limit=100",
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261219&limit=100",
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261219&limit=100",
+      "https://www.footballwebpages.co.uk/20261219"
+    ],
     "sources": [
       "ESPN full-time scoreboard",
       "Football Web Pages full-time results"
     ],
-    "unconfirmed": 0
+    "unconfirmed": 1
   },
   "resultsLatestDate": "2026-12-15",
-  "resultsSettlementLatestDate": "2026-12-18",
+  "resultsSettlementLatestDate": "2026-12-19",
   "sources": [
     "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
     "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
@@ -39,8 +48,10 @@
     "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
     "https://www.football-data.co.uk/fixtures.csv"
   ],
-  "verifiedFallbackSettlements": 0,
+  "verifiedFallbackSettlements": 44,
   "warnings": [
-    "RESULTS COVERAGE BEHIND: latest verified result 2026-12-15"
+    "RESULTS COVERAGE BEHIND: latest verified result 2026-12-15",
+    "RESULTS FALLBACK UNCONFIRMED: 1 frozen fixtures remain pending",
+    "VERIFIED FALLBACK RESULTS: 44 final scores corroborated by two sources"
   ]
 }
