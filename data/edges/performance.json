@@ -1,8 +1,8 @@
 {
   "disclaimer": "Hypothetical £10 flat stakes; not actual bets. Exchange commission, limits and unavailable quoted prices are not deducted. Only settled records count.",
   "gradedSelections": 2370,
-  "pendingSelections": 24,
-  "recordedSelections": 2394,
+  "pendingSelections": 31,
+  "recordedSelections": 2401,
   "schemaVersion": 1,
   "snapshotDays": [
     "2026-10-24",
@@ -46,7 +46,8 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "summary": {
     "allQuotedMarkets": {
@@ -589,5 +590,5 @@
     "primaryDefinition": "Recorded positive theoretical-edge selections only; £10 flat hypothetical stakes.",
     "stakePerPickGbp": 10.0
   },
-  "updatedAtUtc": "2026-12-21T00:45:11.091283+00:00"
+  "updatedAtUtc": "2026-12-21T00:45:27.760676+00:00"
 }
