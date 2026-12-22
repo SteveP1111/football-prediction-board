@@ -1,71 +1,71 @@
 {
   "b31Available": false,
-  "capturedAt": "2026-12-21T00:44:58.714511+00:00",
-  "date": "2026-12-21",
+  "capturedAt": "2026-12-22T02:53:05.312713+00:00",
+  "date": "2026-12-22",
   "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
   "games": [
     {
-      "away": "Aston Villa",
-      "awayKey": "aston villa",
+      "away": "Leyton Orient",
+      "awayKey": "leyton orient",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2026-12-21",
-      "division": "E0",
-      "home": "Chelsea",
-      "homeKey": "chelsea",
-      "id": "2026-12-21|E0|chelsea|aston villa",
-      "kickoff": "20:00",
-      "league": "Premier League",
+      "date": "2026-12-22",
+      "division": "E2",
+      "home": "Mansfield",
+      "homeKey": "mansfield",
+      "id": "2026-12-22|E2|mansfield|leyton orient",
+      "kickoff": "19:45",
+      "league": "League One",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.19557,
-        "expectedAway": 1.632,
-        "expectedHome": 1.717,
-        "expectedTotal": 3.349,
+        "cleanSheetRisk": 0.30416,
+        "expectedAway": 1.242,
+        "expectedHome": 1.19,
+        "expectedTotal": 2.432,
         "goalBands": {
-          "0-1": 0.15278,
-          "2": 0.19698,
-          "3": 0.21987,
-          "4+": 0.43037
+          "0-1": 0.3016,
+          "2": 0.25985,
+          "3": 0.21062,
+          "4+": 0.22793
         },
         "markets": {
-          "away_win": 0.36814,
-          "btts": 0.65992,
-          "draw": 0.22816,
-          "home_win": 0.40369,
-          "no_btts": 0.34008,
-          "over25": 0.65024,
-          "over35": 0.43037,
-          "under25": 0.34976,
-          "under35": 0.56963
+          "away_win": 0.37518,
+          "btts": 0.49478,
+          "draw": 0.27437,
+          "home_win": 0.35044,
+          "no_btts": 0.50522,
+          "over25": 0.43856,
+          "over35": 0.22793,
+          "under25": 0.56144,
+          "under35": 0.77207
         },
-        "modalProbability": 0.09843,
+        "modalProbability": 0.12986,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 7,
-        "sampleHome": 8,
+        "sampleAway": 8,
+        "sampleHome": 9,
         "topScores": [
           {
-            "p": 0.09843,
+            "p": 0.12986,
             "score": "1-1"
           },
           {
-            "p": 0.08449,
-            "score": "2-1"
+            "p": 0.10911,
+            "score": "0-1"
           },
           {
-            "p": 0.08031,
-            "score": "1-2"
-          },
-          {
-            "p": 0.06893,
-            "score": "2-2"
-          },
-          {
-            "p": 0.06032,
+            "p": 0.1046,
             "score": "1-0"
+          },
+          {
+            "p": 0.08789,
+            "score": "0-0"
+          },
+          {
+            "p": 0.08061,
+            "score": "1-2"
           }
         ]
       }
@@ -73,5 +73,5 @@
   ],
   "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
   "status": "frozen-prekickoff",
-  "trainingCurrentCount": 1102
+  "trainingCurrentCount": 1160
 }

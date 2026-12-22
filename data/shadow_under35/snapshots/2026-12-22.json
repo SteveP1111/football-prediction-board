@@ -1,0 +1,33 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Leyton Orient",
+      "date": "2026-12-22",
+      "division": "E2",
+      "fixtureId": "2026-12-22|E2|mansfield|leyton orient",
+      "home": "Mansfield",
+      "kickoffLocal": "2026-12-22T19:45:00+00:00",
+      "originalUnder35": 0.77207,
+      "shadowUnder35": 0.73432876
+    }
+  ],
+  "originalCapturedAt": "2026-12-22T02:53:05.312713+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-12-22T02:53:18.820319+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-12-22",
+  "sourceSnapshotSha256": "608bd0343d509fc9f0af9613bf5aba859fd7e8dce960fb5485963bb52939821d",
+  "status": "frozen-prekickoff"
+}

@@ -16499,6 +16499,37 @@
     "resultVerifiedAtUtc": "2026-12-20T00:03:26.283773+00:00",
     "score": "1-1"
   },
+  "2026-12-19|E0|brentford|newcastle": {
+    "away": "Newcastle",
+    "b31Outcomes": [],
+    "date": "2026-12-19",
+    "division": "E0",
+    "home": "Brentford",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.29005,
+      "btts": 0.53312,
+      "draw": 0.25544,
+      "home_win": 0.45451,
+      "no_btts": 0.46688,
+      "over25": 0.49722,
+      "over35": 0.27773,
+      "under25": 0.50278,
+      "under35": 0.72227
+    },
+    "score": "1-4"
+  },
   "2026-12-19|E0|leeds|fulham": {
     "away": "Fulham",
     "b31Outcomes": [],
@@ -18385,5 +18416,36 @@
     "resultVerification": "Two independent full-time sources agreed",
     "resultVerifiedAtUtc": "2026-12-21T00:45:10.832223+00:00",
     "score": "1-1"
+  },
+  "2026-12-21|E0|chelsea|aston villa": {
+    "away": "Aston Villa",
+    "b31Outcomes": [],
+    "date": "2026-12-21",
+    "division": "E0",
+    "home": "Chelsea",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.36814,
+      "btts": 0.65992,
+      "draw": 0.22816,
+      "home_win": 0.40369,
+      "no_btts": 0.34008,
+      "over25": 0.65024,
+      "over35": 0.43037,
+      "under25": 0.34976,
+      "under35": 0.56963
+    },
+    "score": "0-2"
   }
 }
