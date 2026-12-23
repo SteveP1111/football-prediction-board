@@ -1,77 +1,8 @@
 {
   "b31Available": false,
-  "capturedAt": "2026-12-22T02:53:05.312713+00:00",
-  "date": "2026-12-22",
-  "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
-  "games": [
-    {
-      "away": "Leyton Orient",
-      "awayKey": "leyton orient",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2026-12-22",
-      "division": "E2",
-      "home": "Mansfield",
-      "homeKey": "mansfield",
-      "id": "2026-12-22|E2|mansfield|leyton orient",
-      "kickoff": "19:45",
-      "league": "League One",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.30416,
-        "expectedAway": 1.242,
-        "expectedHome": 1.19,
-        "expectedTotal": 2.432,
-        "goalBands": {
-          "0-1": 0.3016,
-          "2": 0.25985,
-          "3": 0.21062,
-          "4+": 0.22793
-        },
-        "markets": {
-          "away_win": 0.37518,
-          "btts": 0.49478,
-          "draw": 0.27437,
-          "home_win": 0.35044,
-          "no_btts": 0.50522,
-          "over25": 0.43856,
-          "over35": 0.22793,
-          "under25": 0.56144,
-          "under35": 0.77207
-        },
-        "modalProbability": 0.12986,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 8,
-        "sampleHome": 9,
-        "topScores": [
-          {
-            "p": 0.12986,
-            "score": "1-1"
-          },
-          {
-            "p": 0.10911,
-            "score": "0-1"
-          },
-          {
-            "p": 0.1046,
-            "score": "1-0"
-          },
-          {
-            "p": 0.08789,
-            "score": "0-0"
-          },
-          {
-            "p": 0.08061,
-            "score": "1-2"
-          }
-        ]
-      }
-    }
-  ],
+  "capturedAt": "2026-12-23T01:47:06.540290+00:00",
+  "date": "2026-12-23",
+  "games": [],
   "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-  "status": "frozen-prekickoff",
-  "trainingCurrentCount": 1160
+  "status": "no-frozen-matches"
 }
