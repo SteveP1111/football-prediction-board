@@ -18447,5 +18447,36 @@
       "under35": 0.56963
     },
     "score": "0-2"
+  },
+  "2026-12-22|E2|mansfield|leyton orient": {
+    "away": "Leyton Orient",
+    "b31Outcomes": [],
+    "date": "2026-12-22",
+    "division": "E2",
+    "home": "Mansfield",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.37518,
+      "btts": 0.49478,
+      "draw": 0.27437,
+      "home_win": 0.35044,
+      "no_btts": 0.50522,
+      "over25": 0.43856,
+      "over35": 0.22793,
+      "under25": 0.56144,
+      "under35": 0.77207
+    },
+    "score": "1-1"
   }
 }

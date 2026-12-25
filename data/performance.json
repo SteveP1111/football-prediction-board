@@ -27,7 +27,7 @@
       "wins": 0
     },
     "E2": {
-      "total": 114,
+      "total": 115,
       "wins": 0
     },
     "E3": {
@@ -41,62 +41,62 @@
   },
   "markets": {
     "away_win": {
-      "brier": 0.1927,
-      "hitRate": 0.2711,
+      "brier": 0.1926,
+      "hitRate": 0.2706,
       "hits": 148,
-      "predictions": 546
+      "predictions": 547
     },
     "btts": {
       "brier": 0.2473,
-      "hitRate": 0.5751,
-      "hits": 314,
-      "predictions": 546
+      "hitRate": 0.5759,
+      "hits": 315,
+      "predictions": 547
     },
     "draw": {
-      "brier": 0.1938,
-      "hitRate": 0.2637,
-      "hits": 144,
-      "predictions": 546
+      "brier": 0.1944,
+      "hitRate": 0.2651,
+      "hits": 145,
+      "predictions": 547
     },
     "home_win": {
-      "brier": 0.2398,
-      "hitRate": 0.4652,
+      "brier": 0.2396,
+      "hitRate": 0.4644,
       "hits": 254,
-      "predictions": 546
+      "predictions": 547
     },
     "no_btts": {
       "brier": 0.2473,
-      "hitRate": 0.4249,
+      "hitRate": 0.4241,
       "hits": 232,
-      "predictions": 546
+      "predictions": 547
     },
     "over25": {
-      "brier": 0.2511,
-      "hitRate": 0.5275,
+      "brier": 0.251,
+      "hitRate": 0.5265,
       "hits": 288,
-      "predictions": 546
+      "predictions": 547
     },
     "over35": {
-      "brier": 0.2184,
-      "hitRate": 0.3132,
+      "brier": 0.2181,
+      "hitRate": 0.3126,
       "hits": 171,
-      "predictions": 546
+      "predictions": 547
     },
     "under25": {
-      "brier": 0.2511,
-      "hitRate": 0.4725,
-      "hits": 258,
-      "predictions": 546
+      "brier": 0.251,
+      "hitRate": 0.4735,
+      "hits": 259,
+      "predictions": 547
     },
     "under35": {
-      "brier": 0.2181,
-      "hitRate": 0.6879,
-      "hits": 313,
-      "predictions": 455
+      "brier": 0.2177,
+      "hitRate": 0.6886,
+      "hits": 314,
+      "predictions": 456
     }
   },
   "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-  "totalSettledGames": 546,
+  "totalSettledGames": 547,
   "totalSnapshots": 51,
-  "updated": "2026-12-23T13:54:17.788180+00:00"
+  "updated": "2026-12-25T01:53:14.088194+00:00"
 }
