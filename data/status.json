@@ -3,7 +3,7 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "refreshed": "2026-12-25T13:54:58.292680+00:00",
+  "refreshed": "2026-12-26T01:48:27.953175+00:00",
   "resultsByLeague": {
     "E0": 160,
     "E1": 264,
@@ -41,7 +41,6 @@
   ],
   "verifiedFallbackSettlements": 0,
   "warnings": [
-    "STALE FIXTURE COVERAGE: Guardian target league links missing or unparseable",
     "RESULTS COVERAGE BEHIND: latest verified result 2026-12-22"
   ]
 }
