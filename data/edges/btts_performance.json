@@ -1070,15 +1070,15 @@
     },
     "2026-12-26": {
       "allLeagueForecasts": 55,
-      "bookmakerMatchedFixtures": null,
-      "bttsQuotedFixtures": null,
-      "bttsQuotedOutcomes": null,
-      "captureAvailable": false,
-      "lowCoverageWarning": false,
-      "matchedCoveragePct": null,
-      "qualified55MatchedFixtures": null,
+      "bookmakerMatchedFixtures": 42,
+      "bttsQuotedFixtures": 4,
+      "bttsQuotedOutcomes": 8,
+      "captureAvailable": true,
+      "lowCoverageWarning": true,
+      "matchedCoveragePct": 9.52,
+      "qualified55MatchedFixtures": 20,
       "supportedLeagueForecasts": 43,
-      "warning": null
+      "warning": "BTTS quotes cover fewer than 25% of bookmaker-matched fixtures."
     }
   },
   "definition": "Highest original BTTS Yes/No probability per fixture; ties favour Yes.",
