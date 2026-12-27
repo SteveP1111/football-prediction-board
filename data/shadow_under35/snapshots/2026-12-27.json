@@ -1,0 +1,53 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Chelsea",
+      "date": "2026-12-27",
+      "division": "E0",
+      "fixtureId": "2026-12-27|E0|coventry|chelsea",
+      "home": "Coventry",
+      "kickoffLocal": "2026-12-27T14:00:00+00:00",
+      "originalUnder35": 0.58351,
+      "shadowUnder35": 0.56979119
+    },
+    {
+      "away": "Nott'm Forest",
+      "date": "2026-12-27",
+      "division": "E0",
+      "fixtureId": "2026-12-27|E0|manchester united|nott m forest",
+      "home": "Man United",
+      "kickoffLocal": "2026-12-27T16:30:00+00:00",
+      "originalUnder35": 0.6045,
+      "shadowUnder35": 0.58747634
+    },
+    {
+      "away": "Arsenal",
+      "date": "2026-12-27",
+      "division": "E0",
+      "fixtureId": "2026-12-27|E0|crystal palace|arsenal",
+      "home": "Crystal Palace",
+      "kickoffLocal": "2026-12-27T19:00:00+00:00",
+      "originalUnder35": 0.68437,
+      "shadowUnder35": 0.65586931
+    }
+  ],
+  "originalCapturedAt": "2026-12-27T01:02:37.352553+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-12-27T01:02:56.274414+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-12-27",
+  "sourceSnapshotSha256": "dae0862572f5d70e46c0554ee3ea283d204ec16102345252708774d18e5c7eba",
+  "status": "frozen-prekickoff"
+}

@@ -1,7 +1,7 @@
 {
   "disclaimer": "Hypothetical £10 flat stakes; not actual bets. Exchange commission, limits and unavailable quoted prices are not deducted. Only settled records count.",
-  "gradedSelections": 2391,
-  "pendingSelections": 237,
+  "gradedSelections": 2606,
+  "pendingSelections": 22,
   "recordedSelections": 2628,
   "schemaVersion": 1,
   "snapshotDays": [
@@ -53,13 +53,13 @@
   ],
   "summary": {
     "allQuotedMarkets": {
-      "hitRatePct": 41.78,
-      "losses": 1392,
-      "profitGbp": -140.8,
-      "roiPct": -0.59,
-      "selections": 2391,
-      "stakeGbp": 23910.0,
-      "wins": 999
+      "hitRatePct": 41.67,
+      "losses": 1520,
+      "profitGbp": -71.8,
+      "roiPct": -0.28,
+      "selections": 2606,
+      "stakeGbp": 26060.0,
+      "wins": 1086
     },
     "byDay": {
       "2026-10-24": {
@@ -457,62 +457,71 @@
         "selections": 4,
         "stakeGbp": 40.0,
         "wins": 3
+      },
+      "2026-12-26": {
+        "hitRatePct": 38.14,
+        "losses": 60,
+        "profitGbp": 94.0,
+        "roiPct": 9.69,
+        "selections": 97,
+        "stakeGbp": 970.0,
+        "wins": 37
       }
     },
     "byMarket": {
       "away_win": {
-        "hitRatePct": 22.34,
-        "losses": 146,
-        "profitGbp": 81.2,
-        "roiPct": 4.32,
-        "selections": 188,
-        "stakeGbp": 1880.0,
-        "wins": 42
+        "hitRatePct": 22.49,
+        "losses": 162,
+        "profitGbp": 64.8,
+        "roiPct": 3.1,
+        "selections": 209,
+        "stakeGbp": 2090.0,
+        "wins": 47
       },
       "btts": {
-        "hitRatePct": 47.06,
+        "hitRatePct": 50.0,
         "losses": 18,
-        "profitGbp": -55.9,
-        "roiPct": -16.44,
-        "selections": 34,
-        "stakeGbp": 340.0,
-        "wins": 16
+        "profitGbp": -42.3,
+        "roiPct": -11.75,
+        "selections": 36,
+        "stakeGbp": 360.0,
+        "wins": 18
       },
       "draw": {
-        "hitRatePct": 26.67,
-        "losses": 110,
-        "profitGbp": 297.8,
-        "roiPct": 19.85,
-        "selections": 150,
-        "stakeGbp": 1500.0,
-        "wins": 40
+        "hitRatePct": 28.05,
+        "losses": 118,
+        "profitGbp": 445.8,
+        "roiPct": 27.18,
+        "selections": 164,
+        "stakeGbp": 1640.0,
+        "wins": 46
       },
       "home_win": {
-        "hitRatePct": 38.07,
-        "losses": 135,
-        "profitGbp": 286.8,
-        "roiPct": 13.16,
-        "selections": 218,
-        "stakeGbp": 2180.0,
-        "wins": 83
+        "hitRatePct": 36.67,
+        "losses": 152,
+        "profitGbp": 217.7,
+        "roiPct": 9.07,
+        "selections": 240,
+        "stakeGbp": 2400.0,
+        "wins": 88
       },
       "no_btts": {
-        "hitRatePct": 33.33,
-        "losses": 20,
-        "profitGbp": -31.4,
-        "roiPct": -10.47,
-        "selections": 30,
-        "stakeGbp": 300.0,
-        "wins": 10
+        "hitRatePct": 34.38,
+        "losses": 21,
+        "profitGbp": -20.4,
+        "roiPct": -6.37,
+        "selections": 32,
+        "stakeGbp": 320.0,
+        "wins": 11
       },
       "over25": {
-        "hitRatePct": 41.3,
-        "losses": 54,
-        "profitGbp": -166.4,
-        "roiPct": -18.09,
-        "selections": 92,
-        "stakeGbp": 920.0,
-        "wins": 38
+        "hitRatePct": 40.78,
+        "losses": 61,
+        "profitGbp": -199.8,
+        "roiPct": -19.4,
+        "selections": 103,
+        "stakeGbp": 1030.0,
+        "wins": 42
       },
       "over35": {
         "hitRatePct": 11.11,
@@ -524,51 +533,51 @@
         "wins": 1
       },
       "under25": {
-        "hitRatePct": 45.54,
-        "losses": 122,
-        "profitGbp": 67.6,
-        "roiPct": 3.02,
-        "selections": 224,
-        "stakeGbp": 2240.0,
-        "wins": 102
+        "hitRatePct": 46.5,
+        "losses": 130,
+        "profitGbp": 115.9,
+        "roiPct": 4.77,
+        "selections": 243,
+        "stakeGbp": 2430.0,
+        "wins": 113
       },
       "under35": {
-        "hitRatePct": 69.67,
-        "losses": 37,
-        "profitGbp": 151.1,
-        "roiPct": 12.39,
-        "selections": 122,
-        "stakeGbp": 1220.0,
-        "wins": 85
+        "hitRatePct": 68.75,
+        "losses": 40,
+        "profitGbp": 143.1,
+        "roiPct": 11.18,
+        "selections": 128,
+        "stakeGbp": 1280.0,
+        "wins": 88
       }
     },
     "byProbabilityBand": {
       "50–59.9%": {
-        "hitRatePct": 50.75,
-        "losses": 98,
-        "profitGbp": 112.1,
-        "roiPct": 5.63,
-        "selections": 199,
-        "stakeGbp": 1990.0,
-        "wins": 101
+        "hitRatePct": 50.23,
+        "losses": 110,
+        "profitGbp": 101.8,
+        "roiPct": 4.61,
+        "selections": 221,
+        "stakeGbp": 2210.0,
+        "wins": 111
       },
       "60–69.9%": {
-        "hitRatePct": 57.28,
-        "losses": 44,
-        "profitGbp": -38.5,
-        "roiPct": -3.74,
-        "selections": 103,
-        "stakeGbp": 1030.0,
-        "wins": 59
+        "hitRatePct": 57.41,
+        "losses": 46,
+        "profitGbp": -37.2,
+        "roiPct": -3.44,
+        "selections": 108,
+        "stakeGbp": 1080.0,
+        "wins": 62
       },
       "70–79.9%": {
-        "hitRatePct": 67.92,
-        "losses": 17,
-        "profitGbp": 32.6,
-        "roiPct": 6.15,
-        "selections": 53,
-        "stakeGbp": 530.0,
-        "wins": 36
+        "hitRatePct": 67.86,
+        "losses": 18,
+        "profitGbp": 36.0,
+        "roiPct": 6.43,
+        "selections": 56,
+        "stakeGbp": 560.0,
+        "wins": 38
       },
       "80%+": {
         "hitRatePct": 66.67,
@@ -580,35 +589,35 @@
         "wins": 2
       },
       "Under 50%": {
-        "hitRatePct": 30.89,
-        "losses": 490,
-        "profitGbp": 476.6,
-        "roiPct": 6.72,
-        "selections": 709,
-        "stakeGbp": 7090.0,
-        "wins": 219
+        "hitRatePct": 31.06,
+        "losses": 535,
+        "profitGbp": 576.2,
+        "roiPct": 7.43,
+        "selections": 776,
+        "stakeGbp": 7760.0,
+        "wins": 241
       }
     },
     "positiveEdges": {
-      "hitRatePct": 39.08,
-      "losses": 650,
-      "profitGbp": 580.8,
-      "roiPct": 5.44,
-      "selections": 1067,
-      "stakeGbp": 10670.0,
-      "wins": 417
+      "hitRatePct": 39.0,
+      "losses": 710,
+      "profitGbp": 674.8,
+      "roiPct": 5.8,
+      "selections": 1164,
+      "stakeGbp": 11640.0,
+      "wins": 454
     },
     "positiveEdges60Plus": {
-      "hitRatePct": 61.01,
-      "losses": 62,
-      "profitGbp": -7.9,
-      "roiPct": -0.5,
-      "selections": 159,
-      "stakeGbp": 1590.0,
-      "wins": 97
+      "hitRatePct": 61.08,
+      "losses": 65,
+      "profitGbp": -3.2,
+      "roiPct": -0.19,
+      "selections": 167,
+      "stakeGbp": 1670.0,
+      "wins": 102
     },
     "primaryDefinition": "Recorded positive theoretical-edge selections only; £10 flat hypothetical stakes.",
     "stakePerPickGbp": 10.0
   },
-  "updatedAtUtc": "2026-12-26T01:49:01.099170+00:00"
+  "updatedAtUtc": "2026-12-27T01:02:56.411978+00:00"
 }

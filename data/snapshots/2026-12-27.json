@@ -1,0 +1,209 @@
+{
+  "b31Available": false,
+  "capturedAt": "2026-12-27T01:02:37.352553+00:00",
+  "date": "2026-12-27",
+  "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
+  "games": [
+    {
+      "away": "Chelsea",
+      "awayKey": "chelsea",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-27",
+      "division": "E0",
+      "home": "Coventry",
+      "homeKey": "coventry",
+      "id": "2026-12-27|E0|coventry|chelsea",
+      "kickoff": "14:00",
+      "league": "Premier League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.20226,
+        "expectedAway": 1.598,
+        "expectedHome": 1.687,
+        "expectedTotal": 3.286,
+        "goalBands": {
+          "0-1": 0.16035,
+          "2": 0.20196,
+          "3": 0.22119,
+          "4+": 0.41649
+        },
+        "markets": {
+          "away_win": 0.36588,
+          "btts": 0.65017,
+          "draw": 0.23058,
+          "home_win": 0.40354,
+          "no_btts": 0.34983,
+          "over25": 0.63769,
+          "over35": 0.41649,
+          "under25": 0.36231,
+          "under35": 0.58351
+        },
+        "modalProbability": 0.10091,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 7,
+        "sampleHome": 8,
+        "topScores": [
+          {
+            "p": 0.10091,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08514,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08064,
+            "score": "1-2"
+          },
+          {
+            "p": 0.06803,
+            "score": "2-2"
+          },
+          {
+            "p": 0.06314,
+            "score": "1-0"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Nott'm Forest",
+      "awayKey": "nott m forest",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-27",
+      "division": "E0",
+      "home": "Man United",
+      "homeKey": "manchester united",
+      "id": "2026-12-27|E0|manchester united|nott m forest",
+      "kickoff": "16:30",
+      "league": "Premier League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.22581,
+        "expectedAway": 1.488,
+        "expectedHome": 1.703,
+        "expectedTotal": 3.191,
+        "goalBands": {
+          "0-1": 0.17236,
+          "2": 0.2094,
+          "3": 0.22274,
+          "4+": 0.3955
+        },
+        "markets": {
+          "away_win": 0.33746,
+          "btts": 0.63319,
+          "draw": 0.23324,
+          "home_win": 0.4293,
+          "no_btts": 0.36681,
+          "over25": 0.61824,
+          "over35": 0.3955,
+          "under25": 0.38176,
+          "under35": 0.6045
+        },
+        "modalProbability": 0.10422,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 8,
+        "sampleHome": 7,
+        "topScores": [
+          {
+            "p": 0.10422,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08875,
+            "score": "2-1"
+          },
+          {
+            "p": 0.07754,
+            "score": "1-2"
+          },
+          {
+            "p": 0.07004,
+            "score": "1-0"
+          },
+          {
+            "p": 0.06603,
+            "score": "2-2"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Arsenal",
+      "awayKey": "arsenal",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-27",
+      "division": "E0",
+      "home": "Crystal Palace",
+      "homeKey": "crystal palace",
+      "id": "2026-12-27|E0|crystal palace|arsenal",
+      "kickoff": "19:00",
+      "league": "Premier League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.25433,
+        "expectedAway": 1.465,
+        "expectedHome": 1.369,
+        "expectedTotal": 2.834,
+        "goalBands": {
+          "0-1": 0.22536,
+          "2": 0.23604,
+          "3": 0.22298,
+          "4+": 0.31563
+        },
+        "markets": {
+          "away_win": 0.39621,
+          "btts": 0.57334,
+          "draw": 0.25073,
+          "home_win": 0.35306,
+          "no_btts": 0.42666,
+          "over25": 0.5386,
+          "over35": 0.31563,
+          "under25": 0.4614,
+          "under35": 0.68437
+        },
+        "modalProbability": 0.11788,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 8,
+        "sampleHome": 7,
+        "topScores": [
+          {
+            "p": 0.11788,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08634,
+            "score": "1-2"
+          },
+          {
+            "p": 0.0861,
+            "score": "0-1"
+          },
+          {
+            "p": 0.0807,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08048,
+            "score": "1-0"
+          }
+        ]
+      }
+    }
+  ],
+  "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+  "status": "frozen-prekickoff",
+  "trainingCurrentCount": 1161
+}

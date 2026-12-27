@@ -18478,5 +18478,1966 @@
       "under35": 0.77207
     },
     "score": "1-1"
+  },
+  "2026-12-26|E0|aston villa|leeds": {
+    "away": "Leeds",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E0",
+    "home": "Aston Villa",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.31252,
+      "btts": 0.53104,
+      "draw": 0.25977,
+      "home_win": 0.42771,
+      "no_btts": 0.46896,
+      "over25": 0.48912,
+      "over35": 0.27058,
+      "under25": 0.51088,
+      "under35": 0.72942
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.167289+00:00",
+    "score": "2-0"
+  },
+  "2026-12-26|E0|everton|sunderland": {
+    "away": "Sunderland",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E0",
+    "home": "Everton",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.285,
+      "btts": 0.55793,
+      "draw": 0.24677,
+      "home_win": 0.46823,
+      "no_btts": 0.44207,
+      "over25": 0.53124,
+      "over35": 0.30871,
+      "under25": 0.46876,
+      "under35": 0.69129
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.167824+00:00",
+    "score": "0-2"
+  },
+  "2026-12-26|E0|fulham|brighton and hove albion": {
+    "away": "Brighton",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E0",
+    "home": "Fulham",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.36505,
+      "btts": 0.50975,
+      "draw": 0.26984,
+      "home_win": 0.36512,
+      "no_btts": 0.49025,
+      "over25": 0.45703,
+      "over35": 0.24313,
+      "under25": 0.54297,
+      "under35": 0.75687
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.168330+00:00",
+    "score": "0-4"
+  },
+  "2026-12-26|E0|hull|liverpool": {
+    "away": "Liverpool",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E0",
+    "home": "Hull",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.29125,
+      "btts": 0.53628,
+      "draw": 0.25468,
+      "home_win": 0.45407,
+      "no_btts": 0.46372,
+      "over25": 0.501,
+      "over35": 0.28109,
+      "under25": 0.499,
+      "under35": 0.71891
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.168823+00:00",
+    "score": "1-1"
+  },
+  "2026-12-26|E0|ipswich town|brentford": {
+    "away": "Brentford",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E0",
+    "home": "Ipswich",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": true,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.42006,
+      "btts": 0.57377,
+      "draw": 0.24905,
+      "home_win": 0.33088,
+      "no_btts": 0.42623,
+      "over25": 0.54149,
+      "over35": 0.31837,
+      "under25": 0.45851,
+      "under35": 0.68163
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.169315+00:00",
+    "score": "0-0"
+  },
+  "2026-12-26|E0|tottenham|bournemouth": {
+    "away": "Bournemouth",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E0",
+    "home": "Tottenham",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.30413,
+      "btts": 0.58238,
+      "draw": 0.24313,
+      "home_win": 0.45274,
+      "no_btts": 0.41762,
+      "over25": 0.55796,
+      "over35": 0.33418,
+      "under25": 0.44204,
+      "under35": 0.66582
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.170283+00:00",
+    "score": "1-0"
+  },
+  "2026-12-26|E1|blackburn rovers|birmingham": {
+    "away": "Birmingham",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "Blackburn",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.33663,
+      "btts": 0.50379,
+      "draw": 0.27082,
+      "home_win": 0.39255,
+      "no_btts": 0.49621,
+      "over25": 0.4508,
+      "over35": 0.23795,
+      "under25": 0.5492,
+      "under35": 0.76205
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.171322+00:00",
+    "score": "0-2"
+  },
+  "2026-12-26|E1|bolton|burnley": {
+    "away": "Burnley",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "Bolton",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.32173,
+      "btts": 0.62016,
+      "draw": 0.23506,
+      "home_win": 0.44321,
+      "no_btts": 0.37984,
+      "over25": 0.60375,
+      "over35": 0.38025,
+      "under25": 0.39625,
+      "under35": 0.61975
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.172186+00:00",
+    "score": "2-1"
+  },
+  "2026-12-26|E1|cardiff|millwall": {
+    "away": "Millwall",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "Cardiff",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.27172,
+      "btts": 0.64528,
+      "draw": 0.219,
+      "home_win": 0.50928,
+      "no_btts": 0.35472,
+      "over25": 0.65099,
+      "over35": 0.43121,
+      "under25": 0.34901,
+      "under35": 0.56879
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.172996+00:00",
+    "score": "0-1"
+  },
+  "2026-12-26|E1|charlton|southampton": {
+    "away": "Southampton",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "Charlton",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.26088,
+      "btts": 0.54424,
+      "draw": 0.24503,
+      "home_win": 0.49408,
+      "no_btts": 0.45576,
+      "over25": 0.52219,
+      "over35": 0.30032,
+      "under25": 0.47781,
+      "under35": 0.69968
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.173813+00:00",
+    "score": "2-1"
+  },
+  "2026-12-26|E1|lincoln|west bromwich albion": {
+    "away": "West Brom",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "Lincoln",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": true,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.39511,
+      "btts": 0.55391,
+      "draw": 0.25612,
+      "home_win": 0.34877,
+      "no_btts": 0.44609,
+      "over25": 0.51383,
+      "over35": 0.29265,
+      "under25": 0.48617,
+      "under35": 0.70735
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.174638+00:00",
+    "score": "0-0"
+  },
+  "2026-12-26|E1|portsmouth|watford": {
+    "away": "Watford",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "Portsmouth",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.27413,
+      "btts": 0.56655,
+      "draw": 0.24172,
+      "home_win": 0.48414,
+      "no_btts": 0.43345,
+      "over25": 0.54634,
+      "over35": 0.32298,
+      "under25": 0.45366,
+      "under35": 0.67702
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.175452+00:00",
+    "score": "4-4"
+  },
+  "2026-12-26|E1|preston|derby": {
+    "away": "Derby",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "Preston",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.31852,
+      "btts": 0.53416,
+      "draw": 0.25955,
+      "home_win": 0.42193,
+      "no_btts": 0.46584,
+      "over25": 0.49205,
+      "over35": 0.27316,
+      "under25": 0.50795,
+      "under35": 0.72684
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.176244+00:00",
+    "score": "1-1"
+  },
+  "2026-12-26|E1|queens park rangers|bristol city": {
+    "away": "Bristol City",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "QPR",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.23967,
+      "btts": 0.54361,
+      "draw": 0.23853,
+      "home_win": 0.5218,
+      "no_btts": 0.45639,
+      "over25": 0.5316,
+      "over35": 0.30905,
+      "under25": 0.4684,
+      "under35": 0.69095
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.177043+00:00",
+    "score": "1-1"
+  },
+  "2026-12-26|E1|sheffield united|middlesbrough": {
+    "away": "Middlesbrough",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "Sheffield United",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.30839,
+      "btts": 0.54699,
+      "draw": 0.25427,
+      "home_win": 0.43734,
+      "no_btts": 0.45301,
+      "over25": 0.51067,
+      "over35": 0.28979,
+      "under25": 0.48933,
+      "under35": 0.71021
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.177843+00:00",
+    "score": "1-0"
+  },
+  "2026-12-26|E1|stoke|wrexham": {
+    "away": "Wrexham",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "Stoke",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.23257,
+      "btts": 0.45194,
+      "draw": 0.26723,
+      "home_win": 0.5002,
+      "no_btts": 0.54806,
+      "over25": 0.41485,
+      "over35": 0.20907,
+      "under25": 0.58515,
+      "under35": 0.79093
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.178647+00:00",
+    "score": "1-2"
+  },
+  "2026-12-26|E1|west ham|norwich": {
+    "away": "Norwich",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "West Ham",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.3664,
+      "btts": 0.617,
+      "draw": 0.23925,
+      "home_win": 0.39434,
+      "no_btts": 0.383,
+      "over25": 0.59453,
+      "over35": 0.37072,
+      "under25": 0.40547,
+      "under35": 0.62928
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.179445+00:00",
+    "score": "1-1"
+  },
+  "2026-12-26|E1|wolverhampton wanderers|swansea": {
+    "away": "Swansea",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E1",
+    "home": "Wolves",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.24705,
+      "btts": 0.58422,
+      "draw": 0.22889,
+      "home_win": 0.52406,
+      "no_btts": 0.41578,
+      "over25": 0.58152,
+      "over35": 0.35749,
+      "under25": 0.41848,
+      "under35": 0.64251
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.180238+00:00",
+    "score": "2-2"
+  },
+  "2026-12-26|E2|bradford|stockport county": {
+    "away": "Stockport",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Bradford",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.37322,
+      "btts": 0.5003,
+      "draw": 0.27269,
+      "home_win": 0.35409,
+      "no_btts": 0.4997,
+      "over25": 0.44534,
+      "over35": 0.23346,
+      "under25": 0.55466,
+      "under35": 0.76654
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.181026+00:00",
+    "score": "0-2"
+  },
+  "2026-12-26|E2|burton|sheffield wednesday": {
+    "away": "Sheffield Weds",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Burton",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.34231,
+      "btts": 0.56429,
+      "draw": 0.25272,
+      "home_win": 0.40497,
+      "no_btts": 0.43571,
+      "over25": 0.5278,
+      "over35": 0.30551,
+      "under25": 0.4722,
+      "under35": 0.69449
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.181801+00:00",
+    "score": "1-1"
+  },
+  "2026-12-26|E2|doncaster|wigan": {
+    "away": "Wigan",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Doncaster",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.32598,
+      "btts": 0.52161,
+      "draw": 0.26427,
+      "home_win": 0.40975,
+      "no_btts": 0.47839,
+      "over25": 0.47473,
+      "over35": 0.2581,
+      "under25": 0.52527,
+      "under35": 0.7419
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.182602+00:00",
+    "score": "2-0"
+  },
+  "2026-12-26|E2|huddersfield town|blackpool": {
+    "away": "Blackpool",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Huddersfield",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.23942,
+      "btts": 0.47573,
+      "draw": 0.26099,
+      "home_win": 0.49959,
+      "no_btts": 0.52427,
+      "over25": 0.44227,
+      "over35": 0.23096,
+      "under25": 0.55773,
+      "under35": 0.76904
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.183379+00:00",
+    "score": "1-1"
+  },
+  "2026-12-26|E2|leicester city|afc wimbledon": {
+    "away": "AFC Wimbledon",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Leicester",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.24466,
+      "btts": 0.55615,
+      "draw": 0.2364,
+      "home_win": 0.51894,
+      "no_btts": 0.44385,
+      "over25": 0.54557,
+      "over35": 0.32224,
+      "under25": 0.45443,
+      "under35": 0.67776
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.184139+00:00",
+    "score": "4-1"
+  },
+  "2026-12-26|E2|luton town|bromley": {
+    "away": "Bromley",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Luton",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.3061,
+      "btts": 0.5998,
+      "draw": 0.23848,
+      "home_win": 0.45542,
+      "no_btts": 0.4002,
+      "over25": 0.58037,
+      "over35": 0.35634,
+      "under25": 0.41963,
+      "under35": 0.64366
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.184904+00:00",
+    "score": "5-0"
+  },
+  "2026-12-26|E2|mansfield|barnsley": {
+    "away": "Barnsley",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Mansfield",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.28775,
+      "btts": 0.49437,
+      "draw": 0.26767,
+      "home_win": 0.44458,
+      "no_btts": 0.50563,
+      "over25": 0.44764,
+      "over35": 0.23535,
+      "under25": 0.55236,
+      "under35": 0.76465
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.185671+00:00",
+    "score": "1-3"
+  },
+  "2026-12-26|E2|milton keynes dons|leyton orient": {
+    "away": "Leyton Orient",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Milton Keynes Dons",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.28715,
+      "btts": 0.56453,
+      "draw": 0.24524,
+      "home_win": 0.46761,
+      "no_btts": 0.43547,
+      "over25": 0.53924,
+      "over35": 0.31623,
+      "under25": 0.46076,
+      "under35": 0.68377
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.186446+00:00",
+    "score": "3-1"
+  },
+  "2026-12-26|E2|notts county|cambridge united": {
+    "away": "Cambridge",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Notts County",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.30431,
+      "btts": 0.51729,
+      "draw": 0.26296,
+      "home_win": 0.43273,
+      "no_btts": 0.48271,
+      "over25": 0.47306,
+      "over35": 0.25667,
+      "under25": 0.52694,
+      "under35": 0.74333
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.187213+00:00",
+    "score": "2-0"
+  },
+  "2026-12-26|E2|oxford|plymouth argyle": {
+    "away": "Plymouth",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Oxford",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.26998,
+      "btts": 0.56947,
+      "draw": 0.23983,
+      "home_win": 0.49019,
+      "no_btts": 0.43053,
+      "over25": 0.55177,
+      "over35": 0.32819,
+      "under25": 0.44823,
+      "under35": 0.67181
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.188002+00:00",
+    "score": "0-2"
+  },
+  "2026-12-26|E2|peterborough|wycombe": {
+    "away": "Wycombe",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Peterboro",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.4131,
+      "btts": 0.57103,
+      "draw": 0.25034,
+      "home_win": 0.33655,
+      "no_btts": 0.42897,
+      "over25": 0.53719,
+      "over35": 0.31429,
+      "under25": 0.46281,
+      "under35": 0.68571
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.188801+00:00",
+    "score": "2-1"
+  },
+  "2026-12-26|E2|stevenage|reading": {
+    "away": "Reading",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E2",
+    "home": "Stevenage",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.35045,
+      "btts": 0.52489,
+      "draw": 0.26489,
+      "home_win": 0.38466,
+      "no_btts": 0.47511,
+      "over25": 0.47657,
+      "over35": 0.25968,
+      "under25": 0.52343,
+      "under35": 0.74032
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.189576+00:00",
+    "score": "0-3"
+  },
+  "2026-12-26|E3|barnet|colchester united": {
+    "away": "Colchester",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Barnet",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.20947,
+      "btts": 0.50895,
+      "draw": 0.23726,
+      "home_win": 0.55327,
+      "no_btts": 0.49105,
+      "over25": 0.50457,
+      "over35": 0.28429,
+      "under25": 0.49543,
+      "under35": 0.71571
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.190377+00:00",
+    "score": "2-0"
+  },
+  "2026-12-26|E3|bristol rovers|walsall": {
+    "away": "Walsall",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Bristol Rvs",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.40529,
+      "btts": 0.52036,
+      "draw": 0.26501,
+      "home_win": 0.3297,
+      "no_btts": 0.47964,
+      "over25": 0.47264,
+      "over35": 0.25631,
+      "under25": 0.52736,
+      "under35": 0.74369
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.191152+00:00",
+    "score": "1-2"
+  },
+  "2026-12-26|E3|cheltenham town|port vale": {
+    "away": "Port Vale",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Cheltenham",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.31025,
+      "btts": 0.60075,
+      "draw": 0.23886,
+      "home_win": 0.45089,
+      "no_btts": 0.39925,
+      "over25": 0.58064,
+      "over35": 0.35661,
+      "under25": 0.41936,
+      "under35": 0.64339
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.191926+00:00",
+    "score": "1-1"
+  },
+  "2026-12-26|E3|chesterfield|northampton town": {
+    "away": "Northampton",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Chesterfield",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.20939,
+      "btts": 0.48547,
+      "draw": 0.24513,
+      "home_win": 0.54548,
+      "no_btts": 0.51453,
+      "over25": 0.47342,
+      "over35": 0.25698,
+      "under25": 0.52658,
+      "under35": 0.74302
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.192699+00:00",
+    "score": "3-0"
+  },
+  "2026-12-26|E3|crawley town|gillingham": {
+    "away": "Gillingham",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Crawley Town",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.35392,
+      "btts": 0.57444,
+      "draw": 0.25046,
+      "home_win": 0.39562,
+      "no_btts": 0.42556,
+      "over25": 0.53997,
+      "over35": 0.31692,
+      "under25": 0.46003,
+      "under35": 0.68308
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.193469+00:00",
+    "score": "2-2"
+  },
+  "2026-12-26|E3|exeter|newport county": {
+    "away": "Newport County",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Exeter",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.23966,
+      "btts": 0.49172,
+      "draw": 0.25546,
+      "home_win": 0.50488,
+      "no_btts": 0.50828,
+      "over25": 0.4631,
+      "over35": 0.24822,
+      "under25": 0.5369,
+      "under35": 0.75178
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.194228+00:00",
+    "score": "0-2"
+  },
+  "2026-12-26|E3|fleetwood town|crewe": {
+    "away": "Crewe",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Fleetwood Town",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.24246,
+      "btts": 0.52368,
+      "draw": 0.24579,
+      "home_win": 0.51176,
+      "no_btts": 0.47632,
+      "over25": 0.50376,
+      "over35": 0.28356,
+      "under25": 0.49624,
+      "under35": 0.71644
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.195002+00:00",
+    "score": "1-1"
+  },
+  "2026-12-26|E3|oldham|york": {
+    "away": "York",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Oldham",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.23583,
+      "btts": 0.53491,
+      "draw": 0.23987,
+      "home_win": 0.52431,
+      "no_btts": 0.46509,
+      "over25": 0.52219,
+      "over35": 0.30032,
+      "under25": 0.47781,
+      "under35": 0.69968
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.195786+00:00",
+    "score": "5-1"
+  },
+  "2026-12-26|E3|rotherham united|rochdale": {
+    "away": "Rochdale",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Rotherham",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.30059,
+      "btts": 0.64761,
+      "draw": 0.22449,
+      "home_win": 0.47492,
+      "no_btts": 0.35239,
+      "over25": 0.64464,
+      "over35": 0.42415,
+      "under25": 0.35536,
+      "under35": 0.57585
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.196568+00:00",
+    "score": "2-3"
+  },
+  "2026-12-26|E3|salford city|grimsby town": {
+    "away": "Grimsby",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Salford",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.31865,
+      "btts": 0.52742,
+      "draw": 0.26167,
+      "home_win": 0.41968,
+      "no_btts": 0.47258,
+      "over25": 0.48333,
+      "over35": 0.26553,
+      "under25": 0.51667,
+      "under35": 0.73447
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.197341+00:00",
+    "score": "1-1"
+  },
+  "2026-12-26|E3|shrewsbury town|swindon": {
+    "away": "Swindon",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Shrewsbury",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.25607,
+      "btts": 0.48705,
+      "draw": 0.26242,
+      "home_win": 0.48152,
+      "no_btts": 0.51295,
+      "over25": 0.44925,
+      "over35": 0.23668,
+      "under25": 0.55075,
+      "under35": 0.76332
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.198103+00:00",
+    "score": "0-1"
+  },
+  "2026-12-26|E3|tranmere rovers|accrington stanley": {
+    "away": "Accrington",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E3",
+    "home": "Tranmere",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.30145,
+      "btts": 0.5644,
+      "draw": 0.24795,
+      "home_win": 0.45061,
+      "no_btts": 0.4356,
+      "over25": 0.53504,
+      "over35": 0.31227,
+      "under25": 0.46496,
+      "under35": 0.68773
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.198879+00:00",
+    "score": "3-0"
+  },
+  "2026-12-26|EC|aldershot|woking": {
+    "away": "Woking",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "EC",
+    "home": "Aldershot",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.33474,
+      "btts": 0.61142,
+      "draw": 0.23886,
+      "home_win": 0.4264,
+      "no_btts": 0.38858,
+      "over25": 0.59013,
+      "over35": 0.36622,
+      "under25": 0.40987,
+      "under35": 0.63378
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.199519+00:00",
+    "score": "1-2"
+  },
+  "2026-12-26|EC|boreham wood|wealdstone": {
+    "away": "Wealdstone",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "EC",
+    "home": "Boreham Wood",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.22921,
+      "btts": 0.63326,
+      "draw": 0.20913,
+      "home_win": 0.56165,
+      "no_btts": 0.36674,
+      "over25": 0.65573,
+      "over35": 0.43652,
+      "under25": 0.34427,
+      "under35": 0.56348
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.200741+00:00",
+    "score": "2-2"
+  },
+  "2026-12-26|EC|eastleigh|worthing": {
+    "away": "Worthing",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "EC",
+    "home": "Eastleigh",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.33998,
+      "btts": 0.6704,
+      "draw": 0.22374,
+      "home_win": 0.43628,
+      "no_btts": 0.3296,
+      "over25": 0.66651,
+      "over35": 0.44876,
+      "under25": 0.33349,
+      "under35": 0.55124
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.201347+00:00",
+    "score": "1-0"
+  },
+  "2026-12-26|EC|gateshead|carlisle": {
+    "away": "Carlisle",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "EC",
+    "home": "Gateshead",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.47367,
+      "btts": 0.6113,
+      "draw": 0.23302,
+      "home_win": 0.29332,
+      "no_btts": 0.3887,
+      "over25": 0.59896,
+      "over35": 0.37529,
+      "under25": 0.40104,
+      "under35": 0.62471
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.201957+00:00",
+    "score": "2-3"
+  },
+  "2026-12-26|EC|harrogate|fc halifax town": {
+    "away": "Halifax",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "EC",
+    "home": "Harrogate",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.26997,
+      "btts": 0.6108,
+      "draw": 0.22795,
+      "home_win": 0.50208,
+      "no_btts": 0.3892,
+      "over25": 0.60633,
+      "over35": 0.38295,
+      "under25": 0.39367,
+      "under35": 0.61705
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.202572+00:00",
+    "score": "1-3"
+  },
+  "2026-12-26|EC|hartlepool united|boston utd": {
+    "away": "Boston Utd",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "EC",
+    "home": "Hartlepool",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.28003,
+      "btts": 0.57456,
+      "draw": 0.24074,
+      "home_win": 0.47923,
+      "no_btts": 0.42544,
+      "over25": 0.55478,
+      "over35": 0.3311,
+      "under25": 0.44522,
+      "under35": 0.6689
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.203162+00:00",
+    "score": "3-1"
+  },
+  "2026-12-26|EC|kidderminster|forest green": {
+    "away": "Forest Green",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "EC",
+    "home": "Kidderminster",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.38275,
+      "btts": 0.61885,
+      "draw": 0.23895,
+      "home_win": 0.3783,
+      "no_btts": 0.38115,
+      "over25": 0.59664,
+      "over35": 0.37289,
+      "under25": 0.40336,
+      "under35": 0.62711
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.203785+00:00",
+    "score": "0-4"
+  },
+  "2026-12-26|EC|scunthorpe|altrincham": {
+    "away": "Altrincham",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "EC",
+    "home": "Scunthorpe",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.2913,
+      "btts": 0.64149,
+      "draw": 0.22438,
+      "home_win": 0.48431,
+      "no_btts": 0.35851,
+      "over25": 0.63928,
+      "over35": 0.41824,
+      "under25": 0.36072,
+      "under35": 0.58176
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.204392+00:00",
+    "score": "0-3"
+  },
+  "2026-12-26|EC|solihull|tamworth": {
+    "away": "Tamworth",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "EC",
+    "home": "Solihull",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.2843,
+      "btts": 0.64414,
+      "draw": 0.22222,
+      "home_win": 0.49348,
+      "no_btts": 0.35586,
+      "over25": 0.64499,
+      "over35": 0.42453,
+      "under25": 0.35501,
+      "under35": 0.57547
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.204998+00:00",
+    "score": "3-1"
+  },
+  "2026-12-26|EC|southend united|hornchurch": {
+    "away": "Hornchurch",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "EC",
+    "home": "Southend",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.2368,
+      "btts": 0.6342,
+      "draw": 0.2116,
+      "home_win": 0.5516,
+      "no_btts": 0.3658,
+      "over25": 0.65266,
+      "over35": 0.43308,
+      "under25": 0.34734,
+      "under35": 0.56692
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.205606+00:00",
+    "score": "2-1"
+  },
+  "2026-12-26|EC|yeovil|sutton": {
+    "away": "Sutton",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "EC",
+    "home": "Yeovil",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.31115,
+      "btts": 0.61591,
+      "draw": 0.23478,
+      "home_win": 0.45407,
+      "no_btts": 0.38409,
+      "over25": 0.60036,
+      "over35": 0.37674,
+      "under25": 0.39964,
+      "under35": 0.62326
+    },
+    "resultSourceUrls": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
+      "https://www.footballwebpages.co.uk/20261226"
+    ],
+    "resultVerification": "Two independent full-time sources agreed",
+    "resultVerifiedAtUtc": "2026-12-27T01:02:56.206212+00:00",
+    "score": "3-0"
   }
 }

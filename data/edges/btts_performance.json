@@ -358,80 +358,87 @@
       "pending": 0
     },
     "2026-12-26": {
+      "accuracyPct": 54.72,
+      "correct": 29,
+      "forecasts": 55,
+      "graded": 53,
+      "pending": 2
+    },
+    "2026-12-27": {
       "accuracyPct": null,
       "correct": 0,
-      "forecasts": 55,
+      "forecasts": 3,
       "graded": 0,
-      "pending": 55
+      "pending": 3
     }
   },
   "byLeague": {
     "E0": {
-      "accuracyPct": 53.61,
-      "correct": 52,
-      "forecasts": 107,
-      "graded": 97,
-      "pending": 10
+      "accuracyPct": 51.46,
+      "correct": 53,
+      "forecasts": 110,
+      "graded": 103,
+      "pending": 7
     },
     "E1": {
-      "accuracyPct": 56.62,
-      "correct": 77,
+      "accuracyPct": 56.76,
+      "correct": 84,
       "forecasts": 156,
-      "graded": 136,
-      "pending": 20
+      "graded": 148,
+      "pending": 8
     },
     "E2": {
-      "accuracyPct": 56.52,
-      "correct": 65,
+      "accuracyPct": 54.33,
+      "correct": 69,
       "forecasts": 141,
-      "graded": 115,
-      "pending": 26
+      "graded": 127,
+      "pending": 14
     },
     "E3": {
-      "accuracyPct": 54.24,
-      "correct": 64,
+      "accuracyPct": 56.92,
+      "correct": 74,
       "forecasts": 136,
-      "graded": 118,
-      "pending": 18
+      "graded": 130,
+      "pending": 6
     },
     "EC": {
-      "accuracyPct": 65.43,
-      "correct": 53,
+      "accuracyPct": 65.22,
+      "correct": 60,
       "forecasts": 95,
-      "graded": 81,
-      "pending": 14
+      "graded": 92,
+      "pending": 3
     }
   },
   "byOutcome": {
     "No": {
-      "accuracyPct": 47.14,
-      "correct": 33,
+      "accuracyPct": 47.37,
+      "correct": 36,
       "forecasts": 80,
-      "graded": 70,
-      "pending": 10
+      "graded": 76,
+      "pending": 4
     },
     "Yes": {
-      "accuracyPct": 58.28,
-      "correct": 278,
-      "forecasts": 555,
-      "graded": 477,
-      "pending": 78
+      "accuracyPct": 58.02,
+      "correct": 304,
+      "forecasts": 558,
+      "graded": 524,
+      "pending": 34
     }
   },
   "byProbabilityBand": {
     "50–59.9%": {
-      "accuracyPct": 58.28,
-      "correct": 257,
-      "forecasts": 503,
-      "graded": 441,
-      "pending": 62
+      "accuracyPct": 57.62,
+      "correct": 276,
+      "forecasts": 504,
+      "graded": 479,
+      "pending": 25
     },
     "60–69.9%": {
-      "accuracyPct": 50.94,
-      "correct": 54,
-      "forecasts": 132,
-      "graded": 106,
-      "pending": 26
+      "accuracyPct": 52.89,
+      "correct": 64,
+      "forecasts": 134,
+      "graded": 121,
+      "pending": 13
     },
     "70–79.9%": {
       "accuracyPct": null,
@@ -1079,19 +1086,31 @@
       "qualified55MatchedFixtures": 20,
       "supportedLeagueForecasts": 43,
       "warning": "BTTS quotes cover fewer than 25% of bookmaker-matched fixtures."
+    },
+    "2026-12-27": {
+      "allLeagueForecasts": 3,
+      "bookmakerMatchedFixtures": null,
+      "bttsQuotedFixtures": null,
+      "bttsQuotedOutcomes": null,
+      "captureAvailable": false,
+      "lowCoverageWarning": false,
+      "matchedCoveragePct": null,
+      "qualified55MatchedFixtures": null,
+      "supportedLeagueForecasts": 3,
+      "warning": null
     }
   },
   "definition": "Highest original BTTS Yes/No probability per fixture; ties favour Yes.",
   "model": "original frozen experimental Scoreline Model",
-  "mostRecentDay": "2026-12-26",
+  "mostRecentDay": "2026-12-27",
   "note": "Forecast accuracy uses verified final scores even without bookmaker prices. No odds, stakes, ROI or profitable-edge conclusions are inferred.",
   "schemaVersion": 1,
-  "settledForecasts": 547,
+  "settledForecasts": 600,
   "summary": {
-    "accuracyPct": 56.86,
-    "correct": 311,
-    "forecasts": 635,
-    "graded": 547,
-    "pending": 88
+    "accuracyPct": 56.67,
+    "correct": 340,
+    "forecasts": 638,
+    "graded": 600,
+    "pending": 38
   }
 }

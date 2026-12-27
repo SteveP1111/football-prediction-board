@@ -2,204 +2,204 @@
   "byDivision": {
     "E0": {
       "V1 original": {
-        "brier": 0.225043,
-        "calibrationGapPp": -4.42,
-        "logLoss": 0.642711,
-        "meanProbabilityPct": 70.67,
-        "n": 80,
-        "strikeRatePct": 66.25,
-        "wins": 53
+        "brier": 0.221359,
+        "calibrationGapPp": -3.24,
+        "logLoss": 0.6353,
+        "meanProbabilityPct": 70.68,
+        "n": 86,
+        "strikeRatePct": 67.44,
+        "wins": 58
       },
       "V4 calibrated shadow": {
-        "brier": 0.222999,
-        "calibrationGapPp": -1.36,
-        "logLoss": 0.637765,
+        "brier": 0.219932,
+        "calibrationGapPp": -0.17,
+        "logLoss": 0.631625,
         "meanProbabilityPct": 67.61,
-        "n": 80,
-        "strikeRatePct": 66.25,
-        "wins": 53
+        "n": 86,
+        "strikeRatePct": 67.44,
+        "wins": 58
       }
     },
     "E1": {
       "V1 original": {
-        "brier": 0.213913,
-        "calibrationGapPp": 1.15,
-        "logLoss": 0.618996,
-        "meanProbabilityPct": 68.02,
-        "n": 120,
-        "strikeRatePct": 69.17,
-        "wins": 83
+        "brier": 0.208629,
+        "calibrationGapPp": 2.39,
+        "logLoss": 0.60746,
+        "meanProbabilityPct": 68.07,
+        "n": 132,
+        "strikeRatePct": 70.45,
+        "wins": 93
       },
       "V4 calibrated shadow": {
-        "brier": 0.214976,
-        "calibrationGapPp": 3.9,
-        "logLoss": 0.621317,
-        "meanProbabilityPct": 65.27,
-        "n": 120,
-        "strikeRatePct": 69.17,
-        "wins": 83
+        "brier": 0.210419,
+        "calibrationGapPp": 5.14,
+        "logLoss": 0.611604,
+        "meanProbabilityPct": 65.31,
+        "n": 132,
+        "strikeRatePct": 70.45,
+        "wins": 93
       }
     },
     "E2": {
       "V1 original": {
-        "brier": 0.191801,
-        "calibrationGapPp": 6.1,
-        "logLoss": 0.57273,
-        "meanProbabilityPct": 69.76,
-        "n": 87,
-        "strikeRatePct": 75.86,
-        "wins": 66
+        "brier": 0.194143,
+        "calibrationGapPp": 4.77,
+        "logLoss": 0.577311,
+        "meanProbabilityPct": 69.97,
+        "n": 99,
+        "strikeRatePct": 74.75,
+        "wins": 74
       },
       "V4 calibrated shadow": {
-        "brier": 0.195425,
-        "calibrationGapPp": 9.07,
-        "logLoss": 0.580744,
-        "meanProbabilityPct": 66.8,
-        "n": 87,
-        "strikeRatePct": 75.86,
-        "wins": 66
+        "brier": 0.197254,
+        "calibrationGapPp": 7.76,
+        "logLoss": 0.584307,
+        "meanProbabilityPct": 66.98,
+        "n": 99,
+        "strikeRatePct": 74.75,
+        "wins": 74
       }
     },
     "E3": {
       "V1 original": {
-        "brier": 0.23348,
-        "calibrationGapPp": -5.76,
-        "logLoss": 0.665635,
-        "meanProbabilityPct": 72.43,
-        "n": 87,
-        "strikeRatePct": 66.67,
-        "wins": 58
+        "brier": 0.225316,
+        "calibrationGapPp": -4.52,
+        "logLoss": 0.647075,
+        "meanProbabilityPct": 72.19,
+        "n": 99,
+        "strikeRatePct": 67.68,
+        "wins": 67
       },
       "V4 calibrated shadow": {
-        "brier": 0.229737,
-        "calibrationGapPp": -2.5,
-        "logLoss": 0.654588,
-        "meanProbabilityPct": 69.17,
-        "n": 87,
-        "strikeRatePct": 66.67,
-        "wins": 58
+        "brier": 0.222804,
+        "calibrationGapPp": -1.28,
+        "logLoss": 0.639432,
+        "meanProbabilityPct": 68.96,
+        "n": 99,
+        "strikeRatePct": 67.68,
+        "wins": 67
       }
     },
     "EC": {
       "V1 original": {
-        "brier": 0.226917,
-        "calibrationGapPp": 2.79,
-        "logLoss": 0.646234,
-        "meanProbabilityPct": 61.92,
-        "n": 68,
-        "strikeRatePct": 64.71,
-        "wins": 44
+        "brier": 0.234565,
+        "calibrationGapPp": 0.33,
+        "logLoss": 0.661962,
+        "meanProbabilityPct": 61.69,
+        "n": 79,
+        "strikeRatePct": 62.03,
+        "wins": 49
       },
       "V4 calibrated shadow": {
-        "brier": 0.228379,
-        "calibrationGapPp": 4.68,
-        "logLoss": 0.64929,
-        "meanProbabilityPct": 60.02,
-        "n": 68,
-        "strikeRatePct": 64.71,
-        "wins": 44
+        "brier": 0.234897,
+        "calibrationGapPp": 2.19,
+        "logLoss": 0.662593,
+        "meanProbabilityPct": 59.83,
+        "n": 79,
+        "strikeRatePct": 62.03,
+        "wins": 49
       }
     }
   },
   "byThreshold": {
     "55%": {
       "V1 original": {
-        "brier": 0.216923,
-        "calibrationGapPp": 0.15,
-        "logLoss": 0.626537,
-        "meanProbabilityPct": 68.96,
-        "n": 437,
-        "strikeRatePct": 69.11,
-        "wins": 302
+        "brier": 0.21495,
+        "calibrationGapPp": 0.31,
+        "logLoss": 0.621935,
+        "meanProbabilityPct": 68.87,
+        "n": 490,
+        "strikeRatePct": 69.18,
+        "wins": 339
       },
       "V4 calibrated shadow": {
-        "brier": 0.217067,
-        "calibrationGapPp": 3.0,
-        "logLoss": 0.626188,
-        "meanProbabilityPct": 66.11,
-        "n": 437,
-        "strikeRatePct": 69.11,
-        "wins": 302
+        "brier": 0.21539,
+        "calibrationGapPp": 3.06,
+        "logLoss": 0.622443,
+        "meanProbabilityPct": 66.07,
+        "n": 489,
+        "strikeRatePct": 69.12,
+        "wins": 338
       }
     },
     "60%": {
       "V1 original": {
-        "brier": 0.216274,
-        "calibrationGapPp": -0.64,
-        "logLoss": 0.625246,
-        "meanProbabilityPct": 69.87,
-        "n": 403,
-        "strikeRatePct": 69.23,
-        "wins": 279
+        "brier": 0.213716,
+        "calibrationGapPp": -0.39,
+        "logLoss": 0.619406,
+        "meanProbabilityPct": 69.88,
+        "n": 449,
+        "strikeRatePct": 69.49,
+        "wins": 312
       },
       "V4 calibrated shadow": {
-        "brier": 0.216442,
-        "calibrationGapPp": 1.68,
-        "logLoss": 0.624859,
-        "meanProbabilityPct": 67.23,
-        "n": 386,
-        "strikeRatePct": 68.91,
-        "wins": 266
+        "brier": 0.213774,
+        "calibrationGapPp": 2.16,
+        "logLoss": 0.619063,
+        "meanProbabilityPct": 67.22,
+        "n": 431,
+        "strikeRatePct": 69.37,
+        "wins": 299
       }
     },
     "65%": {
       "V1 original": {
-        "brier": 0.217303,
-        "calibrationGapPp": -2.58,
-        "logLoss": 0.627464,
-        "meanProbabilityPct": 71.22,
-        "n": 338,
-        "strikeRatePct": 68.64,
-        "wins": 232
+        "brier": 0.212759,
+        "calibrationGapPp": -1.76,
+        "logLoss": 0.617443,
+        "meanProbabilityPct": 71.27,
+        "n": 374,
+        "strikeRatePct": 69.52,
+        "wins": 260
       },
       "V4 calibrated shadow": {
-        "brier": 0.215444,
-        "calibrationGapPp": -0.5,
-        "logLoss": 0.622787,
-        "meanProbabilityPct": 69.34,
-        "n": 260,
-        "strikeRatePct": 68.85,
-        "wins": 179
+        "brier": 0.209751,
+        "calibrationGapPp": 0.89,
+        "logLoss": 0.610636,
+        "meanProbabilityPct": 69.32,
+        "n": 292,
+        "strikeRatePct": 70.21,
+        "wins": 205
       }
     },
     "70%": {
       "V1 original": {
-        "brier": 0.215504,
-        "calibrationGapPp": -4.26,
-        "logLoss": 0.624473,
-        "meanProbabilityPct": 73.72,
-        "n": 203,
-        "strikeRatePct": 69.46,
-        "wins": 141
+        "brier": 0.206207,
+        "calibrationGapPp": -2.34,
+        "logLoss": 0.604185,
+        "meanProbabilityPct": 73.77,
+        "n": 224,
+        "strikeRatePct": 71.43,
+        "wins": 160
       },
       "V4 calibrated shadow": {
-        "brier": 0.226008,
-        "calibrationGapPp": -6.08,
-        "logLoss": 0.645961,
-        "meanProbabilityPct": 72.75,
-        "n": 90,
-        "strikeRatePct": 66.67,
-        "wins": 60
+        "brier": 0.21486,
+        "calibrationGapPp": -3.4,
+        "logLoss": 0.622002,
+        "meanProbabilityPct": 72.64,
+        "n": 104,
+        "strikeRatePct": 69.23,
+        "wins": 72
       }
     },
     "75%": {
       "V1 original": {
-        "brier": 0.239585,
-        "calibrationGapPp": -11.97,
-        "logLoss": 0.680281,
-        "meanProbabilityPct": 77.54,
-        "n": 61,
-        "strikeRatePct": 65.57,
-        "wins": 40
+        "brier": 0.233305,
+        "calibrationGapPp": -10.76,
+        "logLoss": 0.665915,
+        "meanProbabilityPct": 77.43,
+        "n": 69,
+        "strikeRatePct": 66.67,
+        "wins": 46
       },
       "V4 calibrated shadow": {
-        "brier": 0.245555,
-        "calibrationGapPp": -12.56,
-        "logLoss": 0.692545,
-        "meanProbabilityPct": 76.84,
-        "n": 14,
-        "strikeRatePct": 64.29,
-        "wins": 9
+        "brier": 0.233288,
+        "calibrationGapPp": -10.07,
+        "logLoss": 0.665386,
+        "meanProbabilityPct": 76.73,
+        "n": 15,
+        "strikeRatePct": 66.67,
+        "wins": 10
       }
     },
     "80%": {
@@ -236,40 +236,40 @@
   "disclaimer": "Only original pre-kickoff forecasts and separately frozen pre-kickoff shadow estimates are compared. No executable bookmaker odds or estimated betting return. Do not auto-promote V4.",
   "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
   "firstFreezeDate": "2026-10-30",
-  "frozenFixtures": 500,
-  "lastFreezeDate": "2026-12-26",
+  "frozenFixtures": 503,
+  "lastFreezeDate": "2026-12-27",
   "models": {
     "V1 original": {
-      "brier": 0.217427,
-      "calibrationGapPp": 0.01,
-      "logLoss": 0.627552,
-      "meanProbabilityPct": 68.77,
-      "n": 442,
-      "strikeRatePct": 68.78,
-      "wins": 304
+      "brier": 0.21542,
+      "calibrationGapPp": 0.18,
+      "logLoss": 0.622888,
+      "meanProbabilityPct": 68.71,
+      "n": 495,
+      "strikeRatePct": 68.89,
+      "wins": 341
     },
     "V4 calibrated shadow": {
-      "brier": 0.217547,
-      "calibrationGapPp": 2.82,
-      "logLoss": 0.62716,
-      "meanProbabilityPct": 65.95,
-      "n": 442,
-      "strikeRatePct": 68.78,
-      "wins": 304
+      "brier": 0.215822,
+      "calibrationGapPp": 2.99,
+      "logLoss": 0.623326,
+      "meanProbabilityPct": 65.9,
+      "n": 495,
+      "strikeRatePct": 68.89,
+      "wins": 341
     }
   },
   "pairedBrierDelta": {
     "dateClusterBootstrap95": [
-      -0.002065,
-      0.002704
+      -0.001725,
+      0.002594
     ],
     "explanation": "Negative favours shadow V4. Repeated matches and exploratory monitoring limit certainty.",
     "status": "exploratory",
-    "v4MinusV1Brier": 0.00012
+    "v4MinusV1Brier": 0.000402
   },
-  "pendingFixtures": 58,
+  "pendingFixtures": 8,
   "schemaVersion": 1,
-  "settledFixtures": 442,
-  "snapshotDays": 41,
+  "settledFixtures": 495,
+  "snapshotDays": 42,
   "status": "descriptive-comparison-available"
 }
