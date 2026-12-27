@@ -1,40 +1,18 @@
 {
   "fixtureDateRange": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-29"
   ],
-  "refreshed": "2026-12-27T01:02:37.352553+00:00",
+  "refreshed": "2026-12-27T13:25:44.698636+00:00",
   "resultsByLeague": {
     "E0": 160,
     "E1": 264,
     "E2": 232,
     "E3": 238,
-    "EC": 267
+    "EC": 278
   },
-  "resultsCount": 1161,
-  "resultsFallback": {
-    "attemptedDates": [
-      "2026-12-26"
-    ],
-    "conflicts": [],
-    "fullyConfirmed": 53,
-    "sourceErrors": [],
-    "sourceUrls": [
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261226&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=20261226&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=20261226&limit=100",
-      "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.5/scoreboard?dates=20261226&limit=100",
-      "https://www.footballwebpages.co.uk/20261226"
-    ],
-    "sources": [
-      "ESPN full-time scoreboard",
-      "Football Web Pages full-time results"
-    ],
-    "unconfirmed": 2
-  },
-  "resultsLatestDate": "2026-12-22",
-  "resultsSettlementLatestDate": "2026-12-26",
+  "resultsCount": 1172,
+  "resultsLatestDate": "2026-12-26",
   "sources": [
     "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
     "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
@@ -48,10 +26,5 @@
     "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
     "https://www.football-data.co.uk/fixtures.csv"
   ],
-  "verifiedFallbackSettlements": 53,
-  "warnings": [
-    "RESULTS COVERAGE BEHIND: latest verified result 2026-12-22",
-    "RESULTS FALLBACK UNCONFIRMED: 2 frozen fixtures remain pending",
-    "VERIFIED FALLBACK RESULTS: 53 final scores corroborated by two sources"
-  ]
+  "warnings": []
 }
