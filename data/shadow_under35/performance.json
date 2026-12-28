@@ -236,8 +236,8 @@
   "disclaimer": "Only original pre-kickoff forecasts and separately frozen pre-kickoff shadow estimates are compared. No executable bookmaker odds or estimated betting return. Do not auto-promote V4.",
   "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
   "firstFreezeDate": "2026-10-30",
-  "frozenFixtures": 503,
-  "lastFreezeDate": "2026-12-27",
+  "frozenFixtures": 512,
+  "lastFreezeDate": "2026-12-28",
   "models": {
     "V1 original": {
       "brier": 0.21542,
@@ -267,9 +267,9 @@
     "status": "exploratory",
     "v4MinusV1Brier": 0.000402
   },
-  "pendingFixtures": 8,
+  "pendingFixtures": 17,
   "schemaVersion": 1,
   "settledFixtures": 495,
-  "snapshotDays": 42,
+  "snapshotDays": 43,
   "status": "descriptive-comparison-available"
 }

@@ -1,0 +1,113 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Barrow",
+      "date": "2026-12-28",
+      "division": "EC",
+      "fixtureId": "2026-12-28|EC|altrincham|barrow",
+      "home": "Altrincham",
+      "kickoffLocal": "2026-12-28T15:00:00+00:00",
+      "originalUnder35": 0.65011,
+      "shadowUnder35": 0.62627491
+    },
+    {
+      "away": "Hartlepool",
+      "date": "2026-12-28",
+      "division": "EC",
+      "fixtureId": "2026-12-28|EC|carlisle|hartlepool united",
+      "home": "Carlisle",
+      "kickoffLocal": "2026-12-28T15:00:00+00:00",
+      "originalUnder35": 0.56281,
+      "shadowUnder35": 0.55242622
+    },
+    {
+      "away": "Gateshead",
+      "date": "2026-12-28",
+      "division": "EC",
+      "fixtureId": "2026-12-28|EC|fylde|gateshead",
+      "home": "Fylde",
+      "kickoffLocal": "2026-12-28T15:00:00+00:00",
+      "originalUnder35": 0.6702,
+      "shadowUnder35": 0.64357349
+    },
+    {
+      "away": "Scunthorpe",
+      "date": "2026-12-28",
+      "division": "EC",
+      "fixtureId": "2026-12-28|EC|fc halifax town|scunthorpe",
+      "home": "Halifax",
+      "kickoffLocal": "2026-12-28T15:00:00+00:00",
+      "originalUnder35": 0.61209,
+      "shadowUnder35": 0.5938944
+    },
+    {
+      "away": "Boreham Wood",
+      "date": "2026-12-28",
+      "division": "EC",
+      "fixtureId": "2026-12-28|EC|hornchurch|boreham wood",
+      "home": "Hornchurch",
+      "kickoffLocal": "2026-12-28T15:00:00+00:00",
+      "originalUnder35": 0.69061,
+      "shadowUnder35": 0.66131143
+    },
+    {
+      "away": "Southend",
+      "date": "2026-12-28",
+      "division": "EC",
+      "fixtureId": "2026-12-28|EC|sutton|southend united",
+      "home": "Sutton",
+      "kickoffLocal": "2026-12-28T15:00:00+00:00",
+      "originalUnder35": 0.62487,
+      "shadowUnder35": 0.60473307
+    },
+    {
+      "away": "Kidderminster",
+      "date": "2026-12-28",
+      "division": "EC",
+      "fixtureId": "2026-12-28|EC|tamworth|kidderminster",
+      "home": "Tamworth",
+      "kickoffLocal": "2026-12-28T15:00:00+00:00",
+      "originalUnder35": 0.67031,
+      "shadowUnder35": 0.64366862
+    },
+    {
+      "away": "Yeovil",
+      "date": "2026-12-28",
+      "division": "EC",
+      "fixtureId": "2026-12-28|EC|woking|yeovil",
+      "home": "Woking",
+      "kickoffLocal": "2026-12-28T15:00:00+00:00",
+      "originalUnder35": 0.55497,
+      "shadowUnder35": 0.54586495
+    },
+    {
+      "away": "Aldershot",
+      "date": "2026-12-28",
+      "division": "EC",
+      "fixtureId": "2026-12-28|EC|worthing|aldershot",
+      "home": "Worthing",
+      "kickoffLocal": "2026-12-28T15:00:00+00:00",
+      "originalUnder35": 0.6364,
+      "shadowUnder35": 0.61454968
+    }
+  ],
+  "originalCapturedAt": "2026-12-28T01:43:17.044543+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-12-28T01:43:28.104740+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-12-28",
+  "sourceSnapshotSha256": "861227af3f37e83b736a5767d77efddd032403cc35dd39afb4aef1c6f42f544a",
+  "status": "frozen-prekickoff"
+}
