@@ -359,20 +359,27 @@
   {
     "date": "2026-12-26",
     "games": 55,
-    "markets": 477,
-    "settled": 53,
-    "wins": 212
+    "markets": 486,
+    "settled": 54,
+    "wins": 216
   },
   {
     "date": "2026-12-27",
     "games": 3,
-    "markets": 0,
-    "settled": 0,
-    "wins": 0
+    "markets": 27,
+    "settled": 3,
+    "wins": 12
   },
   {
     "date": "2026-12-28",
     "games": 9,
+    "markets": 81,
+    "settled": 9,
+    "wins": 36
+  },
+  {
+    "date": "2026-12-29",
+    "games": 3,
     "markets": 0,
     "settled": 0,
     "wins": 0

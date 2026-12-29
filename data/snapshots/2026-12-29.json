@@ -1,0 +1,209 @@
+{
+  "b31Available": false,
+  "capturedAt": "2026-12-29T04:01:27.968599+00:00",
+  "date": "2026-12-29",
+  "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
+  "games": [
+    {
+      "away": "Solihull",
+      "awayKey": "solihull",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-29",
+      "division": "EC",
+      "home": "Forest Green",
+      "homeKey": "forest green",
+      "id": "2026-12-29|EC|forest green|solihull",
+      "kickoff": "19:00",
+      "league": "National League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.24132,
+        "expectedAway": 1.422,
+        "expectedHome": 1.819,
+        "expectedTotal": 3.24,
+        "goalBands": {
+          "0-1": 0.166,
+          "2": 0.20553,
+          "3": 0.222,
+          "4+": 0.40647
+        },
+        "markets": {
+          "away_win": 0.30213,
+          "btts": 0.63561,
+          "draw": 0.22797,
+          "home_win": 0.4699,
+          "no_btts": 0.36439,
+          "over25": 0.62847,
+          "over35": 0.40647,
+          "under25": 0.37153,
+          "under35": 0.59353
+        },
+        "modalProbability": 0.10122,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 11,
+        "sampleHome": 12,
+        "topScores": [
+          {
+            "p": 0.10122,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09205,
+            "score": "2-1"
+          },
+          {
+            "p": 0.07195,
+            "score": "1-2"
+          },
+          {
+            "p": 0.0712,
+            "score": "1-0"
+          },
+          {
+            "p": 0.06543,
+            "score": "2-2"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Harrogate",
+      "awayKey": "harrogate",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-29",
+      "division": "EC",
+      "home": "Boston Utd",
+      "homeKey": "boston utd",
+      "id": "2026-12-29|EC|boston utd|harrogate",
+      "kickoff": "19:45",
+      "league": "National League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.23351,
+        "expectedAway": 1.472,
+        "expectedHome": 1.455,
+        "expectedTotal": 2.926,
+        "goalBands": {
+          "0-1": 0.21043,
+          "2": 0.22947,
+          "3": 0.22384,
+          "4+": 0.33627
+        },
+        "markets": {
+          "away_win": 0.3806,
+          "btts": 0.59057,
+          "draw": 0.24647,
+          "home_win": 0.37293,
+          "no_btts": 0.40943,
+          "over25": 0.5601,
+          "over35": 0.33627,
+          "under25": 0.4399,
+          "under35": 0.66373
+        },
+        "modalProbability": 0.11473,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 11,
+        "sampleHome": 12,
+        "topScores": [
+          {
+            "p": 0.11473,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08443,
+            "score": "1-2"
+          },
+          {
+            "p": 0.08344,
+            "score": "2-1"
+          },
+          {
+            "p": 0.07888,
+            "score": "0-1"
+          },
+          {
+            "p": 0.07795,
+            "score": "1-0"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Eastleigh",
+      "awayKey": "eastleigh",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-29",
+      "division": "EC",
+      "home": "Wealdstone",
+      "homeKey": "wealdstone",
+      "id": "2026-12-29|EC|wealdstone|eastleigh",
+      "kickoff": "19:45",
+      "league": "National League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.23492,
+        "expectedAway": 1.449,
+        "expectedHome": 1.89,
+        "expectedTotal": 3.338,
+        "goalBands": {
+          "0-1": 0.154,
+          "2": 0.1978,
+          "3": 0.2201,
+          "4+": 0.4281
+        },
+        "markets": {
+          "away_win": 0.29655,
+          "btts": 0.64947,
+          "draw": 0.22326,
+          "home_win": 0.48019,
+          "no_btts": 0.35053,
+          "over25": 0.6482,
+          "over35": 0.4281,
+          "under25": 0.3518,
+          "under35": 0.5719
+        },
+        "modalProbability": 0.09717,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 11,
+        "sampleHome": 11,
+        "topScores": [
+          {
+            "p": 0.09717,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09181,
+            "score": "2-1"
+          },
+          {
+            "p": 0.07038,
+            "score": "1-2"
+          },
+          {
+            "p": 0.06708,
+            "score": "1-0"
+          },
+          {
+            "p": 0.0665,
+            "score": "2-2"
+          }
+        ]
+      }
+    }
+  ],
+  "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+  "status": "frozen-prekickoff",
+  "trainingCurrentCount": 1227
+}

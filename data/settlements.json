@@ -18664,6 +18664,37 @@
     "resultVerifiedAtUtc": "2026-12-27T01:02:56.169315+00:00",
     "score": "0-0"
   },
+  "2026-12-26|E0|newcastle|manchester city": {
+    "away": "Man City",
+    "b31Outcomes": [],
+    "date": "2026-12-26",
+    "division": "E0",
+    "home": "Newcastle",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.3683,
+      "btts": 0.57405,
+      "draw": 0.25097,
+      "home_win": 0.38073,
+      "no_btts": 0.42595,
+      "over25": 0.53887,
+      "over35": 0.31588,
+      "under25": 0.46113,
+      "under35": 0.68412
+    },
+    "score": "1-2"
+  },
   "2026-12-26|E0|tottenham|bournemouth": {
     "away": "Bournemouth",
     "b31Outcomes": [],
@@ -20439,5 +20470,377 @@
     "resultVerification": "Two independent full-time sources agreed",
     "resultVerifiedAtUtc": "2026-12-27T01:02:56.206212+00:00",
     "score": "3-0"
+  },
+  "2026-12-27|E0|coventry|chelsea": {
+    "away": "Chelsea",
+    "b31Outcomes": [],
+    "date": "2026-12-27",
+    "division": "E0",
+    "home": "Coventry",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.36588,
+      "btts": 0.65017,
+      "draw": 0.23058,
+      "home_win": 0.40354,
+      "no_btts": 0.34983,
+      "over25": 0.63769,
+      "over35": 0.41649,
+      "under25": 0.36231,
+      "under35": 0.58351
+    },
+    "score": "1-3"
+  },
+  "2026-12-27|E0|crystal palace|arsenal": {
+    "away": "Arsenal",
+    "b31Outcomes": [],
+    "date": "2026-12-27",
+    "division": "E0",
+    "home": "Crystal Palace",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.39621,
+      "btts": 0.57334,
+      "draw": 0.25073,
+      "home_win": 0.35306,
+      "no_btts": 0.42666,
+      "over25": 0.5386,
+      "over35": 0.31563,
+      "under25": 0.4614,
+      "under35": 0.68437
+    },
+    "score": "1-1"
+  },
+  "2026-12-27|E0|manchester united|nott m forest": {
+    "away": "Nott'm Forest",
+    "b31Outcomes": [],
+    "date": "2026-12-27",
+    "division": "E0",
+    "home": "Man United",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": false,
+      "draw": false,
+      "home_win": true,
+      "no_btts": true,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.33746,
+      "btts": 0.63319,
+      "draw": 0.23324,
+      "home_win": 0.4293,
+      "no_btts": 0.36681,
+      "over25": 0.61824,
+      "over35": 0.3955,
+      "under25": 0.38176,
+      "under35": 0.6045
+    },
+    "score": "2-0"
+  },
+  "2026-12-28|EC|altrincham|barrow": {
+    "away": "Barrow",
+    "b31Outcomes": [],
+    "date": "2026-12-28",
+    "division": "EC",
+    "home": "Altrincham",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": true,
+      "home_win": false,
+      "no_btts": false,
+      "over25": false,
+      "over35": false,
+      "under25": true,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.34718,
+      "btts": 0.60015,
+      "draw": 0.24293,
+      "home_win": 0.4099,
+      "no_btts": 0.39985,
+      "over25": 0.57392,
+      "over35": 0.34989,
+      "under25": 0.42608,
+      "under35": 0.65011
+    },
+    "score": "1-1"
+  },
+  "2026-12-28|EC|carlisle|hartlepool united": {
+    "away": "Hartlepool",
+    "b31Outcomes": [],
+    "date": "2026-12-28",
+    "division": "EC",
+    "home": "Carlisle",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.29689,
+      "btts": 0.65574,
+      "draw": 0.22166,
+      "home_win": 0.48144,
+      "no_btts": 0.34426,
+      "over25": 0.65632,
+      "over35": 0.43719,
+      "under25": 0.34368,
+      "under35": 0.56281
+    },
+    "score": "1-2"
+  },
+  "2026-12-28|EC|fc halifax town|scunthorpe": {
+    "away": "Scunthorpe",
+    "b31Outcomes": [],
+    "date": "2026-12-28",
+    "division": "EC",
+    "home": "Halifax",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.20799,
+      "btts": 0.58846,
+      "draw": 0.21262,
+      "home_win": 0.57939,
+      "no_btts": 0.41154,
+      "over25": 0.61107,
+      "over35": 0.38791,
+      "under25": 0.38893,
+      "under35": 0.61209
+    },
+    "score": "1-2"
+  },
+  "2026-12-28|EC|fylde|gateshead": {
+    "away": "Gateshead",
+    "b31Outcomes": [],
+    "date": "2026-12-28",
+    "division": "EC",
+    "home": "Fylde",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.24618,
+      "btts": 0.56268,
+      "draw": 0.23494,
+      "home_win": 0.51887,
+      "no_btts": 0.43732,
+      "over25": 0.55344,
+      "over35": 0.3298,
+      "under25": 0.44656,
+      "under35": 0.6702
+    },
+    "score": "2-1"
+  },
+  "2026-12-28|EC|hornchurch|boreham wood": {
+    "away": "Boreham Wood",
+    "b31Outcomes": [],
+    "date": "2026-12-28",
+    "division": "EC",
+    "home": "Hornchurch",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.35468,
+      "btts": 0.56828,
+      "draw": 0.25224,
+      "home_win": 0.39308,
+      "no_btts": 0.43172,
+      "over25": 0.53196,
+      "over35": 0.30939,
+      "under25": 0.46804,
+      "under35": 0.69061
+    },
+    "score": "0-3"
+  },
+  "2026-12-28|EC|sutton|southend united": {
+    "away": "Southend",
+    "b31Outcomes": [],
+    "date": "2026-12-28",
+    "division": "EC",
+    "home": "Sutton",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": false,
+      "draw": false,
+      "home_win": false,
+      "no_btts": true,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.4219,
+      "btts": 0.61866,
+      "draw": 0.23741,
+      "home_win": 0.34069,
+      "no_btts": 0.38134,
+      "over25": 0.59881,
+      "over35": 0.37513,
+      "under25": 0.40119,
+      "under35": 0.62487
+    },
+    "score": "0-3"
+  },
+  "2026-12-28|EC|tamworth|kidderminster": {
+    "away": "Kidderminster",
+    "b31Outcomes": [],
+    "date": "2026-12-28",
+    "division": "EC",
+    "home": "Tamworth",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": true,
+      "btts": true,
+      "draw": false,
+      "home_win": false,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.3431,
+      "btts": 0.58402,
+      "draw": 0.24714,
+      "home_win": 0.40976,
+      "no_btts": 0.41598,
+      "over25": 0.55333,
+      "over35": 0.32969,
+      "under25": 0.44667,
+      "under35": 0.67031
+    },
+    "score": "2-6"
+  },
+  "2026-12-28|EC|woking|yeovil": {
+    "away": "Yeovil",
+    "b31Outcomes": [],
+    "date": "2026-12-28",
+    "division": "EC",
+    "home": "Woking",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": false,
+      "under25": false,
+      "under35": true
+    },
+    "probs": {
+      "away_win": 0.41452,
+      "btts": 0.66953,
+      "draw": 0.22538,
+      "home_win": 0.3601,
+      "no_btts": 0.33047,
+      "over25": 0.66324,
+      "over35": 0.44503,
+      "under25": 0.33676,
+      "under35": 0.55497
+    },
+    "score": "2-1"
+  },
+  "2026-12-28|EC|worthing|aldershot": {
+    "away": "Aldershot",
+    "b31Outcomes": [],
+    "date": "2026-12-28",
+    "division": "EC",
+    "home": "Worthing",
+    "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "outcomes": {
+      "away_win": false,
+      "btts": true,
+      "draw": false,
+      "home_win": true,
+      "no_btts": false,
+      "over25": true,
+      "over35": true,
+      "under25": false,
+      "under35": false
+    },
+    "probs": {
+      "away_win": 0.26052,
+      "btts": 0.59359,
+      "draw": 0.23027,
+      "home_win": 0.50921,
+      "no_btts": 0.40641,
+      "over25": 0.58756,
+      "over35": 0.3636,
+      "under25": 0.41244,
+      "under35": 0.6364
+    },
+    "score": "3-1"
   }
 }
