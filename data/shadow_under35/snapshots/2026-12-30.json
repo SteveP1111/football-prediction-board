@@ -1,0 +1,93 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Brentford",
+      "date": "2026-12-30",
+      "division": "E0",
+      "fixtureId": "2026-12-30|E0|coventry|brentford",
+      "home": "Coventry",
+      "kickoffLocal": "2026-12-30T19:30:00+00:00",
+      "originalUnder35": 0.66428,
+      "shadowUnder35": 0.63846051
+    },
+    {
+      "away": "Bournemouth",
+      "date": "2026-12-30",
+      "division": "E0",
+      "fixtureId": "2026-12-30|E0|crystal palace|bournemouth",
+      "home": "Crystal Palace",
+      "kickoffLocal": "2026-12-30T19:30:00+00:00",
+      "originalUnder35": 0.63442,
+      "shadowUnder35": 0.61286117
+    },
+    {
+      "away": "Arsenal",
+      "date": "2026-12-30",
+      "division": "E0",
+      "fixtureId": "2026-12-30|E0|fulham|arsenal",
+      "home": "Fulham",
+      "kickoffLocal": "2026-12-30T19:30:00+00:00",
+      "originalUnder35": 0.73652,
+      "shadowUnder35": 0.70195659
+    },
+    {
+      "away": "Sunderland",
+      "date": "2026-12-30",
+      "division": "E0",
+      "fixtureId": "2026-12-30|E0|manchester united|sunderland",
+      "home": "Man United",
+      "kickoffLocal": "2026-12-30T19:30:00+00:00",
+      "originalUnder35": 0.64961,
+      "shadowUnder35": 0.62584622
+    },
+    {
+      "away": "Nott'm Forest",
+      "date": "2026-12-30",
+      "division": "E0",
+      "fixtureId": "2026-12-30|E0|newcastle|nott m forest",
+      "home": "Newcastle",
+      "kickoffLocal": "2026-12-30T19:30:00+00:00",
+      "originalUnder35": 0.70311,
+      "shadowUnder35": 0.67226774
+    },
+    {
+      "away": "Liverpool",
+      "date": "2026-12-30",
+      "division": "E0",
+      "fixtureId": "2026-12-30|E0|aston villa|liverpool",
+      "home": "Aston Villa",
+      "kickoffLocal": "2026-12-30T20:15:00+00:00",
+      "originalUnder35": 0.69403,
+      "shadowUnder35": 0.66430167
+    },
+    {
+      "away": "Chelsea",
+      "date": "2026-12-30",
+      "division": "E0",
+      "fixtureId": "2026-12-30|E0|ipswich town|chelsea",
+      "home": "Ipswich",
+      "kickoffLocal": "2026-12-30T20:15:00+00:00",
+      "originalUnder35": 0.66758,
+      "shadowUnder35": 0.64130898
+    }
+  ],
+  "originalCapturedAt": "2026-12-30T02:16:36.641690+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2026-12-30T02:16:55.020062+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2026-12-30",
+  "sourceSnapshotSha256": "ccedf37869781343f9813636da359421716b202ae722c11f256c57aac2ffd7c1",
+  "status": "frozen-prekickoff"
+}

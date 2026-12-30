@@ -384,15 +384,22 @@
       "forecasts": 3,
       "graded": 0,
       "pending": 3
+    },
+    "2026-12-30": {
+      "accuracyPct": null,
+      "correct": 0,
+      "forecasts": 7,
+      "graded": 0,
+      "pending": 7
     }
   },
   "byLeague": {
     "E0": {
       "accuracyPct": 52.34,
       "correct": 56,
-      "forecasts": 110,
+      "forecasts": 117,
       "graded": 107,
-      "pending": 3
+      "pending": 10
     },
     "E1": {
       "accuracyPct": 56.76,
@@ -434,25 +441,25 @@
     "Yes": {
       "accuracyPct": 58.47,
       "correct": 314,
-      "forecasts": 570,
+      "forecasts": 577,
       "graded": 537,
-      "pending": 33
+      "pending": 40
     }
   },
   "byProbabilityBand": {
     "50–59.9%": {
       "accuracyPct": 58.02,
       "correct": 282,
-      "forecasts": 510,
+      "forecasts": 516,
       "graded": 486,
-      "pending": 24
+      "pending": 30
     },
     "60–69.9%": {
       "accuracyPct": 53.54,
       "correct": 68,
-      "forecasts": 140,
+      "forecasts": 141,
       "graded": 127,
-      "pending": 13
+      "pending": 14
     },
     "70–79.9%": {
       "accuracyPct": null,
@@ -1136,19 +1143,31 @@
       "qualified55MatchedFixtures": null,
       "supportedLeagueForecasts": 0,
       "warning": null
+    },
+    "2026-12-30": {
+      "allLeagueForecasts": 7,
+      "bookmakerMatchedFixtures": null,
+      "bttsQuotedFixtures": null,
+      "bttsQuotedOutcomes": null,
+      "captureAvailable": false,
+      "lowCoverageWarning": false,
+      "matchedCoveragePct": null,
+      "qualified55MatchedFixtures": null,
+      "supportedLeagueForecasts": 7,
+      "warning": null
     }
   },
   "definition": "Highest original BTTS Yes/No probability per fixture; ties favour Yes.",
   "model": "original frozen experimental Scoreline Model",
-  "mostRecentDay": "2026-12-29",
+  "mostRecentDay": "2026-12-30",
   "note": "Forecast accuracy uses verified final scores even without bookmaker prices. No odds, stakes, ROI or profitable-edge conclusions are inferred.",
   "schemaVersion": 1,
   "settledForecasts": 613,
   "summary": {
     "accuracyPct": 57.1,
     "correct": 350,
-    "forecasts": 650,
+    "forecasts": 657,
     "graded": 613,
-    "pending": 37
+    "pending": 44
   }
 }
