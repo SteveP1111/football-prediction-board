@@ -1184,13 +1184,13 @@
     },
     "2027-01-02": {
       "allLeagueForecasts": 24,
-      "bookmakerMatchedFixtures": null,
-      "bttsQuotedFixtures": null,
-      "bttsQuotedOutcomes": null,
-      "captureAvailable": false,
+      "bookmakerMatchedFixtures": 11,
+      "bttsQuotedFixtures": 4,
+      "bttsQuotedOutcomes": 8,
+      "captureAvailable": true,
       "lowCoverageWarning": false,
-      "matchedCoveragePct": null,
-      "qualified55MatchedFixtures": null,
+      "matchedCoveragePct": 36.36,
+      "qualified55MatchedFixtures": 6,
       "supportedLeagueForecasts": 12,
       "warning": null
     }
