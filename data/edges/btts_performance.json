@@ -398,15 +398,22 @@
       "forecasts": 32,
       "graded": 0,
       "pending": 32
+    },
+    "2027-01-02": {
+      "accuracyPct": null,
+      "correct": 0,
+      "forecasts": 24,
+      "graded": 0,
+      "pending": 24
     }
   },
   "byLeague": {
     "E0": {
       "accuracyPct": 52.63,
       "correct": 60,
-      "forecasts": 118,
+      "forecasts": 125,
       "graded": 114,
-      "pending": 4
+      "pending": 11
     },
     "E1": {
       "accuracyPct": 56.76,
@@ -418,55 +425,55 @@
     "E2": {
       "accuracyPct": 54.33,
       "correct": 69,
-      "forecasts": 150,
+      "forecasts": 153,
       "graded": 127,
-      "pending": 23
+      "pending": 26
     },
     "E3": {
       "accuracyPct": 56.92,
       "correct": 74,
-      "forecasts": 146,
+      "forecasts": 148,
       "graded": 130,
-      "pending": 16
+      "pending": 18
     },
     "EC": {
       "accuracyPct": 65.38,
       "correct": 68,
-      "forecasts": 107,
+      "forecasts": 119,
       "graded": 104,
-      "pending": 3
+      "pending": 15
     }
   },
   "byOutcome": {
     "No": {
       "accuracyPct": 47.37,
       "correct": 36,
-      "forecasts": 81,
+      "forecasts": 84,
       "graded": 76,
-      "pending": 5
+      "pending": 8
     },
     "Yes": {
       "accuracyPct": 58.32,
       "correct": 319,
-      "forecasts": 608,
+      "forecasts": 629,
       "graded": 547,
-      "pending": 61
+      "pending": 82
     }
   },
   "byProbabilityBand": {
     "50–59.9%": {
       "accuracyPct": 58.01,
       "correct": 286,
-      "forecasts": 546,
+      "forecasts": 560,
       "graded": 493,
-      "pending": 53
+      "pending": 67
     },
     "60–69.9%": {
       "accuracyPct": 53.08,
       "correct": 69,
-      "forecasts": 143,
+      "forecasts": 153,
       "graded": 130,
-      "pending": 13
+      "pending": 23
     },
     "70–79.9%": {
       "accuracyPct": null,
@@ -1174,19 +1181,31 @@
       "qualified55MatchedFixtures": 14,
       "supportedLeagueForecasts": 32,
       "warning": "BTTS quotes cover fewer than 25% of bookmaker-matched fixtures."
+    },
+    "2027-01-02": {
+      "allLeagueForecasts": 24,
+      "bookmakerMatchedFixtures": null,
+      "bttsQuotedFixtures": null,
+      "bttsQuotedOutcomes": null,
+      "captureAvailable": false,
+      "lowCoverageWarning": false,
+      "matchedCoveragePct": null,
+      "qualified55MatchedFixtures": null,
+      "supportedLeagueForecasts": 12,
+      "warning": null
     }
   },
   "definition": "Highest original BTTS Yes/No probability per fixture; ties favour Yes.",
   "model": "original frozen experimental Scoreline Model",
-  "mostRecentDay": "2027-01-01",
+  "mostRecentDay": "2027-01-02",
   "note": "Forecast accuracy uses verified final scores even without bookmaker prices. No odds, stakes, ROI or profitable-edge conclusions are inferred.",
   "schemaVersion": 1,
   "settledForecasts": 623,
   "summary": {
     "accuracyPct": 56.98,
     "correct": 355,
-    "forecasts": 689,
+    "forecasts": 713,
     "graded": 623,
-    "pending": 66
+    "pending": 90
   }
 }

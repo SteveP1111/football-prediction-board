@@ -1,2117 +1,1589 @@
 {
   "b31Available": false,
-  "capturedAt": "2027-01-01T02:11:04.842260+00:00",
-  "date": "2027-01-01",
+  "capturedAt": "2027-01-02T02:14:09.445189+00:00",
+  "date": "2027-01-02",
   "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
   "games": [
     {
-      "away": "Everton",
-      "awayKey": "everton",
+      "away": "Man United",
+      "awayKey": "manchester united",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "division": "E0",
-      "home": "Leeds",
-      "homeKey": "leeds",
-      "id": "2027-01-01|E0|leeds|everton",
-      "kickoff": "20:00",
+      "home": "Brighton",
+      "homeKey": "brighton and hove albion",
+      "id": "2027-01-02|E0|brighton and hove albion|manchester united",
+      "kickoff": "12:30",
       "league": "Premier League",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.38501,
-        "expectedAway": 0.954,
-        "expectedHome": 1.701,
-        "expectedTotal": 2.655,
+        "cleanSheetRisk": 0.37155,
+        "expectedAway": 0.99,
+        "expectedHome": 1.931,
+        "expectedTotal": 2.921,
         "goalBands": {
-          "0-1": 0.25693,
-          "2": 0.24776,
-          "3": 0.21928,
-          "4+": 0.27603
+          "0-1": 0.21127,
+          "2": 0.22986,
+          "3": 0.2238,
+          "4+": 0.33507
         },
         "markets": {
-          "away_win": 0.21081,
-          "btts": 0.50271,
-          "draw": 0.23995,
-          "home_win": 0.54924,
-          "no_btts": 0.49729,
-          "over25": 0.49531,
-          "over35": 0.27603,
-          "under25": 0.50469,
-          "under35": 0.72397
+          "away_win": 0.18883,
+          "btts": 0.53731,
+          "draw": 0.21792,
+          "home_win": 0.59324,
+          "no_btts": 0.46269,
+          "over25": 0.55887,
+          "over35": 0.33507,
+          "under25": 0.44113,
+          "under35": 0.66493
         },
-        "modalProbability": 0.11954,
+        "modalProbability": 0.10404,
         "modalScore": "1-0",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
         "sampleAway": 9,
         "sampleHome": 8,
         "topScores": [
           {
-            "p": 0.11954,
+            "p": 0.10404,
             "score": "1-0"
           },
           {
-            "p": 0.1141,
+            "p": 0.10301,
             "score": "1-1"
           },
           {
-            "p": 0.10165,
+            "p": 0.10045,
             "score": "2-0"
           },
           {
-            "p": 0.09702,
+            "p": 0.09945,
             "score": "2-1"
           },
           {
-            "p": 0.07029,
+            "p": 0.06465,
+            "score": "3-0"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Ipswich",
+      "awayKey": "ipswich town",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "E0",
+      "home": "Arsenal",
+      "homeKey": "arsenal",
+      "id": "2027-01-02|E0|arsenal|ipswich town",
+      "kickoff": "15:00",
+      "league": "Premier League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.33109,
+        "expectedAway": 1.105,
+        "expectedHome": 2.036,
+        "expectedTotal": 3.142,
+        "goalBands": {
+          "0-1": 0.17894,
+          "2": 0.21323,
+          "3": 0.22332,
+          "4+": 0.38451
+        },
+        "markets": {
+          "away_win": 0.20038,
+          "btts": 0.58162,
+          "draw": 0.21099,
+          "home_win": 0.58863,
+          "no_btts": 0.41838,
+          "over25": 0.60782,
+          "over35": 0.38451,
+          "under25": 0.39218,
+          "under35": 0.61549
+        },
+        "modalProbability": 0.09903,
+        "modalScore": "2-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 8,
+        "topScores": [
+          {
+            "p": 0.09903,
+            "score": "2-1"
+          },
+          {
+            "p": 0.09725,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08959,
+            "score": "2-0"
+          },
+          {
+            "p": 0.08798,
+            "score": "1-0"
+          },
+          {
+            "p": 0.06722,
+            "score": "3-1"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Crystal Palace",
+      "awayKey": "crystal palace",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "E0",
+      "home": "Brentford",
+      "homeKey": "brentford",
+      "id": "2027-01-02|E0|brentford|crystal palace",
+      "kickoff": "15:00",
+      "league": "Premier League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.27048,
+        "expectedAway": 1.308,
+        "expectedHome": 1.808,
+        "expectedTotal": 3.115,
+        "goalBands": {
+          "0-1": 0.18256,
+          "2": 0.21527,
+          "3": 0.22356,
+          "4+": 0.37861
+        },
+        "markets": {
+          "away_win": 0.27778,
+          "btts": 0.60988,
+          "draw": 0.23011,
+          "home_win": 0.4921,
+          "no_btts": 0.39012,
+          "over25": 0.60217,
+          "over35": 0.37861,
+          "under25": 0.39783,
+          "under35": 0.62139
+        },
+        "modalProbability": 0.10486,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.10486,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09479,
+            "score": "2-1"
+          },
+          {
+            "p": 0.0802,
+            "score": "1-0"
+          },
+          {
+            "p": 0.07249,
+            "score": "2-0"
+          },
+          {
+            "p": 0.06855,
+            "score": "1-2"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Coventry",
+      "awayKey": "coventry",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "E0",
+      "home": "Liverpool",
+      "homeKey": "liverpool",
+      "id": "2027-01-02|E0|liverpool|coventry",
+      "kickoff": "15:00",
+      "league": "Premier League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.36258,
+        "expectedAway": 1.015,
+        "expectedHome": 1.653,
+        "expectedTotal": 2.668,
+        "goalBands": {
+          "0-1": 0.25453,
+          "2": 0.24697,
+          "3": 0.21964,
+          "4+": 0.27886
+        },
+        "markets": {
+          "away_win": 0.23213,
+          "btts": 0.51542,
+          "draw": 0.24473,
+          "home_win": 0.52314,
+          "no_btts": 0.48458,
+          "over25": 0.49849,
+          "over35": 0.27886,
+          "under25": 0.50151,
+          "under35": 0.72114
+        },
+        "modalProbability": 0.1164,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 8,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.1164,
+            "score": "1-1"
+          },
+          {
+            "p": 0.11474,
+            "score": "1-0"
+          },
+          {
+            "p": 0.09623,
+            "score": "2-1"
+          },
+          {
+            "p": 0.09486,
+            "score": "2-0"
+          },
+          {
+            "p": 0.0704,
+            "score": "0-1"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Fulham",
+      "awayKey": "fulham",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "E0",
+      "home": "Nott'm Forest",
+      "homeKey": "nott m forest",
+      "id": "2027-01-02|E0|nott m forest|fulham",
+      "kickoff": "15:00",
+      "league": "Premier League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.34704,
+        "expectedAway": 1.058,
+        "expectedHome": 1.389,
+        "expectedTotal": 2.448,
+        "goalBands": {
+          "0-1": 0.29822,
+          "2": 0.2591,
+          "3": 0.21139,
+          "4+": 0.23129
+        },
+        "markets": {
+          "away_win": 0.28637,
+          "btts": 0.49021,
+          "draw": 0.26881,
+          "home_win": 0.44482,
+          "no_btts": 0.50979,
+          "over25": 0.44268,
+          "over35": 0.23129,
+          "under25": 0.55732,
+          "under35": 0.76871
+        },
+        "modalProbability": 0.12718,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 8,
+        "topScores": [
+          {
+            "p": 0.12718,
+            "score": "1-1"
+          },
+          {
+            "p": 0.12017,
+            "score": "1-0"
+          },
+          {
+            "p": 0.09154,
+            "score": "0-1"
+          },
+          {
+            "p": 0.08835,
+            "score": "2-1"
+          },
+          {
+            "p": 0.0865,
             "score": "0-0"
           }
         ]
       }
     },
     {
-      "away": "Wolves",
-      "awayKey": "wolverhampton wanderers",
+      "away": "Hull",
+      "awayKey": "hull",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "Millwall",
-      "homeKey": "millwall",
-      "id": "2027-01-01|E1|millwall|wolverhampton wanderers",
-      "kickoff": "12:30",
-      "league": "Championship",
+      "date": "2027-01-02",
+      "division": "E0",
+      "home": "Sunderland",
+      "homeKey": "sunderland",
+      "id": "2027-01-02|E0|sunderland|hull",
+      "kickoff": "15:00",
+      "league": "Premier League",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.29486,
-        "expectedAway": 1.221,
-        "expectedHome": 1.478,
-        "expectedTotal": 2.699,
+        "cleanSheetRisk": 0.2791,
+        "expectedAway": 1.322,
+        "expectedHome": 1.276,
+        "expectedTotal": 2.599,
         "goalBands": {
-          "0-1": 0.24885,
-          "2": 0.24503,
-          "3": 0.22044,
-          "4+": 0.28568
+          "0-1": 0.26767,
+          "2": 0.25113,
+          "3": 0.21752,
+          "4+": 0.26368
         },
         "markets": {
-          "away_win": 0.31317,
-          "btts": 0.54426,
-          "draw": 0.25578,
-          "home_win": 0.43105,
-          "no_btts": 0.45574,
-          "over25": 0.50612,
-          "over35": 0.28568,
-          "under25": 0.49388,
-          "under35": 0.71432
+          "away_win": 0.37886,
+          "btts": 0.52878,
+          "draw": 0.26392,
+          "home_win": 0.35723,
+          "no_btts": 0.47122,
+          "over25": 0.48121,
+          "over35": 0.26368,
+          "under25": 0.51879,
+          "under35": 0.73632
         },
-        "modalProbability": 0.12141,
+        "modalProbability": 0.12552,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 12,
-        "sampleHome": 12,
+        "sampleAway": 8,
+        "sampleHome": 8,
         "topScores": [
           {
-            "p": 0.12141,
+            "p": 0.12552,
             "score": "1-1"
           },
           {
-            "p": 0.09941,
-            "score": "1-0"
-          },
-          {
-            "p": 0.0897,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08216,
+            "p": 0.09836,
             "score": "0-1"
           },
           {
-            "p": 0.07414,
-            "score": "1-2"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Portsmouth",
-      "awayKey": "portsmouth",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "Birmingham",
-      "homeKey": "birmingham",
-      "id": "2027-01-01|E1|birmingham|portsmouth",
-      "kickoff": "15:00",
-      "league": "Championship",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.26559,
-        "expectedAway": 1.326,
-        "expectedHome": 1.637,
-        "expectedTotal": 2.963,
-        "goalBands": {
-          "0-1": 0.20476,
-          "2": 0.22679,
-          "3": 0.22399,
-          "4+": 0.34446
-        },
-        "markets": {
-          "away_win": 0.31066,
-          "btts": 0.59154,
-          "draw": 0.24152,
-          "home_win": 0.44782,
-          "no_btts": 0.40846,
-          "over25": 0.56845,
-          "over35": 0.34446,
-          "under25": 0.43155,
-          "under35": 0.65554
-        },
-        "modalProbability": 0.11214,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 12,
-        "sampleHome": 12,
-        "topScores": [
-          {
-            "p": 0.11214,
-            "score": "1-1"
-          },
-          {
-            "p": 0.0918,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08459,
+            "p": 0.09493,
             "score": "1-0"
           },
           {
-            "p": 0.07434,
+            "p": 0.08299,
             "score": "1-2"
           },
           {
-            "p": 0.06924,
-            "score": "2-0"
+            "p": 0.0801,
+            "score": "2-1"
           }
         ]
       }
     },
     {
-      "away": "West Ham",
-      "awayKey": "west ham",
+      "away": "Aston Villa",
+      "awayKey": "aston villa",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "Bristol City",
-      "homeKey": "bristol city",
-      "id": "2027-01-01|E1|bristol city|west ham",
-      "kickoff": "15:00",
-      "league": "Championship",
+      "date": "2027-01-02",
+      "division": "E0",
+      "home": "Bournemouth",
+      "homeKey": "bournemouth",
+      "id": "2027-01-02|E0|bournemouth|aston villa",
+      "kickoff": "17:30",
+      "league": "Premier League",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.3152,
-        "expectedAway": 1.838,
-        "expectedHome": 1.155,
-        "expectedTotal": 2.992,
+        "cleanSheetRisk": 0.26239,
+        "expectedAway": 1.415,
+        "expectedHome": 1.338,
+        "expectedTotal": 2.753,
         "goalBands": {
-          "0-1": 0.20033,
-          "2": 0.22463,
-          "3": 0.22404,
-          "4+": 0.351
+          "0-1": 0.23926,
+          "2": 0.24155,
+          "3": 0.22164,
+          "4+": 0.29755
         },
         "markets": {
-          "away_win": 0.53351,
-          "btts": 0.57578,
-          "draw": 0.22834,
-          "home_win": 0.23815,
-          "no_btts": 0.42422,
-          "over25": 0.57504,
-          "over35": 0.351,
-          "under25": 0.42496,
-          "under35": 0.649
+          "away_win": 0.39,
+          "btts": 0.55838,
+          "draw": 0.25509,
+          "home_win": 0.35491,
+          "no_btts": 0.44162,
+          "over25": 0.51919,
+          "over35": 0.29755,
+          "under25": 0.48081,
+          "under35": 0.70245
         },
-        "modalProbability": 0.10646,
+        "modalProbability": 0.12068,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 12,
-        "sampleHome": 12,
+        "sampleAway": 8,
+        "sampleHome": 9,
         "topScores": [
           {
-            "p": 0.10646,
+            "p": 0.12068,
             "score": "1-1"
           },
           {
-            "p": 0.09782,
-            "score": "1-2"
-          },
-          {
-            "p": 0.09221,
+            "p": 0.0902,
             "score": "0-1"
           },
           {
-            "p": 0.08472,
-            "score": "0-2"
-          },
-          {
-            "p": 0.06146,
-            "score": "2-1"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Blackburn",
-      "awayKey": "blackburn rovers",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "Derby",
-      "homeKey": "derby",
-      "id": "2027-01-01|E1|derby|blackburn rovers",
-      "kickoff": "15:00",
-      "league": "Championship",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.27564,
-        "expectedAway": 1.289,
-        "expectedHome": 1.531,
-        "expectedTotal": 2.82,
-        "goalBands": {
-          "0-1": 0.22768,
-          "2": 0.237,
-          "3": 0.22279,
-          "4+": 0.31254
-        },
-        "markets": {
-          "away_win": 0.3204,
-          "btts": 0.56773,
-          "draw": 0.24968,
-          "home_win": 0.42992,
-          "no_btts": 0.43227,
-          "over25": 0.53532,
-          "over35": 0.31254,
-          "under25": 0.46468,
-          "under35": 0.68746
-        },
-        "modalProbability": 0.11762,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 12,
-        "sampleHome": 12,
-        "topScores": [
-          {
-            "p": 0.11762,
-            "score": "1-1"
-          },
-          {
-            "p": 0.09127,
-            "score": "1-0"
-          },
-          {
-            "p": 0.09007,
-            "score": "2-1"
-          },
-          {
-            "p": 0.0768,
-            "score": "0-1"
-          },
-          {
-            "p": 0.07579,
-            "score": "1-2"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Preston",
-      "awayKey": "preston",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "Middlesbrough",
-      "homeKey": "middlesbrough",
-      "id": "2027-01-01|E1|middlesbrough|preston",
-      "kickoff": "15:00",
-      "league": "Championship",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.25656,
-        "expectedAway": 1.36,
-        "expectedHome": 1.643,
-        "expectedTotal": 3.003,
-        "goalBands": {
-          "0-1": 0.19864,
-          "2": 0.22378,
-          "3": 0.22404,
-          "4+": 0.35354
-        },
-        "markets": {
-          "away_win": 0.31795,
-          "btts": 0.59967,
-          "draw": 0.24023,
-          "home_win": 0.44182,
-          "no_btts": 0.40033,
-          "over25": 0.57758,
-          "over35": 0.35354,
-          "under25": 0.42242,
-          "under35": 0.64646
-        },
-        "modalProbability": 0.1109,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 12,
-        "sampleHome": 12,
-        "topScores": [
-          {
-            "p": 0.1109,
-            "score": "1-1"
-          },
-          {
-            "p": 0.09111,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08152,
-            "score": "1-0"
-          },
-          {
-            "p": 0.07543,
+            "p": 0.08537,
             "score": "1-2"
           },
           {
-            "p": 0.0675,
-            "score": "0-1"
+            "p": 0.0853,
+            "score": "1-0"
+          },
+          {
+            "p": 0.08073,
+            "score": "2-1"
           }
         ]
       }
     },
     {
-      "away": "Lincoln",
-      "awayKey": "lincoln",
+      "away": "Mansfield",
+      "awayKey": "mansfield",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "Norwich",
-      "homeKey": "norwich",
-      "id": "2027-01-01|E1|norwich|lincoln",
+      "date": "2027-01-02",
+      "division": "E2",
+      "home": "Cambridge",
+      "homeKey": "cambridge united",
+      "id": "2027-01-02|E2|cambridge united|mansfield",
       "kickoff": "15:00",
-      "league": "Championship",
+      "league": "League One",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.33575,
-        "expectedAway": 1.091,
-        "expectedHome": 1.643,
-        "expectedTotal": 2.735,
+        "cleanSheetRisk": 0.30459,
+        "expectedAway": 1.189,
+        "expectedHome": 1.584,
+        "expectedTotal": 2.773,
         "goalBands": {
-          "0-1": 0.24245,
-          "2": 0.24274,
-          "3": 0.22126,
-          "4+": 0.29355
+          "0-1": 0.23575,
+          "2": 0.24021,
+          "3": 0.22202,
+          "4+": 0.30202
         },
         "markets": {
-          "away_win": 0.25253,
-          "btts": 0.53581,
-          "draw": 0.2452,
-          "home_win": 0.50227,
-          "no_btts": 0.46419,
-          "over25": 0.51481,
-          "over35": 0.29355,
-          "under25": 0.48519,
-          "under35": 0.70645
+          "away_win": 0.28625,
+          "btts": 0.55275,
+          "draw": 0.24861,
+          "home_win": 0.46515,
+          "no_btts": 0.44725,
+          "over25": 0.52404,
+          "over35": 0.30202,
+          "under25": 0.47596,
+          "under35": 0.69798
         },
-        "modalProbability": 0.11643,
+        "modalProbability": 0.11767,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 12,
-        "sampleHome": 12,
+        "sampleAway": 10,
+        "sampleHome": 11,
         "topScores": [
           {
-            "p": 0.11643,
+            "p": 0.11767,
             "score": "1-1"
           },
           {
-            "p": 0.10668,
+            "p": 0.09898,
             "score": "1-0"
           },
           {
-            "p": 0.09566,
+            "p": 0.09319,
             "score": "2-1"
           },
           {
-            "p": 0.08765,
+            "p": 0.07839,
             "score": "2-0"
           },
           {
-            "p": 0.07085,
+            "p": 0.07428,
             "score": "0-1"
           }
         ]
       }
     },
     {
-      "away": "Cardiff",
-      "awayKey": "cardiff",
+      "away": "Luton",
+      "awayKey": "luton town",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "Southampton",
-      "homeKey": "southampton",
-      "id": "2027-01-01|E1|southampton|cardiff",
+      "date": "2027-01-02",
+      "division": "E2",
+      "home": "Plymouth",
+      "homeKey": "plymouth argyle",
+      "id": "2027-01-02|E2|plymouth argyle|luton town",
       "kickoff": "15:00",
-      "league": "Championship",
+      "league": "League One",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.26364,
-        "expectedAway": 1.333,
-        "expectedHome": 1.835,
-        "expectedTotal": 3.168,
+        "cleanSheetRisk": 0.26494,
+        "expectedAway": 1.548,
+        "expectedHome": 1.328,
+        "expectedTotal": 2.877,
         "goalBands": {
-          "0-1": 0.17546,
-          "2": 0.21122,
-          "3": 0.22303,
-          "4+": 0.39029
+          "0-1": 0.21835,
+          "2": 0.23304,
+          "3": 0.22346,
+          "4+": 0.32515
         },
         "markets": {
-          "away_win": 0.2794,
-          "btts": 0.61878,
-          "draw": 0.22802,
-          "home_win": 0.49259,
-          "no_btts": 0.38122,
-          "over25": 0.61332,
-          "over35": 0.39029,
-          "under25": 0.38668,
-          "under35": 0.60971
+          "away_win": 0.42561,
+          "btts": 0.57879,
+          "draw": 0.24723,
+          "home_win": 0.32715,
+          "no_btts": 0.42121,
+          "over25": 0.54861,
+          "over35": 0.32515,
+          "under25": 0.45139,
+          "under35": 0.67485
         },
-        "modalProbability": 0.10296,
+        "modalProbability": 0.11584,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 12,
-        "sampleHome": 12,
+        "sampleAway": 11,
+        "sampleHome": 11,
         "topScores": [
           {
-            "p": 0.10296,
+            "p": 0.11584,
             "score": "1-1"
           },
           {
-            "p": 0.09445,
+            "p": 0.08968,
+            "score": "1-2"
+          },
+          {
+            "p": 0.08721,
+            "score": "0-1"
+          },
+          {
+            "p": 0.07693,
             "score": "2-1"
           },
           {
-            "p": 0.07723,
+            "p": 0.07481,
+            "score": "1-0"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Burton",
+      "awayKey": "burton",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "E2",
+      "home": "Stockport",
+      "homeKey": "stockport county",
+      "id": "2027-01-02|E2|stockport county|burton",
+      "kickoff": "15:00",
+      "league": "League One",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.30265,
+        "expectedAway": 1.195,
+        "expectedHome": 1.758,
+        "expectedTotal": 2.953,
+        "goalBands": {
+          "0-1": 0.20623,
+          "2": 0.2275,
+          "3": 0.22396,
+          "4+": 0.34231
+        },
+        "markets": {
+          "away_win": 0.2595,
+          "btts": 0.57715,
+          "draw": 0.23474,
+          "home_win": 0.50576,
+          "no_btts": 0.42285,
+          "over25": 0.56627,
+          "over35": 0.34231,
+          "under25": 0.43373,
+          "under35": 0.65769
+        },
+        "modalProbability": 0.10962,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 11,
+        "sampleHome": 11,
+        "topScores": [
+          {
+            "p": 0.10962,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09636,
+            "score": "2-1"
+          },
+          {
+            "p": 0.09172,
             "score": "1-0"
           },
           {
-            "p": 0.07085,
+            "p": 0.08062,
             "score": "2-0"
           },
           {
-            "p": 0.06863,
+            "p": 0.06551,
             "score": "1-2"
           }
         ]
       }
     },
     {
-      "away": "Charlton",
-      "awayKey": "charlton",
+      "away": "Exeter",
+      "awayKey": "exeter",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "Swansea",
-      "homeKey": "swansea",
-      "id": "2027-01-01|E1|swansea|charlton",
+      "date": "2027-01-02",
+      "division": "E3",
+      "home": "Gillingham",
+      "homeKey": "gillingham",
+      "id": "2027-01-02|E3|gillingham|exeter",
       "kickoff": "15:00",
-      "league": "Championship",
+      "league": "League Two",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.36921,
-        "expectedAway": 0.996,
-        "expectedHome": 1.673,
-        "expectedTotal": 2.669,
+        "cleanSheetRisk": 0.35638,
+        "expectedAway": 1.032,
+        "expectedHome": 1.391,
+        "expectedTotal": 2.423,
         "goalBands": {
-          "0-1": 0.25425,
-          "2": 0.24688,
-          "3": 0.21968,
-          "4+": 0.27919
+          "0-1": 0.30342,
+          "2": 0.26023,
+          "3": 0.2102,
+          "4+": 0.22614
         },
         "markets": {
-          "away_win": 0.22482,
-          "btts": 0.51241,
-          "draw": 0.24284,
-          "home_win": 0.53233,
-          "no_btts": 0.48759,
-          "over25": 0.49887,
-          "over35": 0.27919,
-          "under25": 0.50113,
-          "under35": 0.72081
+          "away_win": 0.27885,
+          "btts": 0.48354,
+          "draw": 0.26954,
+          "home_win": 0.45161,
+          "no_btts": 0.51646,
+          "over25": 0.43634,
+          "over35": 0.22614,
+          "under25": 0.56366,
+          "under35": 0.77386
         },
-        "modalProbability": 0.11593,
+        "modalProbability": 0.12725,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 11,
+        "sampleHome": 11,
+        "topScores": [
+          {
+            "p": 0.12725,
+            "score": "1-1"
+          },
+          {
+            "p": 0.12333,
+            "score": "1-0"
+          },
+          {
+            "p": 0.09145,
+            "score": "0-1"
+          },
+          {
+            "p": 0.08864,
+            "score": "0-0"
+          },
+          {
+            "p": 0.08853,
+            "score": "2-1"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Bristol Rvs",
+      "awayKey": "bristol rovers",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "E3",
+      "home": "Northampton",
+      "homeKey": "northampton town",
+      "id": "2027-01-02|E3|northampton town|bristol rovers",
+      "kickoff": "15:00",
+      "league": "League Two",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.38837,
+        "expectedAway": 0.946,
+        "expectedHome": 1.35,
+        "expectedTotal": 2.296,
+        "goalBands": {
+          "0-1": 0.33188,
+          "2": 0.26534,
+          "3": 0.20303,
+          "4+": 0.19975
+        },
+        "markets": {
+          "away_win": 0.26258,
+          "btts": 0.45304,
+          "draw": 0.2766,
+          "home_win": 0.46082,
+          "no_btts": 0.54696,
+          "over25": 0.40279,
+          "over35": 0.19975,
+          "under25": 0.59721,
+          "under35": 0.80025
+        },
+        "modalProbability": 0.13593,
         "modalScore": "1-0",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 12,
-        "sampleHome": 12,
+        "sampleAway": 11,
+        "sampleHome": 11,
         "topScores": [
           {
-            "p": 0.11593,
+            "p": 0.13593,
             "score": "1-0"
           },
           {
-            "p": 0.11551,
+            "p": 0.12856,
             "score": "1-1"
           },
           {
-            "p": 0.09698,
-            "score": "2-0"
-          },
-          {
-            "p": 0.09663,
-            "score": "2-1"
-          },
-          {
-            "p": 0.06929,
+            "p": 0.1007,
             "score": "0-0"
-          }
-        ]
-      }
-    },
-    {
-      "away": "QPR",
-      "awayKey": "queens park rangers",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "Watford",
-      "homeKey": "watford",
-      "id": "2027-01-01|E1|watford|queens park rangers",
-      "kickoff": "15:00",
-      "league": "Championship",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.31342,
-        "expectedAway": 1.16,
-        "expectedHome": 1.389,
-        "expectedTotal": 2.55,
-        "goalBands": {
-          "0-1": 0.27727,
-          "2": 0.25388,
-          "3": 0.21577,
-          "4+": 0.25308
-        },
-        "markets": {
-          "away_win": 0.31356,
-          "btts": 0.51547,
-          "draw": 0.26484,
-          "home_win": 0.4216,
-          "no_btts": 0.48453,
-          "over25": 0.46885,
-          "over35": 0.25308,
-          "under25": 0.53115,
-          "under35": 0.74692
-        },
-        "modalProbability": 0.12592,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 12,
-        "sampleHome": 12,
-        "topScores": [
-          {
-            "p": 0.12592,
-            "score": "1-1"
           },
           {
-            "p": 0.10853,
-            "score": "1-0"
-          },
-          {
-            "p": 0.09063,
+            "p": 0.09525,
             "score": "0-1"
           },
           {
-            "p": 0.08747,
-            "score": "2-1"
-          },
-          {
-            "p": 0.07811,
-            "score": "0-0"
+            "p": 0.09173,
+            "score": "2-0"
           }
         ]
       }
     },
     {
-      "away": "Stoke",
-      "awayKey": "stoke",
+      "away": "Aldershot",
+      "awayKey": "aldershot",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "West Brom",
-      "homeKey": "west bromwich albion",
-      "id": "2027-01-01|E1|west bromwich albion|stoke",
-      "kickoff": "15:00",
-      "league": "Championship",
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Wealdstone",
+      "homeKey": "wealdstone",
+      "id": "2027-01-02|EC|wealdstone|aldershot",
+      "kickoff": "13:00",
+      "league": "National League",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.24648,
-        "expectedAway": 1.4,
-        "expectedHome": 1.447,
-        "expectedTotal": 2.848,
+        "cleanSheetRisk": 0.25114,
+        "expectedAway": 1.382,
+        "expectedHome": 1.85,
+        "expectedTotal": 3.232,
         "goalBands": {
-          "0-1": 0.22308,
-          "2": 0.23508,
-          "3": 0.22315,
-          "4+": 0.31869
+          "0-1": 0.16711,
+          "2": 0.20621,
+          "3": 0.22214,
+          "4+": 0.40454
         },
         "markets": {
-          "away_win": 0.36433,
-          "btts": 0.57627,
-          "draw": 0.25028,
-          "home_win": 0.38539,
-          "no_btts": 0.42373,
-          "over25": 0.54183,
-          "over35": 0.31869,
-          "under25": 0.45817,
-          "under35": 0.68131
+          "away_win": 0.28797,
+          "btts": 0.63111,
+          "draw": 0.22651,
+          "home_win": 0.48552,
+          "no_btts": 0.36889,
+          "over25": 0.62668,
+          "over35": 0.40454,
+          "under25": 0.37332,
+          "under35": 0.59546
         },
-        "modalProbability": 0.11751,
+        "modalProbability": 0.10094,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 12,
+        "sampleAway": 13,
         "sampleHome": 12,
         "topScores": [
           {
-            "p": 0.11751,
+            "p": 0.10094,
             "score": "1-1"
           },
           {
-            "p": 0.08503,
+            "p": 0.09337,
+            "score": "2-1"
+          },
+          {
+            "p": 0.07305,
+            "score": "1-0"
+          },
+          {
+            "p": 0.06974,
+            "score": "1-2"
+          },
+          {
+            "p": 0.06757,
+            "score": "2-0"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Yeovil",
+      "awayKey": "yeovil",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Altrincham",
+      "homeKey": "altrincham",
+      "id": "2027-01-02|EC|altrincham|yeovil",
+      "kickoff": "15:00",
+      "league": "National League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.23153,
+        "expectedAway": 1.463,
+        "expectedHome": 1.593,
+        "expectedTotal": 3.056,
+        "goalBands": {
+          "0-1": 0.19092,
+          "2": 0.21981,
+          "3": 0.22393,
+          "4+": 0.36534
+        },
+        "markets": {
+          "away_win": 0.3517,
+          "btts": 0.61224,
+          "draw": 0.23991,
+          "home_win": 0.40839,
+          "no_btts": 0.38776,
+          "over25": 0.58927,
+          "over35": 0.36534,
+          "under25": 0.41073,
+          "under35": 0.63466
+        },
+        "modalProbability": 0.10971,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 11,
+        "sampleHome": 12,
+        "topScores": [
+          {
+            "p": 0.10971,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08739,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08025,
+            "score": "1-2"
+          },
+          {
+            "p": 0.07499,
+            "score": "1-0"
+          },
+          {
+            "p": 0.06886,
+            "score": "0-1"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Eastleigh",
+      "awayKey": "eastleigh",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Boston Utd",
+      "homeKey": "boston utd",
+      "id": "2027-01-02|EC|boston utd|eastleigh",
+      "kickoff": "15:00",
+      "league": "National League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.23017,
+        "expectedAway": 1.469,
+        "expectedHome": 1.471,
+        "expectedTotal": 2.94,
+        "goalBands": {
+          "0-1": 0.20831,
+          "2": 0.22848,
+          "3": 0.22391,
+          "4+": 0.33931
+        },
+        "markets": {
+          "away_win": 0.37663,
+          "btts": 0.593,
+          "draw": 0.24582,
+          "home_win": 0.37754,
+          "no_btts": 0.407,
+          "over25": 0.56321,
+          "over35": 0.33931,
+          "under25": 0.43679,
+          "under35": 0.66069
+        },
+        "modalProbability": 0.11424,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 12,
+        "sampleHome": 13,
+        "topScores": [
+          {
+            "p": 0.11424,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08402,
             "score": "2-1"
           },
           {
             "p": 0.08391,
-            "score": "1-0"
-          },
-          {
-            "p": 0.08228,
             "score": "1-2"
           },
           {
-            "p": 0.0812,
+            "p": 0.07777,
+            "score": "1-0"
+          },
+          {
+            "p": 0.07766,
             "score": "0-1"
           }
         ]
       }
     },
     {
-      "away": "Bolton",
-      "awayKey": "bolton",
+      "away": "Solihull",
+      "awayKey": "solihull",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "Wrexham",
-      "homeKey": "wrexham",
-      "id": "2027-01-01|E1|wrexham|bolton",
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Carlisle",
+      "homeKey": "carlisle",
+      "id": "2027-01-02|EC|carlisle|solihull",
       "kickoff": "15:00",
-      "league": "Championship",
+      "league": "National League",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.27187,
-        "expectedAway": 1.302,
-        "expectedHome": 1.665,
-        "expectedTotal": 2.967,
+        "cleanSheetRisk": 0.26847,
+        "expectedAway": 1.315,
+        "expectedHome": 2.1,
+        "expectedTotal": 3.415,
         "goalBands": {
-          "0-1": 0.2041,
-          "2": 0.22648,
-          "3": 0.224,
-          "4+": 0.34542
+          "0-1": 0.14514,
+          "2": 0.1917,
+          "3": 0.21822,
+          "4+": 0.44494
         },
         "markets": {
-          "away_win": 0.30023,
-          "btts": 0.59034,
-          "draw": 0.24019,
-          "home_win": 0.45958,
-          "no_btts": 0.40966,
-          "over25": 0.56943,
-          "over35": 0.34542,
-          "under25": 0.43057,
-          "under35": 0.65458
+          "away_win": 0.23606,
+          "btts": 0.64196,
+          "draw": 0.20928,
+          "home_win": 0.55465,
+          "no_btts": 0.35804,
+          "over25": 0.66317,
+          "over35": 0.44494,
+          "under25": 0.33683,
+          "under35": 0.55506
         },
-        "modalProbability": 0.11155,
-        "modalScore": "1-1",
+        "modalProbability": 0.09533,
+        "modalScore": "2-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
         "sampleAway": 12,
-        "sampleHome": 12,
+        "sampleHome": 13,
         "topScores": [
           {
-            "p": 0.11155,
-            "score": "1-1"
-          },
-          {
-            "p": 0.09285,
+            "p": 0.09533,
             "score": "2-1"
           },
           {
-            "p": 0.08565,
-            "score": "1-0"
+            "p": 0.09078,
+            "score": "1-1"
           },
           {
-            "p": 0.07264,
-            "score": "1-2"
-          },
-          {
-            "p": 0.07129,
+            "p": 0.07249,
             "score": "2-0"
+          },
+          {
+            "p": 0.06904,
+            "score": "1-0"
+          },
+          {
+            "p": 0.06673,
+            "score": "3-1"
           }
         ]
       }
     },
     {
-      "away": "Sheffield United",
-      "awayKey": "sheffield united",
+      "away": "Barrow",
+      "awayKey": "barrow",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
-      "division": "E1",
-      "home": "Burnley",
-      "homeKey": "burnley",
-      "id": "2027-01-01|E1|burnley|sheffield united",
-      "kickoff": "17:30",
-      "league": "Championship",
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Forest Green",
+      "homeKey": "forest green",
+      "id": "2027-01-02|EC|forest green|barrow",
+      "kickoff": "15:00",
+      "league": "National League",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.25473,
-        "expectedAway": 1.368,
-        "expectedHome": 1.506,
-        "expectedTotal": 2.873,
+        "cleanSheetRisk": 0.22422,
+        "expectedAway": 1.495,
+        "expectedHome": 1.671,
+        "expectedTotal": 3.166,
         "goalBands": {
-          "0-1": 0.21893,
-          "2": 0.23329,
-          "3": 0.22342,
-          "4+": 0.32436
+          "0-1": 0.17568,
+          "2": 0.21135,
+          "3": 0.22305,
+          "4+": 0.38993
         },
         "markets": {
-          "away_win": 0.34489,
-          "btts": 0.57989,
-          "draw": 0.24843,
-          "home_win": 0.40669,
-          "no_btts": 0.42011,
-          "over25": 0.54778,
-          "over35": 0.32436,
-          "under25": 0.45222,
-          "under35": 0.67564
+          "away_win": 0.34492,
+          "btts": 0.62988,
+          "draw": 0.23474,
+          "home_win": 0.42034,
+          "no_btts": 0.37012,
+          "over25": 0.61298,
+          "over35": 0.38993,
+          "under25": 0.38702,
+          "under35": 0.61007
         },
-        "modalProbability": 0.11638,
+        "modalProbability": 0.10535,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 13,
+        "sampleHome": 13,
+        "topScores": [
+          {
+            "p": 0.10535,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08802,
+            "score": "2-1"
+          },
+          {
+            "p": 0.07875,
+            "score": "1-2"
+          },
+          {
+            "p": 0.07046,
+            "score": "1-0"
+          },
+          {
+            "p": 0.0658,
+            "score": "2-2"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Boreham Wood",
+      "awayKey": "boreham wood",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Fylde",
+      "homeKey": "fylde",
+      "id": "2027-01-02|EC|fylde|boreham wood",
+      "kickoff": "15:00",
+      "league": "National League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.23624,
+        "expectedAway": 1.559,
+        "expectedHome": 1.443,
+        "expectedTotal": 3.002,
+        "goalBands": {
+          "0-1": 0.19889,
+          "2": 0.22391,
+          "3": 0.22404,
+          "4+": 0.35316
+        },
+        "markets": {
+          "away_win": 0.40424,
+          "btts": 0.60308,
+          "draw": 0.24248,
+          "home_win": 0.35328,
+          "no_btts": 0.39692,
+          "over25": 0.5772,
+          "over35": 0.35316,
+          "under25": 0.4228,
+          "under35": 0.64684
+        },
+        "modalProbability": 0.11179,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
         "sampleAway": 12,
         "sampleHome": 12,
         "topScores": [
           {
-            "p": 0.11638,
+            "p": 0.11179,
             "score": "1-1"
           },
           {
-            "p": 0.0876,
-            "score": "2-1"
-          },
-          {
-            "p": 0.0851,
-            "score": "1-0"
-          },
-          {
-            "p": 0.07958,
+            "p": 0.08713,
             "score": "1-2"
           },
           {
-            "p": 0.0773,
+            "p": 0.08065,
+            "score": "2-1"
+          },
+          {
+            "p": 0.07748,
+            "score": "0-1"
+          },
+          {
+            "p": 0.07171,
+            "score": "1-0"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Southend",
+      "awayKey": "southend united",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Halifax",
+      "homeKey": "fc halifax town",
+      "id": "2027-01-02|EC|fc halifax town|southend united",
+      "kickoff": "15:00",
+      "league": "National League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.20259,
+        "expectedAway": 1.597,
+        "expectedHome": 1.724,
+        "expectedTotal": 3.32,
+        "goalBands": {
+          "0-1": 0.15614,
+          "2": 0.19922,
+          "3": 0.22049,
+          "4+": 0.42415
+        },
+        "markets": {
+          "away_win": 0.3588,
+          "btts": 0.65516,
+          "draw": 0.22899,
+          "home_win": 0.41221,
+          "no_btts": 0.34484,
+          "over25": 0.64464,
+          "over35": 0.42415,
+          "under25": 0.35536,
+          "under35": 0.57585
+        },
+        "modalProbability": 0.09946,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 13,
+        "sampleHome": 12,
+        "topScores": [
+          {
+            "p": 0.09946,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08573,
+            "score": "2-1"
+          },
+          {
+            "p": 0.0794,
+            "score": "1-2"
+          },
+          {
+            "p": 0.06843,
+            "score": "2-2"
+          },
+          {
+            "p": 0.0623,
+            "score": "1-0"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Hartlepool",
+      "awayKey": "hartlepool united",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Hornchurch",
+      "homeKey": "hornchurch",
+      "id": "2027-01-02|EC|hornchurch|hartlepool united",
+      "kickoff": "15:00",
+      "league": "National League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.23983,
+        "expectedAway": 1.428,
+        "expectedHome": 1.543,
+        "expectedTotal": 2.971,
+        "goalBands": {
+          "0-1": 0.20353,
+          "2": 0.2262,
+          "3": 0.22401,
+          "4+": 0.34626
+        },
+        "markets": {
+          "away_win": 0.35258,
+          "btts": 0.59771,
+          "draw": 0.24391,
+          "home_win": 0.40351,
+          "no_btts": 0.40229,
+          "over25": 0.57027,
+          "over35": 0.34626,
+          "under25": 0.42973,
+          "under35": 0.65374
+        },
+        "modalProbability": 0.11293,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 13,
+        "sampleHome": 12,
+        "topScores": [
+          {
+            "p": 0.11293,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08713,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08062,
+            "score": "1-2"
+          },
+          {
+            "p": 0.07909,
+            "score": "1-0"
+          },
+          {
+            "p": 0.07318,
             "score": "0-1"
           }
         ]
       }
     },
     {
-      "away": "Peterboro",
-      "awayKey": "peterborough",
+      "away": "Harrogate",
+      "awayKey": "harrogate",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
-      "division": "E2",
-      "home": "AFC Wimbledon",
-      "homeKey": "afc wimbledon",
-      "id": "2027-01-01|E2|afc wimbledon|peterborough",
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Sutton",
+      "homeKey": "sutton",
+      "id": "2027-01-02|EC|sutton|harrogate",
       "kickoff": "15:00",
-      "league": "League One",
+      "league": "National League",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.29478,
-        "expectedAway": 1.222,
-        "expectedHome": 1.283,
-        "expectedTotal": 2.504,
+        "cleanSheetRisk": 0.24997,
+        "expectedAway": 1.553,
+        "expectedHome": 1.386,
+        "expectedTotal": 2.94,
         "goalBands": {
-          "0-1": 0.28644,
-          "2": 0.2563,
-          "3": 0.21394,
-          "4+": 0.24332
+          "0-1": 0.20836,
+          "2": 0.22851,
+          "3": 0.2239,
+          "4+": 0.33924
         },
         "markets": {
-          "away_win": 0.35062,
-          "btts": 0.50967,
-          "draw": 0.26963,
-          "home_win": 0.37975,
-          "no_btts": 0.49033,
-          "over25": 0.45726,
-          "over35": 0.24332,
-          "under25": 0.54274,
-          "under35": 0.75668
+          "away_win": 0.41451,
+          "btts": 0.59134,
+          "draw": 0.2449,
+          "home_win": 0.34059,
+          "no_btts": 0.40866,
+          "over25": 0.56314,
+          "over35": 0.33924,
+          "under25": 0.43686,
+          "under35": 0.66076
         },
-        "modalProbability": 0.12807,
+        "modalProbability": 0.11389,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 10,
+        "sampleAway": 12,
+        "sampleHome": 12,
         "topScores": [
           {
-            "p": 0.12807,
+            "p": 0.11389,
             "score": "1-1"
           },
           {
-            "p": 0.10485,
-            "score": "1-0"
-          },
-          {
-            "p": 0.09985,
-            "score": "0-1"
+            "p": 0.08844,
+            "score": "1-2"
           },
           {
             "p": 0.08214,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08174,
-            "score": "0-0"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Notts County",
-      "awayKey": "notts county",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E2",
-      "home": "Barnsley",
-      "homeKey": "barnsley",
-      "id": "2027-01-01|E2|barnsley|notts county",
-      "kickoff": "15:00",
-      "league": "League One",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.24989,
-        "expectedAway": 1.447,
-        "expectedHome": 1.387,
-        "expectedTotal": 2.833,
-        "goalBands": {
-          "0-1": 0.22547,
-          "2": 0.23609,
-          "3": 0.22297,
-          "4+": 0.31548
-        },
-        "markets": {
-          "away_win": 0.38801,
-          "btts": 0.57355,
-          "draw": 0.25096,
-          "home_win": 0.36102,
-          "no_btts": 0.42645,
-          "over25": 0.53845,
-          "over35": 0.31548,
-          "under25": 0.46155,
-          "under35": 0.68452
-        },
-        "modalProbability": 0.11799,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 10,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.11799,
-            "score": "1-1"
-          },
-          {
-            "p": 0.08534,
-            "score": "1-2"
-          },
-          {
-            "p": 0.08508,
             "score": "0-1"
           },
           {
-            "p": 0.08181,
+            "p": 0.07895,
             "score": "2-1"
           },
           {
-            "p": 0.08157,
+            "p": 0.07332,
             "score": "1-0"
           }
         ]
       }
     },
     {
-      "away": "Doncaster",
-      "awayKey": "doncaster",
+      "away": "Gateshead",
+      "awayKey": "gateshead",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
-      "division": "E2",
-      "home": "Blackpool",
-      "homeKey": "blackpool",
-      "id": "2027-01-01|E2|blackpool|doncaster",
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Tamworth",
+      "homeKey": "tamworth",
+      "id": "2027-01-02|EC|tamworth|gateshead",
       "kickoff": "15:00",
-      "league": "League One",
+      "league": "National League",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.25128,
+        "cleanSheetRisk": 0.25885,
+        "expectedAway": 1.352,
+        "expectedHome": 1.792,
+        "expectedTotal": 3.143,
+        "goalBands": {
+          "0-1": 0.17873,
+          "2": 0.21311,
+          "3": 0.2233,
+          "4+": 0.38486
+        },
+        "markets": {
+          "away_win": 0.2905,
+          "btts": 0.61764,
+          "draw": 0.23071,
+          "home_win": 0.47879,
+          "no_btts": 0.38236,
+          "over25": 0.60816,
+          "over35": 0.38486,
+          "under25": 0.39184,
+          "under35": 0.61514
+        },
+        "modalProbability": 0.10446,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 13,
+        "sampleHome": 12,
+        "topScores": [
+          {
+            "p": 0.10446,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09359,
+            "score": "2-1"
+          },
+          {
+            "p": 0.07729,
+            "score": "1-0"
+          },
+          {
+            "p": 0.07059,
+            "score": "1-2"
+          },
+          {
+            "p": 0.06925,
+            "score": "2-0"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Scunthorpe",
+      "awayKey": "scunthorpe",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Woking",
+      "homeKey": "woking",
+      "id": "2027-01-02|EC|woking|scunthorpe",
+      "kickoff": "15:00",
+      "league": "National League",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.24867,
         "expectedAway": 1.392,
-        "expectedHome": 1.381,
-        "expectedTotal": 2.773,
+        "expectedHome": 1.862,
+        "expectedTotal": 3.254,
         "goalBands": {
-          "0-1": 0.23564,
-          "2": 0.24017,
-          "3": 0.22203,
-          "4+": 0.30216
+          "0-1": 0.16428,
+          "2": 0.20446,
+          "3": 0.22177,
+          "4+": 0.40949
         },
         "markets": {
-          "away_win": 0.37543,
-          "btts": 0.56265,
-          "draw": 0.25419,
-          "home_win": 0.37038,
-          "no_btts": 0.43735,
-          "over25": 0.52419,
-          "over35": 0.30216,
-          "under25": 0.47581,
-          "under35": 0.69784
+          "away_win": 0.28821,
+          "btts": 0.63465,
+          "draw": 0.2256,
+          "home_win": 0.48619,
+          "no_btts": 0.36535,
+          "over25": 0.63126,
+          "over35": 0.40949,
+          "under25": 0.36874,
+          "under35": 0.59051
         },
-        "modalProbability": 0.12008,
+        "modalProbability": 0.10009,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 11,
+        "sampleAway": 12,
+        "sampleHome": 12,
         "topScores": [
           {
-            "p": 0.12008,
+            "p": 0.10009,
             "score": "1-1"
           },
           {
-            "p": 0.08694,
-            "score": "0-1"
+            "p": 0.0932,
+            "score": "2-1"
           },
           {
-            "p": 0.08625,
+            "p": 0.07192,
             "score": "1-0"
           },
           {
-            "p": 0.08359,
+            "p": 0.06964,
             "score": "1-2"
           },
           {
-            "p": 0.08293,
-            "score": "2-1"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Stevenage",
-      "awayKey": "stevenage",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E2",
-      "home": "Bromley",
-      "homeKey": "bromley",
-      "id": "2027-01-01|E2|bromley|stevenage",
-      "kickoff": "15:00",
-      "league": "League One",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.29317,
-        "expectedAway": 1.227,
-        "expectedHome": 1.286,
-        "expectedTotal": 2.513,
-        "goalBands": {
-          "0-1": 0.28454,
-          "2": 0.25582,
-          "3": 0.21433,
-          "4+": 0.24531
-        },
-        "markets": {
-          "away_win": 0.35134,
-          "btts": 0.51158,
-          "draw": 0.26905,
-          "home_win": 0.37961,
-          "no_btts": 0.48842,
-          "over25": 0.45965,
-          "over35": 0.24531,
-          "under25": 0.54035,
-          "under35": 0.75469
-        },
-        "modalProbability": 0.12784,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 10,
-        "sampleHome": 10,
-        "topScores": [
-          {
-            "p": 0.12784,
-            "score": "1-1"
-          },
-          {
-            "p": 0.10419,
-            "score": "1-0"
-          },
-          {
-            "p": 0.09937,
-            "score": "0-1"
-          },
-          {
-            "p": 0.08223,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08098,
-            "score": "0-0"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Oxford",
-      "awayKey": "oxford",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E2",
-      "home": "Leyton Orient",
-      "homeKey": "leyton orient",
-      "id": "2027-01-01|E2|leyton orient|oxford",
-      "kickoff": "15:00",
-      "league": "League One",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.29455,
-        "expectedAway": 1.222,
-        "expectedHome": 1.405,
-        "expectedTotal": 2.627,
-        "goalBands": {
-          "0-1": 0.26218,
-          "2": 0.24945,
-          "3": 0.21845,
-          "4+": 0.26993
-        },
-        "markets": {
-          "away_win": 0.32697,
-          "btts": 0.53234,
-          "draw": 0.26102,
-          "home_win": 0.41201,
-          "no_btts": 0.46766,
-          "over25": 0.48838,
-          "over35": 0.26993,
-          "under25": 0.51162,
-          "under35": 0.73007
-        },
-        "modalProbability": 0.12412,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.12412,
-            "score": "1-1"
-          },
-          {
-            "p": 0.10155,
-            "score": "1-0"
-          },
-          {
-            "p": 0.08835,
-            "score": "0-1"
-          },
-          {
-            "p": 0.08719,
-            "score": "2-1"
-          },
-          {
-            "p": 0.07586,
-            "score": "1-2"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Milton Keynes Dons",
-      "awayKey": "milton keynes dons",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E2",
-      "home": "Reading",
-      "homeKey": "reading",
-      "id": "2027-01-01|E2|reading|milton keynes dons",
-      "kickoff": "15:00",
-      "league": "League One",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.30212,
-        "expectedAway": 1.197,
-        "expectedHome": 1.471,
-        "expectedTotal": 2.668,
-        "goalBands": {
-          "0-1": 0.25459,
-          "2": 0.24699,
-          "3": 0.21963,
-          "4+": 0.27879
-        },
-        "markets": {
-          "away_win": 0.3082,
-          "btts": 0.53754,
-          "draw": 0.25715,
-          "home_win": 0.43466,
-          "no_btts": 0.46246,
-          "over25": 0.49842,
-          "over35": 0.27879,
-          "under25": 0.50158,
-          "under35": 0.72121
-        },
-        "modalProbability": 0.12219,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.12219,
-            "score": "1-1"
-          },
-          {
-            "p": 0.10209,
-            "score": "1-0"
-          },
-          {
-            "p": 0.08986,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08308,
-            "score": "0-1"
-          },
-          {
-            "p": 0.07507,
+            "p": 0.06697,
             "score": "2-0"
           }
         ]
       }
     },
     {
-      "away": "Huddersfield",
-      "awayKey": "huddersfield town",
+      "away": "Kidderminster",
+      "awayKey": "kidderminster",
       "b31": {
         "qualifiers": [],
         "status": "not-calculated"
       },
-      "date": "2027-01-01",
-      "division": "E2",
-      "home": "Sheffield Weds",
-      "homeKey": "sheffield wednesday",
-      "id": "2027-01-01|E2|sheffield wednesday|huddersfield town",
+      "date": "2027-01-02",
+      "division": "EC",
+      "home": "Worthing",
+      "homeKey": "worthing",
+      "id": "2027-01-02|EC|worthing|kidderminster",
       "kickoff": "15:00",
-      "league": "League One",
+      "league": "National League",
       "scoreline": {
         "calibrated": false,
-        "cleanSheetRisk": 0.24687,
-        "expectedAway": 1.399,
-        "expectedHome": 1.617,
-        "expectedTotal": 3.016,
+        "cleanSheetRisk": 0.22566,
+        "expectedAway": 1.489,
+        "expectedHome": 1.683,
+        "expectedTotal": 3.172,
         "goalBands": {
-          "0-1": 0.19684,
-          "2": 0.22288,
-          "3": 0.22403,
-          "4+": 0.35625
+          "0-1": 0.17491,
+          "2": 0.2109,
+          "3": 0.22298,
+          "4+": 0.3912
         },
         "markets": {
-          "away_win": 0.33193,
-          "btts": 0.60358,
-          "draw": 0.24074,
-          "home_win": 0.42732,
-          "no_btts": 0.39642,
-          "over25": 0.58028,
-          "over35": 0.35625,
-          "under25": 0.41972,
-          "under35": 0.64375
+          "away_win": 0.34122,
+          "btts": 0.63047,
+          "draw": 0.23429,
+          "home_win": 0.42449,
+          "no_btts": 0.36953,
+          "over25": 0.61418,
+          "over35": 0.3912,
+          "under25": 0.38582,
+          "under35": 0.6088
         },
-        "modalProbability": 0.11086,
+        "modalProbability": 0.10506,
         "modalScore": "1-1",
         "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 10,
-        "sampleHome": 11,
+        "sampleAway": 12,
+        "sampleHome": 13,
         "topScores": [
           {
-            "p": 0.11086,
+            "p": 0.10506,
             "score": "1-1"
           },
           {
-            "p": 0.08961,
+            "p": 0.08841,
             "score": "2-1"
           },
           {
-            "p": 0.07925,
-            "score": "1-0"
-          },
-          {
-            "p": 0.07754,
+            "p": 0.0782,
             "score": "1-2"
           },
           {
-            "p": 0.06857,
-            "score": "0-1"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Bradford",
-      "awayKey": "bradford",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E2",
-      "home": "Wigan",
-      "homeKey": "wigan",
-      "id": "2027-01-01|E2|wigan|bradford",
-      "kickoff": "15:00",
-      "league": "League One",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.32806,
-        "expectedAway": 1.2,
-        "expectedHome": 1.115,
-        "expectedTotal": 2.314,
-        "goalBands": {
-          "0-1": 0.32756,
-          "2": 0.26468,
-          "3": 0.20419,
-          "4+": 0.20358
-        },
-        "markets": {
-          "away_win": 0.37983,
-          "btts": 0.46951,
-          "draw": 0.28232,
-          "home_win": 0.33786,
-          "no_btts": 0.53049,
-          "over25": 0.40776,
-          "over35": 0.20358,
-          "under25": 0.59224,
-          "under35": 0.79642
-        },
-        "modalProbability": 0.13216,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 10,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.13216,
-            "score": "1-1"
-          },
-          {
-            "p": 0.11857,
-            "score": "0-1"
-          },
-          {
-            "p": 0.11015,
+            "p": 0.07057,
             "score": "1-0"
           },
           {
-            "p": 0.09883,
-            "score": "0-0"
-          },
-          {
-            "p": 0.07928,
-            "score": "1-2"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Leicester",
-      "awayKey": "leicester city",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E2",
-      "home": "Wycombe",
-      "homeKey": "wycombe",
-      "id": "2027-01-01|E2|wycombe|leicester city",
-      "kickoff": "15:00",
-      "league": "League One",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.28437,
-        "expectedAway": 1.257,
-        "expectedHome": 1.573,
-        "expectedTotal": 2.83,
-        "goalBands": {
-          "0-1": 0.22595,
-          "2": 0.23629,
-          "3": 0.22293,
-          "4+": 0.31483
-        },
-        "markets": {
-          "away_win": 0.30522,
-          "btts": 0.56718,
-          "draw": 0.24774,
-          "home_win": 0.44704,
-          "no_btts": 0.43282,
-          "over25": 0.53776,
-          "over35": 0.31483,
-          "under25": 0.46224,
-          "under35": 0.68517
-        },
-        "modalProbability": 0.11668,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 10,
-        "topScores": [
-          {
-            "p": 0.11668,
-            "score": "1-1"
-          },
-          {
-            "p": 0.09279,
-            "score": "1-0"
-          },
-          {
-            "p": 0.09176,
-            "score": "2-1"
-          },
-          {
-            "p": 0.07418,
-            "score": "0-1"
-          },
-          {
-            "p": 0.07336,
-            "score": "1-2"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Shrewsbury",
-      "awayKey": "shrewsbury town",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E3",
-      "home": "Accrington",
-      "homeKey": "accrington stanley",
-      "id": "2027-01-01|E3|accrington stanley|shrewsbury town",
-      "kickoff": "15:00",
-      "league": "League Two",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.28683,
-        "expectedAway": 1.249,
-        "expectedHome": 1.749,
-        "expectedTotal": 2.998,
-        "goalBands": {
-          "0-1": 0.19941,
-          "2": 0.22417,
-          "3": 0.22404,
-          "4+": 0.35238
-        },
-        "markets": {
-          "away_win": 0.27349,
-          "btts": 0.58916,
-          "draw": 0.23495,
-          "home_win": 0.49155,
-          "no_btts": 0.41084,
-          "over25": 0.57642,
-          "over35": 0.35238,
-          "under25": 0.42358,
-          "under35": 0.64762
-        },
-        "modalProbability": 0.10896,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.10896,
-            "score": "1-1"
-          },
-          {
-            "p": 0.09531,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08725,
-            "score": "1-0"
-          },
-          {
-            "p": 0.07632,
-            "score": "2-0"
-          },
-          {
-            "p": 0.06804,
-            "score": "1-2"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Rotherham",
-      "awayKey": "rotherham united",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E3",
-      "home": "Colchester",
-      "homeKey": "colchester united",
-      "id": "2027-01-01|E3|colchester united|rotherham united",
-      "kickoff": "15:00",
-      "league": "League Two",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.37946,
-        "expectedAway": 0.969,
-        "expectedHome": 1.641,
-        "expectedTotal": 2.61,
-        "goalBands": {
-          "0-1": 0.2654,
-          "2": 0.25044,
-          "3": 0.21791,
-          "4+": 0.26625
-        },
-        "markets": {
-          "away_win": 0.22274,
-          "btts": 0.50033,
-          "draw": 0.246,
-          "home_win": 0.53126,
-          "no_btts": 0.49967,
-          "over25": 0.48416,
-          "over35": 0.26625,
-          "under25": 0.51584,
-          "under35": 0.73375
-        },
-        "modalProbability": 0.12065,
-        "modalScore": "1-0",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.12065,
-            "score": "1-0"
-          },
-          {
-            "p": 0.11692,
-            "score": "1-1"
-          },
-          {
-            "p": 0.09902,
-            "score": "2-0"
-          },
-          {
-            "p": 0.09595,
-            "score": "2-1"
-          },
-          {
-            "p": 0.07351,
-            "score": "0-0"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Oldham",
-      "awayKey": "oldham",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E3",
-      "home": "Crewe",
-      "homeKey": "crewe",
-      "id": "2027-01-01|E3|crewe|oldham",
-      "kickoff": "15:00",
-      "league": "League Two",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.36603,
-        "expectedAway": 1.005,
-        "expectedHome": 1.634,
-        "expectedTotal": 2.639,
-        "goalBands": {
-          "0-1": 0.26001,
-          "2": 0.24876,
-          "3": 0.2188,
-          "4+": 0.27243
-        },
-        "markets": {
-          "away_win": 0.23276,
-          "btts": 0.5102,
-          "draw": 0.24669,
-          "home_win": 0.52056,
-          "no_btts": 0.4898,
-          "over25": 0.49123,
-          "over35": 0.27243,
-          "under25": 0.50877,
-          "under35": 0.72757
-        },
-        "modalProbability": 0.11732,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.11732,
-            "score": "1-1"
-          },
-          {
-            "p": 0.11673,
-            "score": "1-0"
-          },
-          {
-            "p": 0.09583,
-            "score": "2-1"
-          },
-          {
-            "p": 0.09535,
-            "score": "2-0"
-          },
-          {
-            "p": 0.07182,
-            "score": "0-1"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Tranmere",
-      "awayKey": "tranmere rovers",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E3",
-      "home": "Grimsby",
-      "homeKey": "grimsby town",
-      "id": "2027-01-01|E3|grimsby town|tranmere rovers",
-      "kickoff": "15:00",
-      "league": "League Two",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.35077,
-        "expectedAway": 1.048,
-        "expectedHome": 1.506,
-        "expectedTotal": 2.554,
-        "goalBands": {
-          "0-1": 0.27639,
-          "2": 0.25364,
-          "3": 0.21594,
-          "4+": 0.25403
-        },
-        "markets": {
-          "away_win": 0.2635,
-          "btts": 0.50529,
-          "draw": 0.2583,
-          "home_win": 0.4782,
-          "no_btts": 0.49471,
-          "over25": 0.46997,
-          "over35": 0.25403,
-          "under25": 0.53003,
-          "under35": 0.74597
-        },
-        "modalProbability": 0.12273,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.12273,
-            "score": "1-1"
-          },
-          {
-            "p": 0.11715,
-            "score": "1-0"
-          },
-          {
-            "p": 0.09244,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08824,
-            "score": "2-0"
-          },
-          {
-            "p": 0.08147,
-            "score": "0-1"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Barnet",
-      "awayKey": "barnet",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E3",
-      "home": "Newport County",
-      "homeKey": "newport county",
-      "id": "2027-01-01|E3|newport county|barnet",
-      "kickoff": "15:00",
-      "league": "League Two",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.34523,
-        "expectedAway": 1.064,
-        "expectedHome": 1.496,
-        "expectedTotal": 2.559,
-        "goalBands": {
-          "0-1": 0.27537,
-          "2": 0.25336,
-          "3": 0.21613,
-          "4+": 0.25515
-        },
-        "markets": {
-          "away_win": 0.26941,
-          "btts": 0.50803,
-          "draw": 0.25894,
-          "home_win": 0.47165,
-          "no_btts": 0.49197,
-          "over25": 0.47128,
-          "over35": 0.25515,
-          "under25": 0.52872,
-          "under35": 0.74485
-        },
-        "modalProbability": 0.12307,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 10,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.12307,
-            "score": "1-1"
-          },
-          {
-            "p": 0.11571,
-            "score": "1-0"
-          },
-          {
-            "p": 0.09203,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08653,
-            "score": "2-0"
-          },
-          {
-            "p": 0.08228,
-            "score": "0-1"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Fleetwood Town",
-      "awayKey": "fleetwood town",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E3",
-      "home": "Port Vale",
-      "homeKey": "port vale",
-      "id": "2027-01-01|E3|port vale|fleetwood town",
-      "kickoff": "15:00",
-      "league": "League Two",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.34032,
-        "expectedAway": 1.078,
-        "expectedHome": 1.655,
-        "expectedTotal": 2.733,
-        "goalBands": {
-          "0-1": 0.24272,
-          "2": 0.24284,
-          "3": 0.22123,
-          "4+": 0.29321
-        },
-        "markets": {
-          "away_win": 0.24736,
-          "btts": 0.53365,
-          "draw": 0.24424,
-          "home_win": 0.5084,
-          "no_btts": 0.46635,
-          "over25": 0.51444,
-          "over35": 0.29321,
-          "under25": 0.48556,
-          "under35": 0.70679
-        },
-        "modalProbability": 0.116,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.116,
-            "score": "1-1"
-          },
-          {
-            "p": 0.10762,
-            "score": "1-0"
-          },
-          {
-            "p": 0.096,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08907,
-            "score": "2-0"
-          },
-          {
-            "p": 0.07008,
-            "score": "0-1"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Chesterfield",
-      "awayKey": "chesterfield",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E3",
-      "home": "Rochdale",
-      "homeKey": "rochdale",
-      "id": "2027-01-01|E3|rochdale|chesterfield",
-      "kickoff": "15:00",
-      "league": "League Two",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.30493,
-        "expectedAway": 1.188,
-        "expectedHome": 1.409,
-        "expectedTotal": 2.597,
-        "goalBands": {
-          "0-1": 0.26794,
-          "2": 0.25121,
-          "3": 0.21747,
-          "4+": 0.26337
-        },
-        "markets": {
-          "away_win": 0.31706,
-          "btts": 0.52528,
-          "draw": 0.26215,
-          "home_win": 0.42079,
-          "no_btts": 0.47472,
-          "over25": 0.48084,
-          "over35": 0.26337,
-          "under25": 0.51916,
-          "under35": 0.73663
-        },
-        "modalProbability": 0.12469,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.12469,
-            "score": "1-1"
-          },
-          {
-            "p": 0.10499,
-            "score": "1-0"
-          },
-          {
-            "p": 0.08847,
-            "score": "0-1"
-          },
-          {
-            "p": 0.08787,
-            "score": "2-1"
-          },
-          {
-            "p": 0.07449,
-            "score": "0-0"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Crawley Town",
-      "awayKey": "crawley town",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E3",
-      "home": "Swindon",
-      "homeKey": "swindon",
-      "id": "2027-01-01|E3|swindon|crawley town",
-      "kickoff": "15:00",
-      "league": "League Two",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.32041,
-        "expectedAway": 1.138,
-        "expectedHome": 1.44,
-        "expectedTotal": 2.579,
-        "goalBands": {
-          "0-1": 0.27155,
-          "2": 0.25227,
-          "3": 0.21683,
-          "4+": 0.25934
-        },
-        "markets": {
-          "away_win": 0.29841,
-          "btts": 0.51864,
-          "draw": 0.26158,
-          "home_win": 0.44001,
-          "no_btts": 0.48136,
-          "over25": 0.47618,
-          "over35": 0.25934,
-          "under25": 0.52382,
-          "under35": 0.74066
-        },
-        "modalProbability": 0.1244,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 10,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.1244,
-            "score": "1-1"
-          },
-          {
-            "p": 0.1093,
-            "score": "1-0"
-          },
-          {
-            "p": 0.0896,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08637,
-            "score": "0-1"
-          },
-          {
-            "p": 0.07872,
-            "score": "2-0"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Cheltenham",
-      "awayKey": "cheltenham town",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E3",
-      "home": "Walsall",
-      "homeKey": "walsall",
-      "id": "2027-01-01|E3|walsall|cheltenham town",
-      "kickoff": "15:00",
-      "league": "League Two",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.32703,
-        "expectedAway": 1.118,
-        "expectedHome": 1.574,
-        "expectedTotal": 2.692,
-        "goalBands": {
-          "0-1": 0.25014,
-          "2": 0.24548,
-          "3": 0.22027,
-          "4+": 0.28412
-        },
-        "markets": {
-          "away_win": 0.27015,
-          "btts": 0.53355,
-          "draw": 0.25086,
-          "home_win": 0.47899,
-          "no_btts": 0.46645,
-          "over25": 0.50439,
-          "over35": 0.28412,
-          "under25": 0.49561,
-          "under35": 0.71588
-        },
-        "modalProbability": 0.11921,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 10,
-        "topScores": [
-          {
-            "p": 0.11921,
-            "score": "1-1"
-          },
-          {
-            "p": 0.10666,
-            "score": "1-0"
-          },
-          {
-            "p": 0.09383,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08395,
-            "score": "2-0"
-          },
-          {
-            "p": 0.07573,
-            "score": "0-1"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Salford",
-      "awayKey": "salford city",
-      "b31": {
-        "qualifiers": [],
-        "status": "not-calculated"
-      },
-      "date": "2027-01-01",
-      "division": "E3",
-      "home": "York",
-      "homeKey": "york",
-      "id": "2027-01-01|E3|york|salford city",
-      "kickoff": "15:00",
-      "league": "League Two",
-      "scoreline": {
-        "calibrated": false,
-        "cleanSheetRisk": 0.3186,
-        "expectedAway": 1.144,
-        "expectedHome": 1.65,
-        "expectedTotal": 2.794,
-        "goalBands": {
-          "0-1": 0.23218,
-          "2": 0.23881,
-          "3": 0.22238,
-          "4+": 0.30663
-        },
-        "markets": {
-          "away_win": 0.26432,
-          "btts": 0.5505,
-          "draw": 0.24406,
-          "home_win": 0.49162,
-          "no_btts": 0.4495,
-          "over25": 0.52901,
-          "over35": 0.30663,
-          "under25": 0.47099,
-          "under35": 0.69337
-        },
-        "modalProbability": 0.11549,
-        "modalScore": "1-1",
-        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-        "sampleAway": 11,
-        "sampleHome": 11,
-        "topScores": [
-          {
-            "p": 0.11549,
-            "score": "1-1"
-          },
-          {
-            "p": 0.10097,
-            "score": "1-0"
-          },
-          {
-            "p": 0.09526,
-            "score": "2-1"
-          },
-          {
-            "p": 0.08329,
-            "score": "2-0"
-          },
-          {
-            "p": 0.07001,
-            "score": "0-1"
+            "p": 0.06581,
+            "score": "2-2"
           }
         ]
       }

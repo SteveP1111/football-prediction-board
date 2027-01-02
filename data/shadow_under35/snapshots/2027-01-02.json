@@ -1,0 +1,263 @@
+{
+  "calibration": {
+    "calibrationOutcome": "over35",
+    "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+    "fittedOn": "2026-02-01 to 2026-05-31 (2025/26 validation only)",
+    "liveModel": "INDEPENDENT_SCORELINE_V1_GITHUB",
+    "over35Temperature": 1.2,
+    "prospectiveStart": "2026-10-30",
+    "schemaVersion": 1,
+    "shadowModel": "V4_VALIDATION_TEMPERATURE_U35"
+  },
+  "disclaimer": "Prospective experimental model comparison; no bookmaker prices, bets or model promotion.",
+  "experiment": "UNDER35_PROSPECTIVE_V1_V4_TEMP_20261029",
+  "games": [
+    {
+      "away": "Man United",
+      "date": "2027-01-02",
+      "division": "E0",
+      "fixtureId": "2027-01-02|E0|brighton and hove albion|manchester united",
+      "home": "Brighton",
+      "kickoffLocal": "2027-01-02T12:30:00+00:00",
+      "originalUnder35": 0.66493,
+      "shadowUnder35": 0.63902124
+    },
+    {
+      "away": "Ipswich",
+      "date": "2027-01-02",
+      "division": "E0",
+      "fixtureId": "2027-01-02|E0|arsenal|ipswich town",
+      "home": "Arsenal",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.61549,
+      "shadowUnder35": 0.59677387
+    },
+    {
+      "away": "Crystal Palace",
+      "date": "2027-01-02",
+      "division": "E0",
+      "fixtureId": "2027-01-02|E0|brentford|crystal palace",
+      "home": "Brentford",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.62139,
+      "shadowUnder35": 0.6017775
+    },
+    {
+      "away": "Coventry",
+      "date": "2027-01-02",
+      "division": "E0",
+      "fixtureId": "2027-01-02|E0|liverpool|coventry",
+      "home": "Liverpool",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.72114,
+      "shadowUnder35": 0.68821116
+    },
+    {
+      "away": "Fulham",
+      "date": "2027-01-02",
+      "division": "E0",
+      "fixtureId": "2027-01-02|E0|nott m forest|fulham",
+      "home": "Nott'm Forest",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.76871,
+      "shadowUnder35": 0.73122918
+    },
+    {
+      "away": "Hull",
+      "date": "2027-01-02",
+      "division": "E0",
+      "fixtureId": "2027-01-02|E0|sunderland|hull",
+      "home": "Sunderland",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.73632,
+      "shadowUnder35": 0.70177692
+    },
+    {
+      "away": "Aston Villa",
+      "date": "2027-01-02",
+      "division": "E0",
+      "fixtureId": "2027-01-02|E0|bournemouth|aston villa",
+      "home": "Bournemouth",
+      "kickoffLocal": "2027-01-02T17:30:00+00:00",
+      "originalUnder35": 0.70245,
+      "shadowUnder35": 0.67168735
+    },
+    {
+      "away": "Mansfield",
+      "date": "2027-01-02",
+      "division": "E2",
+      "fixtureId": "2027-01-02|E2|cambridge united|mansfield",
+      "home": "Cambridge",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.69798,
+      "shadowUnder35": 0.66776217
+    },
+    {
+      "away": "Luton",
+      "date": "2027-01-02",
+      "division": "E2",
+      "fixtureId": "2027-01-02|E2|plymouth argyle|luton town",
+      "home": "Plymouth",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.67485,
+      "shadowUnder35": 0.64759928
+    },
+    {
+      "away": "Burton",
+      "date": "2027-01-02",
+      "division": "E2",
+      "fixtureId": "2027-01-02|E2|stockport county|burton",
+      "home": "Stockport",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.65769,
+      "shadowUnder35": 0.63278444
+    },
+    {
+      "away": "Exeter",
+      "date": "2027-01-02",
+      "division": "E3",
+      "fixtureId": "2027-01-02|E3|gillingham|exeter",
+      "home": "Gillingham",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.77386,
+      "shadowUnder35": 0.73598372
+    },
+    {
+      "away": "Bristol Rvs",
+      "date": "2027-01-02",
+      "division": "E3",
+      "fixtureId": "2027-01-02|E3|northampton town|bristol rovers",
+      "home": "Northampton",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.80025,
+      "shadowUnder35": 0.7607049
+    },
+    {
+      "away": "Aldershot",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|wealdstone|aldershot",
+      "home": "Wealdstone",
+      "kickoffLocal": "2027-01-02T13:00:00+00:00",
+      "originalUnder35": 0.59546,
+      "shadowUnder35": 0.57984886
+    },
+    {
+      "away": "Yeovil",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|altrincham|yeovil",
+      "home": "Altrincham",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.63466,
+      "shadowUnder35": 0.61306577
+    },
+    {
+      "away": "Eastleigh",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|boston utd|eastleigh",
+      "home": "Boston Utd",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.66069,
+      "shadowUnder35": 0.6353664
+    },
+    {
+      "away": "Solihull",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|carlisle|solihull",
+      "home": "Carlisle",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.55506,
+      "shadowUnder35": 0.54594023
+    },
+    {
+      "away": "Barrow",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|forest green|barrow",
+      "home": "Forest Green",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.61007,
+      "shadowUnder35": 0.59218499
+    },
+    {
+      "away": "Boreham Wood",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|fylde|boreham wood",
+      "home": "Fylde",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.64684,
+      "shadowUnder35": 0.62347279
+    },
+    {
+      "away": "Southend",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|fc halifax town|southend united",
+      "home": "Halifax",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.57585,
+      "shadowUnder35": 0.5633576
+    },
+    {
+      "away": "Hartlepool",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|hornchurch|hartlepool united",
+      "home": "Hornchurch",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.65374,
+      "shadowUnder35": 0.62938977
+    },
+    {
+      "away": "Harrogate",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|sutton|harrogate",
+      "home": "Sutton",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.66076,
+      "shadowUnder35": 0.63542669
+    },
+    {
+      "away": "Gateshead",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|tamworth|gateshead",
+      "home": "Tamworth",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.61514,
+      "shadowUnder35": 0.59647732
+    },
+    {
+      "away": "Scunthorpe",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|woking|scunthorpe",
+      "home": "Woking",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.59051,
+      "shadowUnder35": 0.57567943
+    },
+    {
+      "away": "Kidderminster",
+      "date": "2027-01-02",
+      "division": "EC",
+      "fixtureId": "2027-01-02|EC|worthing|kidderminster",
+      "home": "Worthing",
+      "kickoffLocal": "2027-01-02T15:00:00+00:00",
+      "originalUnder35": 0.6088,
+      "shadowUnder35": 0.59111075
+    }
+  ],
+  "originalCapturedAt": "2027-01-02T02:14:09.445189+00:00",
+  "schemaVersion": 1,
+  "shadowCapturedAt": "2027-01-02T02:14:22.849888+00:00",
+  "skippedFixtures": {},
+  "sourceSnapshotDate": "2027-01-02",
+  "sourceSnapshotSha256": "aa21c0b32683ac54169c0d0e2f875f9d2ce4e5febd2c162dac39f5d8a6ca2f07",
+  "status": "frozen-prekickoff"
+}
